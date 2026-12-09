@@ -305,13 +305,13 @@
   },
   "__LAST_STATS__": {
     "group": "a",
-    "cats_done": 17,
+    "cats_done": 0,
     "cats_total": 17,
-    "items": 1913,
-    "sent": 2,
-    "max_disc": 72,
-    "session_healthy": true,
-    "area": "مدينة نصر"
+    "items": 0,
+    "sent": 0,
+    "max_disc": 0,
+    "session_healthy": false,
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0114E6PQI": {
     "price": 31.48,
@@ -328,5 +328,6 @@
   "TITLE_قناع ورقي غني بفيتامين سي من": {
     "price": 31.48,
     "ts": 1796794497
-  }
+  },
+  "__COOKIE_ALERT_TS__": 1796795959
 }
