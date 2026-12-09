@@ -311,7 +311,10 @@
     "sent": 0,
     "max_disc": 0,
     "session_healthy": false,
-    "area": "ALEXANDRIA"
+    "run_id": "48257860823",
+    "stats_written_at": 1796803666,
+    "stats_source": "bot",
+    "area": "مدينة نصر"
   },
   "ASIN_B0114E6PQI": {
     "price": 31.48,

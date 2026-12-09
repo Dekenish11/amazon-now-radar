@@ -1,5 +1,5 @@
-items: 16
-on amazon.eg: 16
-with a value: 16
+items: 15
+on amazon.eg: 15
+with a value: 15
 domains: .amazon.eg, www.amazon.eg
-names: ak_bmsc, at-acbeg, csm-hit, i18n-prefs, id_pk, id_pkel, lc-acbeg, rxc, sess-at-acbeg, session-id, session-id-time, session-token, sso-state-acbeg, sst-acbeg, ubid-acbeg, x-acbeg
+names: at-acbeg, csm-hit, i18n-prefs, id_pk, id_pkel, lc-acbeg, rxc, sess-at-acbeg, session-id, session-id-time, session-token, sso-state-acbeg, sst-acbeg, ubid-acbeg, x-acbeg
