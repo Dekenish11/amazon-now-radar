@@ -3,8 +3,8 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2303,
-    "sent": 0,
+    "items": 2238,
+    "sent": 3,
     "max_disc": 58,
     "session_healthy": true,
     "area": "CAIRO_OR_GIZA"
@@ -168,5 +168,53 @@
   "TITLE_pepsi fizz soft drink": {
     "price": 26,
     "ts": 1796790085
+  },
+  "ASIN_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796800107
+  },
+  "PROD_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796800107
+  },
+  "IMG_41BcneErDGL": {
+    "price": 31,
+    "ts": 1796800107
+  },
+  "TITLE_جزر من مافا، 1 كجم": {
+    "price": 31,
+    "ts": 1796800107
+  },
+  "ASIN_B08WJN65HC": {
+    "price": 39.9,
+    "ts": 1796800181
+  },
+  "PROD_B08WJN65HC": {
+    "price": 39.9,
+    "ts": 1796800181
+  },
+  "IMG_31f3b6xx5GL": {
+    "price": 39.9,
+    "ts": 1796800181
+  },
+  "TITLE_معطر جو ماجيك سبرايز برائحة ": {
+    "price": 39.9,
+    "ts": 1796800181
+  },
+  "ASIN_B07G8LX535": {
+    "price": 41.75,
+    "ts": 1796800186
+  },
+  "PROD_B07G8LX535": {
+    "price": 41.75,
+    "ts": 1796800186
+  },
+  "IMG_51wty1M0aTL": {
+    "price": 41.75,
+    "ts": 1796800186
+  },
+  "TITLE_مناديل مطبخ فاين برو 3 طبقة ": {
+    "price": 41.75,
+    "ts": 1796800186
   }
 }
