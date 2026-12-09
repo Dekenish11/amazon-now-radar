@@ -49,15 +49,15 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796827378
+    "ts": 1796829113
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796827378
+    "ts": 1796829113
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796827378
+    "ts": 1796829113
   },
   "TITLE_فلاينج جووز سريراتشا شيلى صو": {
     "price": 392.25,
@@ -307,12 +307,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1869,
-    "sent": 1,
-    "max_disc": 72,
+    "items": 1971,
+    "sent": 5,
+    "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48326017340",
-    "stats_written_at": 1796827731,
+    "run_id": "48332226479",
+    "stats_written_at": 1796829495,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -334,7 +334,7 @@
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796827378
+    "ts": 1796829113
   },
   "ASIN_B0GHZTPDL7": {
     "price": 301.35,
@@ -415,5 +415,69 @@
   "TITLE_dobella basil seed drink": {
     "price": 25,
     "ts": 1796825094
+  },
+  "ASIN_B01N6K5YUZ": {
+    "price": 393.7,
+    "ts": 1796829185
+  },
+  "PROD_B01N6K5YUZ": {
+    "price": 393.7,
+    "ts": 1796829185
+  },
+  "IMG_31Ckuh2g0FL": {
+    "price": 393.7,
+    "ts": 1796829185
+  },
+  "TITLE_maybelline new york fit me m": {
+    "price": 393.7,
+    "ts": 1796829185
+  },
+  "ASIN_B0985CT961": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "PROD_B0985CT961": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "IMG_3114A1yMh8L": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "TITLE_wonka stokvis tapes double f": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "ASIN_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "PROD_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "IMG_21uDktqZTTL": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "TITLE_m g 13277 gel white pen 1 co": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "ASIN_B0BVBQN7WN": {
+    "price": 15.75,
+    "ts": 1796829456
+  },
+  "PROD_B0BVBQN7WN": {
+    "price": 15.75,
+    "ts": 1796829456
+  },
+  "IMG_51kf3JsjO1L": {
+    "price": 15.75,
+    "ts": 1796829456
+  },
+  "TITLE_knorr hawawshi mix": {
+    "price": 15.75,
+    "ts": 1796829456
   }
 }
