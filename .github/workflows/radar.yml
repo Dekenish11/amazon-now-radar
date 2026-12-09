@@ -30,7 +30,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: pip
       - run: pip install -r requirements.txt
       - name: Subscribers (add every /start chat to the send list)
         env:
@@ -92,7 +91,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: pip
       - run: pip install -r requirements.txt
       - name: Combined Telegram summary
         run: python -c "import run_all_groups as r; r.send_combined_summary()"
