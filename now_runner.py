@@ -42,6 +42,30 @@ def _post_logging_telegram(url=None, *args, **kwargs):
 requests.post = _post_logging_telegram
 
 
+# The delivery area label. check_area() in amazon_now_bot.py knows Alexandria
+# keywords and Cairo/Giza keywords, so a Nasr City session reads as OTHER
+# because "مدينة نصر" is not on either list. His file stays untouched, so the
+# relabel happens here, and only for a workflow that asks for it: set
+# NOW_AREA_LABEL_IF_OTHER to the name that should stand in for OTHER.
+# ALEXANDRIA is never relabelled - that reading means the wrong cookie was
+# supplied and it has to stay loud.
+_AREA_LABEL_IF_OTHER = (os.environ.get("NOW_AREA_LABEL_IF_OTHER") or "").strip()
+if _AREA_LABEL_IF_OTHER:
+    _orig_check_area = bot.check_area
+
+    def _check_area_labelled(page):
+        _orig_check_area(page)
+        try:
+            if ((getattr(bot, "AREA_INFO", {}) or {}).get("bucket") or "") == "OTHER":
+                bot.AREA_INFO = {"bucket": _AREA_LABEL_IF_OTHER}
+                print("AREA LABEL: OTHER ->", _AREA_LABEL_IF_OTHER)
+        except Exception:
+            pass
+
+    _check_area_labelled.__name__ = "check_area"
+    bot.check_area = _check_area_labelled
+
+
 def _owners_only(fn):
     owners = (os.environ.get("NOW_OWNER_CHAT_ID") or "").strip()
     if not owners:

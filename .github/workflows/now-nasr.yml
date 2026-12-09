@@ -27,6 +27,10 @@ env:
   MIN_DISCOUNT_PERCENT: "35"
   REPEAT_HIGH_DISCOUNT_MIN: "60"
   MAX_RUN_SECONDS: "1140"
+  # The bot reads a Nasr City address as OTHER (it only knows Alexandria
+  # and Cairo/Giza keywords). now_runner.py prints this label instead, for
+  # this workflow only. Alexandria is never relabelled.
+  NOW_AREA_LABEL_IF_OTHER: "مدينة نصر"
 
 jobs:
   scan:
