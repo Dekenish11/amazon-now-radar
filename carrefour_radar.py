@@ -287,7 +287,18 @@ CARD_JS = r"""
     let price = null, old = null;
     if (nums.length >= 2 && off) { price = nums[0]; old = nums[1]; }
     else if (nums.length >= 1) { price = nums[0]; }
-    let img = card.querySelector('img');
+    // The card holds service badges (Plus, NOW, Scheduled, Rapid) before the
+    // product photo, so take the first real product image and never a badge.
+    let img = null;
+    for (const cand of card.querySelectorAll('img')) {
+      const u = cand.currentSrc || cand.src || '';
+      if (!u) continue;
+      if (u.includes('cdnprod.mafretailproxy.com/assets/images/')) continue;
+      if (!/pim-content|\/media\/product\//.test(u)) continue;
+      if (!cand.naturalWidth || cand.naturalWidth < 100) continue;
+      img = cand;
+      break;
+    }
     out.push({
       id: m[1],
       name: name,
@@ -316,6 +327,8 @@ class NavBlocked(Exception):
 
 
 def scan(page, url):
+    global OG_LOOKUP
+    OG_LOOKUP = lambda href: og_image(page.context, href)
     last_err = None
     for attempt in range(3):
         try:
@@ -364,6 +377,29 @@ def alert_message(it):
     )
 
 
+OG_LOOKUP = None
+
+
+def og_image(context, href):
+    """The product page's own og:image, for a card that carried no product photo."""
+    tab = None
+    try:
+        tab = context.new_page()
+        tab.goto(urllib.parse.urljoin(BASE, href.split("?")[0]),
+                 wait_until="domcontentloaded", timeout=25000)
+        return tab.evaluate(
+            "() => (document.querySelector('meta[property=\"og:image\"]') || {}).content || null")
+    except Exception as e:
+        print("og:image fallback failed", href, type(e).__name__)
+        return None
+    finally:
+        try:
+            if tab:
+                tab.close()
+        except Exception:
+            pass
+
+
 def send_item(it, state, round_id, sent_here, send_stats):
     """Send one product the moment it qualifies; never raise into the scan.
 
@@ -384,8 +420,11 @@ def send_item(it, state, round_id, sent_here, send_stats):
     msg = alert_message(it)
     ok, why = False, ""
     try:
-        if it.get("img"):
-            ok = tg_send_photo(it["img"], msg)
+        photo = it.get("img")
+        if not photo and OG_LOOKUP:
+            photo = OG_LOOKUP(it["href"])
+        if photo:
+            ok = tg_send_photo(photo, msg)
         if not ok:
             ok = tg_send(msg)
     except Exception as e:
