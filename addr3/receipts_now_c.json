@@ -1,37 +1,4 @@
 {
- "ts": 1796847565,
- "receipts": [
-  {
-   "ts": 1796847203,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 58% في أمازون ناو\n📦 Fresh Source Cucumber\n💰 20.95 جنيه بدل 50\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G64H131Y",
-   "photo": true,
-   "message_id": 16941
-  },
-  {
-   "ts": 1796847204,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 58% في أمازون ناو\n📦 Fresh Source Cucumber\n💰 20.95 جنيه بدل 50\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G64H131Y",
-   "photo": true,
-   "message_id": 16942
-  },
-  {
-   "ts": 1796847204,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 58% في أمازون ناو\n📦 Fresh Source Cucumber\n💰 20.95 جنيه بدل 50\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G64H131Y",
-   "photo": true,
-   "message_id": 16943
-  },
-  {
-   "ts": 1796847205,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 58% في أمازون ناو\n📦 Fresh Source Cucumber\n💰 20.95 جنيه بدل 50\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G64H131Y",
-   "photo": true,
-   "message_id": 440
-  }
- ]
+ "ts": 1796849407,
+ "receipts": []
 }
