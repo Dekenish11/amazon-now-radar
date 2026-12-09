@@ -1,23 +1,37 @@
 {
- "ts": 1796780455,
+ "ts": 1796786258,
  "receipts": [
   {
-   "ts": 1796780086,
+   "ts": 1796785894,
    "status": 200,
    "chat": "387",
-   "message_id": 15298
+   "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
+   "photo": true,
+   "message_id": 15355
   },
   {
-   "ts": 1796780086,
+   "ts": 1796785895,
    "status": 200,
    "chat": "762",
-   "message_id": 15299
+   "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
+   "photo": true,
+   "message_id": 15356
   },
   {
-   "ts": 1796780087,
+   "ts": 1796785895,
    "status": 200,
    "chat": "027",
-   "message_id": 15300
+   "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
+   "photo": true,
+   "message_id": 15357
+  },
+  {
+   "ts": 1796785896,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
+   "photo": true,
+   "message_id": 23
   }
  ]
 }
