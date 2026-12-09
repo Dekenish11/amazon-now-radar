@@ -512,5 +512,21 @@
   "TITLE_avanti feta cheese": {
     "price": 88.86,
     "ts": 1796837953
+  },
+  "ASIN_B0H2J2G8NF": {
+    "price": 42,
+    "ts": 1796844520
+  },
+  "PROD_B0H2J2G8NF": {
+    "price": 42,
+    "ts": 1796844520
+  },
+  "IMG_41UyNmllbgL": {
+    "price": 42,
+    "ts": 1796844520
+  },
+  "TITLE_gorilla ultimate watermelon ": {
+    "price": 42,
+    "ts": 1796844520
   }
 }
