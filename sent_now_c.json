@@ -251,5 +251,21 @@
   "TITLE_mafa carrot 1 kg": {
     "price": 31,
     "ts": 1796824975
+  },
+  "ASIN_B07G8LX535": {
+    "price": 41.75,
+    "ts": 1796825043
+  },
+  "PROD_B07G8LX535": {
+    "price": 41.75,
+    "ts": 1796825043
+  },
+  "IMG_51wty1M0aTL": {
+    "price": 41.75,
+    "ts": 1796825043
+  },
+  "TITLE_fine kitchen tissue paper su": {
+    "price": 41.75,
+    "ts": 1796825043
   }
 }
