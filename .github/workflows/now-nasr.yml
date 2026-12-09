@@ -81,11 +81,21 @@ jobs:
           path: ~/.cache/ms-playwright
           key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
       - name: Install Playwright (bounded retry)
+        # Same fix as now-cairo: the Cairo 19:00 round lost a group here when
+        # attempt 1 timed out at 240s and the next two failed in seconds because
+        # they retried straight into the same broken apt/download window. Real
+        # backoff between attempts, same three tries and same 240s cap.
         run: |
+          delays=(20 60)
           ok=0
           for i in 1 2 3; do
             if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
-            echo "playwright install attempt $i failed or timed out"; sleep 5
+            echo "playwright install attempt $i failed or timed out"
+            if [ "$i" -lt 3 ]; then
+              d=${delays[$((i-1))]}
+              echo "backing off ${d}s before attempt $((i+1))"
+              sleep "$d"
+            fi
           done
           [ "$ok" = 1 ] || exit 1
       - name: Cookie shape (counts and domains only, never values)
@@ -246,11 +256,33 @@ jobs:
           if marker and marker[0] == (os.environ.get("RUN_ID") or "").strip():
               print("round aborted on delivery area:", " ".join(marker))
               raise SystemExit(0)
+
+          # Which scan groups wrote their numbers for this run. A group that dies
+          # before it scans (Playwright install, apt) writes nothing at all, and
+          # naming it is the difference between "a step broke" and "group c never
+          # ran". "Did not record its numbers" is deliberate: it is also true when
+          # a group scanned and sent offers but its state never reached main.
+          rid = (os.environ.get("RUN_ID") or "").strip()
+          present_groups = []
+          for f in sorted(glob.glob("addr3/sent_now_*.json")):
+              try:
+                  st = (json.load(open(f, encoding="utf-8")) or {}).get("__LAST_STATS__") or {}
+              except Exception:
+                  continue
+              if st and str(st.get("run_id") or "") == rid:
+                  base = os.path.basename(f)
+                  if base.startswith("sent_now_") and base.endswith(".json"):
+                      present_groups.append(base[len("sent_now_"):-len(".json")])
+          expected_groups = ["a", "b", "c"]
+          missing_groups = [g for g in expected_groups if g not in present_groups]
           if scan_result and scan_result != "success":
               text = ("⚠️ جولة Amazon Now (الجيزة) لم تُحفظ:\n"
                       "• حالة هذه الجولة لم تصل إلى المستودع، فلا أرقام لها.\n"
                       "• الأرقام السابقة لا تُعرض حتى لا تُقرأ كأنها هذه الجولة.\n"
                       f"• نتيجة الفحص: {scan_result}")
+              if missing_groups:
+                  text += ("\n• ⚠️ مجموعة الفحص (" + ", ".join(missing_groups) +
+                           ") لم تُسجّل أرقامها هذه الجولة.")
               for cid in chats:
                   post_summary(text, cid)
               print(text)
@@ -330,6 +362,9 @@ jobs:
                   f"• حالة الجلسة: {'سليمة ✅' if healthy else 'تحذير ⚠️'}")
           if runner_counts:
               text += "\n• أرقام الفحص لم تُكتب هذه الجولة؛ عدد العروض من عدّاد التشغيل نفسه."
+          if missing_groups:
+              text += ("\n• ⚠️ مجموعة الفحص (" + ", ".join(missing_groups) +
+                       ") لم تُسجّل أرقامها هذه الجولة، والأرقام فوق أقل من جولة كاملة.")
           for cid in chats:
               post_summary(text, cid)
           print(text)
