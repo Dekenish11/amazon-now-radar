@@ -58,20 +58,12 @@ def send_combined_summary():
         except Exception:
             pass
 
-    if TOKEN and CHAT_ID and not found_any:
-        for cid in [c.strip() for c in CHAT_ID.split(",") if c.strip()]:
-            try:
-                requests.post(
-                    f"https://api.telegram.org/bot{TOKEN}/sendMessage",
-                    json={"chat_id": cid,
-                          "text": "⚠️ جولة Amazon Now:\n"
-                                  "• أرقام هذه الجولة لم تُكتب، فلا تُعرض أرقام أي جولة سابقة.\n"
-                                  "• العروض التي أُرسلت هذه الجولة محفوظة في الحالة ولا تُعاد.",
-                          "disable_web_page_preview": True},
-                    timeout=15,
-                )
-            except Exception:
-                pass
+    if not found_any:
+        # No message to him for this one: "your numbers were not written" is not
+        # something he can act on. Logged and annotated instead.
+        print("[numbers-not-written] Alexandria round produced no stats block "
+              "carrying this run id; nothing numeric was sent to any chat.")
+        print("::warning::[numbers-not-written] Alexandria round: no stats block for this run")
 
     if TOKEN and CHAT_ID and found_any:
         status_text = "سليمة ✅" if all_healthy else "تحذير ⚠️"

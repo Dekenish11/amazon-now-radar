@@ -251,13 +251,14 @@ jobs:
               if not bool(st.get("session_healthy", True)):
                   healthy = False
           if not fresh:
-              text = ("⚠️ جولة Amazon Now (مدينة نصر):\n"
-                      "• أرقام هذه الجولة لم تُكتب، فلا تُعرض أرقام أي جولة سابقة.\n"
-                      "• العروض التي أُرسلت هذه الجولة محفوظة في الحالة ولا تُعاد.")
-              for cid in chats:
-                  requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
-                                json={"chat_id": cid, "text": text}, timeout=20)
+              # No message to him for this one: "your numbers were not written" is
+              # something he cannot act on, and at 30 minutes it is worse than
+              # silence. It goes in the log and on the run summary instead, and the
+              # agent reads it there.
+              text = ("[numbers-not-written] Nasr round produced no stats block "
+                      "carrying this run id; nothing numeric was sent to any chat.")
               print(text)
+              print("::warning::" + text)
               step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
               if step_summary:
                   with open(step_summary, "a", encoding="utf-8") as fh:

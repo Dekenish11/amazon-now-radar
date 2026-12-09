@@ -128,4 +128,4 @@ jobs:
           done
           # A state commit that never reached origin is a lost round: say so instead
           # of finishing green with the work sitting in the runner.
-          [ "$pushed" = 1 ] || {{ echo "state commit could not be pushed after 6 tries"; exit 1; }}
+          [ "$pushed" = 1 ] || { echo "state commit could not be pushed after 6 tries"; exit 1; }
