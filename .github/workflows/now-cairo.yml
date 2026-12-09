@@ -5,11 +5,6 @@ name: amazon-now-cairo-radar
 # lives in addr2/sent_now_<group>.json and never mixes with the Alexandria run.
 on:
   workflow_dispatch: {}
-  schedule:
-    # Cairo is a whole number of hours from UTC (UTC+2 winter, UTC+3 summer),
-    # so minute 10 stays minute 10 locally all year: 10 minutes past each hour.
-    # Alexandria's round runs at :00, :20 and :40, so this never overlaps it.
-    - cron: "10 * * * *"
 
 permissions:
   contents: write

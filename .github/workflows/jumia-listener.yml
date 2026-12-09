@@ -6,8 +6,6 @@ name: jumia-listener
 
 on:
   workflow_dispatch: {}
-  schedule:
-    - cron: "*/10 * * * *"
 
 permissions:
   contents: read
