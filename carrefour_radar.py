@@ -175,6 +175,7 @@ EXTRA_PAGES = int((os.environ.get("EXTRA_PAGES") or "2").strip())
 CURSOR_KEY = "__cursor__"
 
 START_TS = time.time()
+PAGES_WALKED = 0
 
 
 def time_up():
@@ -470,6 +471,10 @@ def send_item(it, state, round_id, sent_here, send_stats):
         # are what tell a 429 apart from a bad image or a dead chat id.
         detail = " ".join((LAST_ERR or why or "send failed").split())[:140]
         send_stats["fails"].append(f"{pid}=send failed ({detail})")
+        # The summary shows only the first few, so keep the whole round's
+        # failures in a structured list that reaches the state file.
+        send_stats.setdefault("fail_details", []).append(
+            {"id": pid, "detail": detail, "ts": time.time()})
         print(f"send failed: {pid} {detail}")
 
 
@@ -550,6 +555,8 @@ def scan_main():
                     print(f"AREA CHECK [{area}]:", stats["areas"][area])
                 except Exception as e:
                     stats["areas"][area] = {"c": "", "h": f"err {e}"}
+            global PAGES_WALKED
+            PAGES_WALKED += 1
             fresh = [i for i in items if i["id"] not in scanned_ids]
             scanned_ids.update(i["id"] for i in items)
             per_label[label] = per_label.get(label, 0) + len(fresh)
@@ -650,6 +657,8 @@ def scan_main():
         "prio_alerts": send_stats["prio"],
         "send_failures": send_stats["fails"],
         "sent_deals": send_stats["sent"],
+        "pages": PAGES_WALKED,
+        "fail_details": send_stats.get("fail_details") or [],
         "og_used": OG_LOOKUPS["used"],
         "og_skipped": OG_LOOKUPS["skipped"],
         "scanned_ids": sorted(scanned_ids),
@@ -713,6 +722,25 @@ def report_main():
     alerts = sum(int(g.get("alerts_sent") or 0) for g in groups)
     prio_alerts = sum(int(g.get("prio_alerts") or 0) for g in groups)
     send_fail = [str(x) for g in groups for x in (g.get("send_failures") or [])]
+    # The only record of the 36 offers lost at 06:00 was inside a workflow
+    # artifact, which nobody can open afterwards. Every failed id now lands in
+    # the state with Telegram's own words and the time it failed, so the next
+    # loss is recoverable from the repo alone.
+    fails_detail = [d for g in groups for d in (g.get("fail_details") or [])]
+    if fails_detail:
+        prev_fails = dict(state.get("__send_failures__") or {})
+        now_f = time.time()
+        for d in fails_detail:
+            pid = str(d.get("id"))
+            rec = dict(prev_fails.get(pid) or {})
+            rec.update({"detail": str(d.get("detail") or "")[:160], "ts": now_f,
+                        "count": int(rec.get("count") or 0) + 1})
+            prev_fails[pid] = rec
+        cutoff = now_f - 7 * 86400
+        prev_fails = {k: v for k, v in prev_fails.items()
+                      if float((v or {}).get("ts") or 0) >= cutoff}
+        state["__send_failures__"] = dict(sorted(
+            prev_fails.items(), key=lambda kv: -float((kv[1] or {}).get("ts") or 0))[:300])
     og_skipped = sum(int(g.get("og_skipped") or 0) for g in groups)
     top = 0
     sent_ids = {str(s.get("id")) for g in groups for s in (g.get("sent_deals") or [])}
@@ -753,6 +781,10 @@ def report_main():
     cat_total = sum(v for k, v in per_label.items() if k in cat_labels)
     stops = [g["cursor"]["stop"] for g in groups if g.get("cursor") and g["cursor"].get("stop")]
     bad = [str(g["group"]) for g in groups if g["blocked"] or g["nav_failures"]]
+    empty_groups = [str(g["group"]) for g in groups if not (g.get("scanned_ids") or [])]
+    for gid in empty_groups:
+        if gid not in bad:
+            bad.append(gid)
     deals_by_label = {}
     for d in deals.values():
         k = d.get("label") or "?"
@@ -784,6 +816,9 @@ def report_main():
     if missing:
         bad.append("ما وصلش تقريرها: " + "، ".join(missing))
     status = "سليمة ✅" if not bad else f"مجموعات فيها مشاكل ⚠️: {', '.join(bad)}"
+    if empty_groups:
+        status += ("\n⚠️ مجموعات مفحصتش ولا منتج: " + "، ".join(empty_groups)
+                   + " (منطقتها مش ظاهرة في القايمة تحت)")
     send_line = ("الإرسال سليم ✅" if not send_fail
                  else f"⚠️ فشل إرسال {len(send_fail)}: " + ", ".join(send_fail[:3]))
     if og_skipped:

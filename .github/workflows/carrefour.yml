@@ -13,7 +13,7 @@ concurrency:
 env:
   MIN_DISCOUNT_PERCENT: "30"
   HEADED: "1"
-  MAX_RUN_SECONDS: "660"
+  MAX_RUN_SECONDS: "840"
   MAX_PAGES_PER_TARGET: "5"
   EXTRA_PAGES: "2"
   NUM_GROUPS: "8"
@@ -21,7 +21,7 @@ env:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
