@@ -44,6 +44,10 @@ MAX_PAGES = int((os.environ.get("MAX_PAGES_PER_TARGET") or "5").strip())
 # A product whose send keeps failing is retried for this many rounds, then
 # parked in the state with the count kept, so it cannot loop forever.
 MAX_RETRIES = int((os.environ.get("MAX_SEND_RETRIES") or "3").strip())
+# A product-page load per offer would eat the 900s round clock, so each group
+# may look up at most OG_MAX og:image URLs; past that the offer goes as text.
+OG_MAX = int((os.environ.get("OG_MAX_LOOKUPS") or "30").strip())
+OG_LOOKUPS = {"used": 0, "skipped": 0}
 REPEAT_DISCOUNT_JUMP = 5        # re-alert if discount grew by this many points
 PRICE_DROP_ALERT = 0.15         # re-alert if price fell 15%+ since last alert
 CACHE_TTL_DAYS = 7
@@ -433,8 +437,21 @@ def send_item(it, state, round_id, sent_here, send_stats):
     ok, why = False, ""
     try:
         photo = it.get("img")
-        if not photo and OG_LOOKUP:
-            photo = OG_LOOKUP(it["href"])
+        if not photo:
+            # One page load per offer is too expensive to do blindly: use the
+            # cached URL for this product first, then the capped lookup.
+            cache = state.get("__img__") or {}
+            photo = (cache.get(str(pid)) or {}).get("url")
+            if photo:
+                pass
+            elif OG_LOOKUP and OG_LOOKUPS["used"] < OG_MAX:
+                photo = OG_LOOKUP(it["href"])
+                OG_LOOKUPS["used"] += 1
+                if photo:
+                    cache[str(pid)] = {"url": photo, "ts": time.time()}
+                    state["__img__"] = cache
+            else:
+                OG_LOOKUPS["skipped"] += 1
         if photo:
             ok = tg_send_photo(photo, msg)
         if not ok:
@@ -633,6 +650,8 @@ def scan_main():
         "prio_alerts": send_stats["prio"],
         "send_failures": send_stats["fails"],
         "sent_deals": send_stats["sent"],
+        "og_used": OG_LOOKUPS["used"],
+        "og_skipped": OG_LOOKUPS["skipped"],
         "scanned_ids": sorted(scanned_ids),
         "per_label": per_label,
         "per_area": per_area,
@@ -694,6 +713,7 @@ def report_main():
     alerts = sum(int(g.get("alerts_sent") or 0) for g in groups)
     prio_alerts = sum(int(g.get("prio_alerts") or 0) for g in groups)
     send_fail = [str(x) for g in groups for x in (g.get("send_failures") or [])]
+    og_skipped = sum(int(g.get("og_skipped") or 0) for g in groups)
     top = 0
     sent_ids = {str(s.get("id")) for g in groups for s in (g.get("sent_deals") or [])}
     for it in deals.values():
@@ -766,6 +786,8 @@ def report_main():
     status = "سليمة ✅" if not bad else f"مجموعات فيها مشاكل ⚠️: {', '.join(bad)}"
     send_line = ("الإرسال سليم ✅" if not send_fail
                  else f"⚠️ فشل إرسال {len(send_fail)}: " + ", ".join(send_fail[:3]))
+    if og_skipped:
+        send_line += (f"\n• 📷 بدون صورة (حد {OG_MAX} بحث لكل مجموعة): {og_skipped} عرض")
     if retry or parked:
         send_line += (f"\n• 🔁 في انتظار إعادة المحاولة: {len(retry)} منتج"
                       + (f" | اتشالت بعد {MAX_RETRIES} محاولات: {', '.join(parked[:3])}"
