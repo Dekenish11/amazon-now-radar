@@ -459,5 +459,21 @@
   "TITLE_agrovate red plums": {
     "price": 75.95,
     "ts": 1796850795
+  },
+  "ASIN_B08WJJFYT6": {
+    "price": 168,
+    "ts": 1796850860
+  },
+  "PROD_B08WJJFYT6": {
+    "price": 168,
+    "ts": 1796850860
+  },
+  "IMG_41SEowUuWHL": {
+    "price": 168,
+    "ts": 1796850860
+  },
+  "TITLE_maxell magic tablets for dis": {
+    "price": 168,
+    "ts": 1796850860
   }
 }
