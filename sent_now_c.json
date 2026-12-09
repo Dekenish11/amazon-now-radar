@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2245,
-    "sent": 0,
+    "items": 2253,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48251102689",
-    "stats_written_at": 1796801548,
+    "run_id": "48253917866",
+    "stats_written_at": 1796802757,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -156,5 +156,21 @@
   "TITLE_pepsi fizz soft drink": {
     "price": 26,
     "ts": 1796789432
+  },
+  "ASIN_B0HMNLJ54Q": {
+    "price": 37,
+    "ts": 1796802379
+  },
+  "PROD_B0HMNLJ54Q": {
+    "price": 37,
+    "ts": 1796802379
+  },
+  "IMG_31ylnf7lpcL": {
+    "price": 37,
+    "ts": 1796802379
+  },
+  "TITLE_valley greens peeled garlic ": {
+    "price": 37,
+    "ts": 1796802379
   }
 }
