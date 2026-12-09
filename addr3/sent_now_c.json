@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2347,
+    "items": 2342,
     "sent": 2,
     "max_disc": 62,
     "session_healthy": true,
-    "run_id": "48416664698",
-    "stats_written_at": 1796854807,
+    "run_id": "48422118843",
+    "stats_written_at": 1796856591,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -414,19 +414,19 @@
   },
   "ASIN_B0HMNTB4PS": {
     "price": 35.5,
-    "ts": 1796854431
+    "ts": 1796856219
   },
   "PROD_B0HMNTB4PS": {
     "price": 35.5,
-    "ts": 1796854431
+    "ts": 1796856219
   },
   "IMG_3194pb6HWNL": {
     "price": 35.5,
-    "ts": 1796854431
+    "ts": 1796856219
   },
   "TITLE_valley greens cherry tomato ": {
     "price": 35.5,
-    "ts": 1796854431
+    "ts": 1796856219
   },
   "ASIN_B0G64H131Y": {
     "price": 20.95,
@@ -491,5 +491,21 @@
   "TITLE_pico black seed honey": {
     "price": 82.5,
     "ts": 1796854215
+  },
+  "ASIN_B0DKD7LK7S": {
+    "price": 55.51,
+    "ts": 1796855928
+  },
+  "PROD_B0DKD7LK7S": {
+    "price": 55.51,
+    "ts": 1796855928
+  },
+  "IMG_41iNphUb9CL": {
+    "price": 55.51,
+    "ts": 1796855928
+  },
+  "TITLE_portal elegant glass cup for": {
+    "price": 55.51,
+    "ts": 1796855928
   }
 }
