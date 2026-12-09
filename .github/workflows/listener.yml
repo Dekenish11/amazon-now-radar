@@ -25,7 +25,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: pip
       - run: pip install -r requirements.txt
       - name: Cache Playwright browsers
         uses: actions/cache@v4
@@ -40,7 +39,7 @@ jobs:
             echo "playwright install attempt $i failed or timed out"; sleep 5
           done
           [ "$ok" = 1 ] || exit 1
-      - name: Listen for Telegram commands (about 14 minutes, then the next run takes over)
+      - name: Listen for Telegram commands (about 12 minutes, then the next run takes over)
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
@@ -52,7 +51,7 @@ jobs:
               for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 3; done
             fi
           }
-          timeout 840 python tg_listener.py &
+          timeout 720 python tg_listener.py &
           LP=$!
           while kill -0 "$LP" 2>/dev/null; do
             sleep 45
