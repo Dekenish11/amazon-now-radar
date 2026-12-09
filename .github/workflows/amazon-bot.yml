@@ -68,11 +68,18 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git add -f amazon_config.json sent_amazon.json 2>/dev/null || true
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update amazon radar state [skip ci]" -- . ':(exclude).github'
+            # Commit these two files and nothing else. The 11:00 round lost its
+            # state because this commit also carried sent_now_a.json, which the
+            # other bots rewrite every few minutes, so the rebase conflicted on
+            # it five times in a row.
+            git commit -m "chore: update amazon radar state [skip ci]" -- amazon_config.json sent_amazon.json
+            # Nothing else in this tree is ours to push, and a dirty tree is
+            # what the autostash below would fight over.
+            git checkout -- . >/dev/null 2>&1 || true
             ok=0
             for i in 1 2 3 4 5; do
               git rebase --abort >/dev/null 2>&1 || true
-              if git pull -q --rebase --autostash origin main && git push -q origin HEAD:main; then ok=1; break; fi
+              if git pull -q --rebase origin main && git push -q origin HEAD:main; then ok=1; break; fi
               echo "state push attempt $i failed"
               sleep $((RANDOM % 8 + 2))
             done
