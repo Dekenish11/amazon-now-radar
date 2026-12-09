@@ -1,4 +1,37 @@
 {
- "ts": 1796848937,
- "receipts": []
+ "ts": 1796850740,
+ "receipts": [
+  {
+   "ts": 1796850373,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Agrovate Red Plums\n💰 75.95 جنيه بدل 123.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVGVCP",
+   "photo": true,
+   "message_id": 16996
+  },
+  {
+   "ts": 1796850374,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Agrovate Red Plums\n💰 75.95 جنيه بدل 123.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVGVCP",
+   "photo": true,
+   "message_id": 16997
+  },
+  {
+   "ts": 1796850374,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Agrovate Red Plums\n💰 75.95 جنيه بدل 123.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVGVCP",
+   "photo": true,
+   "message_id": 16999
+  },
+  {
+   "ts": 1796850374,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Agrovate Red Plums\n💰 75.95 جنيه بدل 123.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVGVCP",
+   "photo": true,
+   "message_id": 453
+  }
+ ]
 }

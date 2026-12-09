@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2247,
-    "sent": 0,
+    "items": 2228,
+    "sent": 1,
     "max_disc": 59,
     "session_healthy": true,
-    "run_id": "48398355656",
-    "stats_written_at": 1796848937,
+    "run_id": "48404048469",
+    "stats_written_at": 1796850740,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -411,5 +411,21 @@
   "TITLE_valley greens cherry tomato ": {
     "price": 38.5,
     "ts": 1796844985
+  },
+  "ASIN_B0FWCVGVCP": {
+    "price": 75.95,
+    "ts": 1796850374
+  },
+  "PROD_B0FWCVGVCP": {
+    "price": 75.95,
+    "ts": 1796850374
+  },
+  "IMG_21bRXqxfgdL": {
+    "price": 75.95,
+    "ts": 1796850374
+  },
+  "TITLE_agrovate red plums": {
+    "price": 75.95,
+    "ts": 1796850374
   }
 }
