@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1791,
+    "items": 1797,
     "sent": 1,
     "max_disc": 77,
     "session_healthy": true,
-    "run_id": "48261407868",
-    "stats_written_at": 1796805612,
+    "run_id": "48266246897",
+    "stats_written_at": 1796807416,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -158,18 +158,18 @@
   },
   "ASIN_B0BHZMYKFY": {
     "price": 48.3,
-    "ts": 1796805274
+    "ts": 1796807081
   },
   "PROD_B0BHZMYKFY": {
     "price": 48.3,
-    "ts": 1796805274
+    "ts": 1796807081
   },
   "IMG_41FibgdcePL": {
     "price": 48.3,
-    "ts": 1796805274
+    "ts": 1796807081
   },
   "TITLE_corona chocolate milk large ": {
     "price": 48.3,
-    "ts": 1796805274
+    "ts": 1796807081
   }
 }
