@@ -68,7 +68,7 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git add -f amazon_config.json sent_amazon.json 2>/dev/null || true
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update amazon radar state [skip ci]"
+            git commit -m "chore: update amazon radar state [skip ci]" -- . ':(exclude).github'
             ok=0
             for i in 1 2 3 4 5; do
               git rebase --abort >/dev/null 2>&1 || true

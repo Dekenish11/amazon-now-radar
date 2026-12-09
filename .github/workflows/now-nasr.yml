@@ -150,7 +150,7 @@ jobs:
               if [ -f "$f" ]; then git add -f "$f" 2>/dev/null || true; fi
             done
             if ! git diff --cached --quiet; then
-              git commit -qm "state nasr ${SCAN_GROUP}"
+              git commit -qm "state nasr ${SCAN_GROUP}" -- . ':(exclude).github'
             fi
             if git push -q origin HEAD:main; then pushed=1; break; fi
             sleep $((RANDOM % 8 + 2))
