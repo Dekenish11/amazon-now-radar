@@ -380,5 +380,21 @@
   "TITLE_mafaza chicken gazzard": {
     "price": 114.1,
     "ts": 1796838556
+  },
+  "ASIN_B0FWCVVMFH": {
+    "price": 32.5,
+    "ts": 1796843189
+  },
+  "PROD_B0FWCVVMFH": {
+    "price": 32.5,
+    "ts": 1796843189
+  },
+  "IMG_21s6aKxI3LL": {
+    "price": 32.5,
+    "ts": 1796843189
+  },
+  "TITLE_agrovate chinese garlic": {
+    "price": 32.5,
+    "ts": 1796843189
   }
 }
