@@ -183,6 +183,10 @@ jobs:
                   requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
                                 json={"chat_id": cid, "text": text}, timeout=20)
               print(text)
+              step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
+              if step_summary:
+                  with open(step_summary, "a", encoding="utf-8") as fh:
+                      fh.write(text + "\n")
               raise SystemExit(0)
           items = sent = top = 0
           areas = []
@@ -222,4 +226,10 @@ jobs:
               requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
                             json={"chat_id": cid, "text": text}, timeout=20)
           print(text)
+          # Also on the run's Summary page, so the round's own numbers can be read
+          # without opening the log viewer.
+          step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if step_summary:
+              with open(step_summary, "a", encoding="utf-8") as fh:
+                  fh.write(text + "\n")
           PY
