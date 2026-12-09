@@ -1,240 +1,287 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
+  "ASIN_B09H6LZR7Y": {
+    "price": 20.85,
+    "ts": 1796792408
+  },
+  "PROD_B09H6LZR7Y": {
+    "price": 20.85,
+    "ts": 1796792408
+  },
+  "IMG_41RudQSuHFL": {
+    "price": 20.85,
+    "ts": 1796792408
+  },
+  "TITLE_أكياس حفظ الطعام طازجة، 100 ": {
+    "price": 20.85,
+    "ts": 1796792408
+  },
+  "ASIN_B0DF6GZD8F": {
+    "price": 200.55,
+    "ts": 1796792410
+  },
+  "PROD_B0DF6GZD8F": {
+    "price": 200.55,
+    "ts": 1796792410
+  },
+  "IMG_319avJNHIhL": {
+    "price": 200.55,
+    "ts": 1796792410
+  },
+  "TITLE_تونر ميلكي مرطب من ديرماسي ل": {
+    "price": 200.55,
+    "ts": 1796792410
+  },
+  "ASIN_B08WJN65HC": {
+    "price": 39.9,
+    "ts": 1796792412
+  },
+  "PROD_B08WJN65HC": {
+    "price": 39.9,
+    "ts": 1796792412
+  },
+  "IMG_31f3b6xx5GL": {
+    "price": 39.9,
+    "ts": 1796792412
+  },
+  "TITLE_معطر جو ماجيك سبرايز برائحة ": {
+    "price": 39.9,
+    "ts": 1796792412
+  },
+  "ASIN_B0FWCVVMFH": {
+    "price": 32.5,
+    "ts": 1796792690
+  },
+  "PROD_B0FWCVVMFH": {
+    "price": 32.5,
+    "ts": 1796792690
+  },
+  "IMG_21s6aKxI3LL": {
+    "price": 32.5,
+    "ts": 1796792690
+  },
+  "TITLE_ثوم صيني مستورد من اجروفات، ": {
+    "price": 32.5,
+    "ts": 1796792690
+  },
+  "ASIN_B0FWCY234L": {
+    "price": 21.75,
+    "ts": 1796792692
+  },
+  "PROD_B0FWCY234L": {
+    "price": 21.75,
+    "ts": 1796792692
+  },
+  "IMG_21v4OhS2glL": {
+    "price": 21.75,
+    "ts": 1796792692
+  },
+  "TITLE_ليمون اجروفيت 250 جرام، مصر": {
+    "price": 21.75,
+    "ts": 1796792692
+  },
+  "ASIN_B08WJNNKC5": {
+    "price": 39.9,
+    "ts": 1796792759
+  },
+  "PROD_B08WJNNKC5": {
+    "price": 39.9,
+    "ts": 1796792759
+  },
+  "IMG_31NyW3drEqL": {
+    "price": 39.9,
+    "ts": 1796792759
+  },
+  "TITLE_معطر جو ويفز عود من ماكسيل 4": {
+    "price": 39.9,
+    "ts": 1796792759
+  },
+  "ASIN_B08X65P9S4": {
+    "price": 39.9,
+    "ts": 1796792762
+  },
+  "PROD_B08X65P9S4": {
+    "price": 39.9,
+    "ts": 1796792762
+  },
+  "IMG_31Vn0wepSwL": {
+    "price": 39.9,
+    "ts": 1796792762
+  },
+  "TITLE_بخاخ معطر جو فاخر من ماكسيل ": {
+    "price": 39.9,
+    "ts": 1796792762
+  },
+  "ASIN_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1796792764
+  },
+  "PROD_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1796792764
+  },
+  "IMG_31fjQuSETXL": {
+    "price": 92.63,
+    "ts": 1796792764
+  },
+  "TITLE_معطر اكوا سينسيشن روز جولد م": {
+    "price": 92.63,
+    "ts": 1796792764
+  },
+  "ASIN_B0CYDWTVN6": {
+    "price": 78.45,
+    "ts": 1796792766
+  },
+  "PROD_B0CYDWTVN6": {
+    "price": 78.45,
+    "ts": 1796792766
+  },
+  "IMG_41UPKmPGb4L": {
+    "price": 78.45,
+    "ts": 1796792766
+  },
+  "TITLE_معطر جو مانجو عويس ايروسول م": {
+    "price": 78.45,
+    "ts": 1796792766
+  },
+  "ASIN_B07QB4FG5M": {
+    "price": 342.33,
+    "ts": 1796792889
+  },
+  "PROD_B07QB4FG5M": {
+    "price": 342.33,
+    "ts": 1796792889
+  },
+  "IMG_21Ca6mN3B4L": {
+    "price": 342.33,
+    "ts": 1796792889
+  },
+  "TITLE_زجاجة افينت مضادة للمغص من ف": {
+    "price": 342.33,
+    "ts": 1796792889
+  },
+  "ASIN_B0D429542W": {
+    "price": 26,
+    "ts": 1796792899
+  },
+  "PROD_B0D429542W": {
+    "price": 26,
+    "ts": 1796792899
+  },
+  "IMG_31PwYjbvKwL": {
+    "price": 26,
+    "ts": 1796792899
+  },
+  "TITLE_مشروب منكه من بيبسي بنكهة ال": {
+    "price": 26,
+    "ts": 1796792899
+  },
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2254,
+    "items": 2257,
     "sent": 0,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48326624168",
-    "stats_written_at": 1796827951,
+    "run_id": "48326017340",
+    "stats_written_at": 1796827768,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
-  },
-  "ASIN_B09H6LZR7Y": {
-    "price": 20.85,
-    "ts": 1796788914
-  },
-  "PROD_B09H6LZR7Y": {
-    "price": 20.85,
-    "ts": 1796788914
-  },
-  "IMG_41RudQSuHFL": {
-    "price": 20.85,
-    "ts": 1796788914
-  },
-  "TITLE_other fresh keeping bags foo": {
-    "price": 20.85,
-    "ts": 1796788914
-  },
-  "ASIN_B0BB7X1XTV": {
-    "price": 31,
-    "ts": 1796789173
-  },
-  "PROD_B0BB7X1XTV": {
-    "price": 31,
-    "ts": 1796789173
-  },
-  "IMG_41BcneErDGL": {
-    "price": 31,
-    "ts": 1796789173
-  },
-  "TITLE_mafa carrot 1 kg": {
-    "price": 31,
-    "ts": 1796789173
-  },
-  "ASIN_B0FWCY234L": {
-    "price": 21.75,
-    "ts": 1796789175
-  },
-  "PROD_B0FWCY234L": {
-    "price": 21.75,
-    "ts": 1796789175
-  },
-  "IMG_21v4OhS2glL": {
-    "price": 21.75,
-    "ts": 1796789175
-  },
-  "TITLE_agrovate fresh lemons": {
-    "price": 21.75,
-    "ts": 1796789175
-  },
-  "ASIN_B08X65P9S4": {
-    "price": 39.9,
-    "ts": 1796789250
-  },
-  "PROD_B08X65P9S4": {
-    "price": 39.9,
-    "ts": 1796789250
-  },
-  "IMG_31Vn0wepSwL": {
-    "price": 39.9,
-    "ts": 1796789250
-  },
-  "TITLE_maxell luxury air freshener ": {
-    "price": 39.9,
-    "ts": 1796789250
-  },
-  "ASIN_B08WJNNKC5": {
-    "price": 39.9,
-    "ts": 1796789251
-  },
-  "PROD_B08WJNNKC5": {
-    "price": 39.9,
-    "ts": 1796789251
-  },
-  "IMG_31NyW3drEqL": {
-    "price": 39.9,
-    "ts": 1796789251
-  },
-  "TITLE_maxell waves oud air freshen": {
-    "price": 39.9,
-    "ts": 1796789251
-  },
-  "ASIN_B08WJN65HC": {
-    "price": 39.9,
-    "ts": 1796789253
-  },
-  "PROD_B08WJN65HC": {
-    "price": 39.9,
-    "ts": 1796789253
-  },
-  "IMG_31f3b6xx5GL": {
-    "price": 39.9,
-    "ts": 1796789253
-  },
-  "TITLE_maxell magic sprays air fres": {
-    "price": 39.9,
-    "ts": 1796789253
-  },
-  "ASIN_B07G8LX535": {
-    "price": 41.75,
-    "ts": 1796789255
-  },
-  "PROD_B07G8LX535": {
-    "price": 41.75,
-    "ts": 1796789255
-  },
-  "IMG_51wty1M0aTL": {
-    "price": 41.75,
-    "ts": 1796789255
-  },
-  "TITLE_fine kitchen tissue paper su": {
-    "price": 41.75,
-    "ts": 1796789255
-  },
-  "ASIN_B07QB4FG5M": {
-    "price": 342.33,
-    "ts": 1796789411
-  },
-  "PROD_B07QB4FG5M": {
-    "price": 342.33,
-    "ts": 1796789411
-  },
-  "IMG_21Ca6mN3B4L": {
-    "price": 342.33,
-    "ts": 1796789411
-  },
-  "TITLE_avent philips anti colic red": {
-    "price": 342.33,
-    "ts": 1796789411
-  },
-  "ASIN_B0D429542W": {
-    "price": 26,
-    "ts": 1796789432
-  },
-  "PROD_B0D429542W": {
-    "price": 26,
-    "ts": 1796789432
-  },
-  "IMG_31PwYjbvKwL": {
-    "price": 26,
-    "ts": 1796789432
-  },
-  "TITLE_pepsi fizz soft drink": {
-    "price": 26,
-    "ts": 1796789432
+    "area": "الجيزة"
   },
   "ASIN_B0HMNLJ54Q": {
     "price": 37,
-    "ts": 1796802379
+    "ts": 1796794536
   },
   "PROD_B0HMNLJ54Q": {
     "price": 37,
-    "ts": 1796802379
+    "ts": 1796794536
   },
   "IMG_31ylnf7lpcL": {
     "price": 37,
-    "ts": 1796802379
+    "ts": 1796794536
   },
   "TITLE_valley greens peeled garlic ": {
     "price": 37,
-    "ts": 1796802379
+    "ts": 1796794536
   },
   "ASIN_B0HMNCDK5Y": {
     "price": 45,
-    "ts": 1796803316
+    "ts": 1796798980
   },
   "PROD_B0HMNCDK5Y": {
     "price": 45,
-    "ts": 1796803316
+    "ts": 1796798980
   },
   "IMG_31GqnaG4hjL": {
     "price": 45,
-    "ts": 1796803316
+    "ts": 1796798980
   },
   "TITLE_valley greens navel orange 1": {
     "price": 45,
-    "ts": 1796803316
+    "ts": 1796798980
   },
   "ASIN_B08WJPYF33": {
     "price": 39.9,
-    "ts": 1796804855
+    "ts": 1796800483
   },
   "PROD_B08WJPYF33": {
     "price": 39.9,
-    "ts": 1796804855
+    "ts": 1796800483
   },
   "IMG_31dXJpn6HcL": {
     "price": 39.9,
-    "ts": 1796804855
+    "ts": 1796800483
   },
-  "TITLE_معطر جو ماجيك سبرايز برائحة ": {
+  "TITLE_maxell magic sprays air fres": {
     "price": 39.9,
-    "ts": 1796804855
+    "ts": 1796800483
   },
-  "ASIN_B0HMNTG79D": {
-    "price": 13.5,
-    "ts": 1796828785
+  "ASIN_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796824975
   },
-  "PROD_B0HMNTG79D": {
-    "price": 13.5,
-    "ts": 1796828785
+  "PROD_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796824975
   },
-  "IMG_31tSdjfHbuL": {
-    "price": 13.5,
-    "ts": 1796828785
+  "IMG_41BcneErDGL": {
+    "price": 31,
+    "ts": 1796824975
   },
-  "TITLE_valley greens balady lemon 2": {
-    "price": 13.5,
-    "ts": 1796828785
+  "TITLE_mafa carrot 1 kg": {
+    "price": 31,
+    "ts": 1796824975
   },
-  "ASIN_B0HMNMDJ9S": {
-    "price": 25,
-    "ts": 1796828788
+  "ASIN_B07G8LX535": {
+    "price": 41.75,
+    "ts": 1796825043
   },
-  "PROD_B0HMNMDJ9S": {
-    "price": 25,
-    "ts": 1796828788
+  "PROD_B07G8LX535": {
+    "price": 41.75,
+    "ts": 1796825043
   },
-  "IMG_41s3f5qR2cL": {
-    "price": 25,
-    "ts": 1796828788
+  "IMG_51wty1M0aTL": {
+    "price": 41.75,
+    "ts": 1796825043
   },
-  "TITLE_valley greens iceberg lettuc": {
-    "price": 25,
-    "ts": 1796828788
+  "TITLE_fine kitchen tissue paper su": {
+    "price": 41.75,
+    "ts": 1796825043
+  },
+  "ASIN_B01N6K5YUZ": {
+    "price": 393.7,
+    "ts": 1796828943
+  },
+  "PROD_B01N6K5YUZ": {
+    "price": 393.7,
+    "ts": 1796828943
+  },
+  "IMG_31Ckuh2g0FL": {
+    "price": 393.7,
+    "ts": 1796828943
+  },
+  "TITLE_maybelline new york fit me m": {
+    "price": 393.7,
+    "ts": 1796828943
   }
 }
