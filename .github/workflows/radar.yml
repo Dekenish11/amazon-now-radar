@@ -74,28 +74,32 @@ jobs:
           if git show origin/main:sent_now.json > /tmp/shared.json 2>/dev/null; then
             python /tmp/sync.py /tmp/shared.json
           fi
-          git add -f "sent_now_${SCAN_GROUP}.json" 2>/dev/null || true
-          if ! git diff --cached --quiet; then
-            git commit -qm "state ${SCAN_GROUP}"
-            for i in 1 2 3 4 5 6; do
-              # A failed rebase leaves a rebase-merge directory behind, and every
-              # later attempt then fails for that reason alone. Clear it first.
-              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
-                git rebase --abort 2>/dev/null || rm -rf .git/rebase-merge .git/rebase-apply
-              fi
-              if git pull -q --rebase origin main; then
-                git push -q origin HEAD:main && break
-              else
-                # Only this run's own state files can conflict; keep the copy this
-                # run just wrote and finish the rebase instead of losing the round.
-                git checkout --theirs -- . 2>/dev/null || true
-                git add -A 2>/dev/null || true
-                GIT_EDITOR=true git rebase --continue 2>/dev/null || git rebase --abort 2>/dev/null || true
-                git push -q origin HEAD:main && break
-              fi
-              sleep $((RANDOM % 8 + 2))
+          files="sent_now_${SCAN_GROUP}.json"
+          pushed=0
+          for i in 1 2 3 4 5 6; do
+            # Carry this round's state files outside git, then rebuild the attempt
+            # on the newest origin/main. A dirty index, a leftover rebase directory
+            # or a rejected push from the previous attempt cannot poison the next.
+            rm -rf /tmp/statepush && mkdir -p /tmp/statepush
+            for f in $files; do
+              [ -f "$f" ] && mkdir -p "/tmp/statepush/$(dirname "$f")" && cp -f "$f" "/tmp/statepush/$(dirname "$f")/" || true
             done
-          fi
+            git rebase --abort 2>/dev/null || true
+            rm -rf .git/rebase-merge .git/rebase-apply
+            if ! git fetch -q origin main; then sleep 5; continue; fi
+            git reset -q --hard origin/main
+            git clean -qfd . >/dev/null 2>&1 || true
+            cp -rf /tmp/statepush/. . 2>/dev/null || true
+            git add -f $files 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -qm "state ${SCAN_GROUP}"
+            fi
+            if git push -q origin HEAD:main; then pushed=1; break; fi
+            sleep $((RANDOM % 8 + 2))
+          done
+          # A state commit that never reached origin is a lost round: say so instead
+          # of finishing green with the work sitting in the runner.
+          [ "$pushed" = 1 ] || {{ echo "state commit could not be pushed after 6 tries"; exit 1; }}
   summary:
     needs: scan
     if: ${{ !cancelled() }}

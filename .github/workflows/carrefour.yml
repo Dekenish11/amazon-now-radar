@@ -103,21 +103,29 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add -f sent_carrefour.json 2>/dev/null || true
-          if git diff --cached --quiet; then
-            echo "no state change this round"
-            exit 0
-          fi
-          git commit -qm "state carrefour"
-          ok=0
-          for i in 1 2 3 4 5; do
-            git rebase --abort >/dev/null 2>&1 || true
-            if git pull -q --rebase origin main && git push -q origin HEAD:main; then ok=1; break; fi
-            echo "state push attempt $i failed"
+          files="sent_carrefour.json"
+          pushed=0
+          for i in 1 2 3 4 5 6; do
+            # Carry this round's state files outside git, then rebuild the attempt
+            # on the newest origin/main. A dirty index, a leftover rebase directory
+            # or a rejected push from the previous attempt cannot poison the next.
+            rm -rf /tmp/statepush && mkdir -p /tmp/statepush
+            for f in $files; do
+              [ -f "$f" ] && mkdir -p "/tmp/statepush/$(dirname "$f")" && cp -f "$f" "/tmp/statepush/$(dirname "$f")/" || true
+            done
+            git rebase --abort 2>/dev/null || true
+            rm -rf .git/rebase-merge .git/rebase-apply
+            if ! git fetch -q origin main; then sleep 5; continue; fi
+            git reset -q --hard origin/main
+            git clean -qfd . >/dev/null 2>&1 || true
+            cp -rf /tmp/statepush/. . 2>/dev/null || true
+            git add -f $files 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -qm "state carrefour"
+            fi
+            if git push -q origin HEAD:main; then pushed=1; break; fi
             sleep $((RANDOM % 8 + 2))
           done
-          if [ "$ok" != 1 ]; then
-            echo "::error::state push failed - this round's state was NOT saved, the next round will re-alert these products"
-            exit 1
-          fi
-          echo "state saved"
+          # A state commit that never reached origin is a lost round: say so instead
+          # of finishing green with the work sitting in the runner.
+          [ "$pushed" = 1 ] || {{ echo "state commit could not be pushed after 6 tries"; exit 1; }}
