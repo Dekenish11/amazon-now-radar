@@ -201,6 +201,21 @@ jobs:
           import json, os, glob, requests
           token = (os.environ.get("NOW_TELEGRAM_TOKEN") or "").strip()
           chats = [c.strip() for c in (os.environ.get("NOW_CHAT_ID") or "").split(",") if c.strip()]
+          def post_summary(text, cid, tries=3):
+              # A connection reset must not cost the other chats their summary:
+              # the 13:30 round died on its third post and one owner chat got nothing.
+              import time as _t
+              for i in range(tries):
+                  try:
+                      r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                                        json={"chat_id": cid, "text": text}, timeout=20)
+                      if r.status_code == 200:
+                          return True
+                      print("summary send status", r.status_code, "chat", cid)
+                  except Exception as e:
+                      print("summary send error", type(e).__name__, "chat", cid, "try", i + 1)
+                  _t.sleep(3 * (i + 1))
+              return False
 
           # A round whose state never reached origin must not report numbers at
           # all: the files on main would be the PREVIOUS round's, and printing
@@ -223,8 +238,7 @@ jobs:
                       "• الأرقام السابقة لا تُعرض حتى لا تُقرأ كأنها هذه الجولة.\n"
                       f"• نتيجة الفحص: {scan_result}")
               for cid in chats:
-                  requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
-                                json={"chat_id": cid, "text": text}, timeout=20)
+                  post_summary(text, cid)
               print(text)
               step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
               if step_summary:
@@ -303,8 +317,7 @@ jobs:
           if runner_counts:
               text += "\n• أرقام الفحص لم تُكتب هذه الجولة؛ عدد العروض من عدّاد التشغيل نفسه."
           for cid in chats:
-              requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
-                            json={"chat_id": cid, "text": text}, timeout=20)
+              post_summary(text, cid)
           print(text)
           # Also on the run's Summary page, so the round's own numbers can be read
           # without opening the log viewer.
