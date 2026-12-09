@@ -300,5 +300,21 @@
   "TITLE_valley greens cucumber 1kg": {
     "price": 27.25,
     "ts": 1796833317
+  },
+  "ASIN_B0G3VN22VP": {
+    "price": 26.5,
+    "ts": 1796835964
+  },
+  "PROD_B0G3VN22VP": {
+    "price": 26.5,
+    "ts": 1796835964
+  },
+  "IMG_311UlFMEyCL": {
+    "price": 26.5,
+    "ts": 1796835964
+  },
+  "TITLE_fresh pick cucumber": {
+    "price": 26.5,
+    "ts": 1796835964
   }
 }
