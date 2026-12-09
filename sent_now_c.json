@@ -395,5 +395,21 @@
   "TITLE_fresh source red apple": {
     "price": 45.5,
     "ts": 1796838231
+  },
+  "ASIN_B0FWC9LTW3": {
+    "price": 209.3,
+    "ts": 1796838379
+  },
+  "PROD_B0FWC9LTW3": {
+    "price": 209.3,
+    "ts": 1796838379
+  },
+  "IMG_41EYef3XTJL": {
+    "price": 209.3,
+    "ts": 1796838379
+  },
+  "TITLE_mafaza chicken shish": {
+    "price": 209.3,
+    "ts": 1796838379
   }
 }
