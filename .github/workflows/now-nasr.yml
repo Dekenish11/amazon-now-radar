@@ -81,18 +81,26 @@ jobs:
           path: ~/.cache/ms-playwright
           key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
       - name: Install Playwright (bounded retry)
-        # Same fix as now-cairo: the Cairo 19:00 round lost a group here when
-        # attempt 1 timed out at 240s and the next two failed in seconds because
-        # they retried straight into the same broken apt/download window. Real
-        # backoff between attempts, same three tries and same 240s cap.
+        # A killed apt leaves the dpkg lock held, and every later --with-deps
+        # attempt then dies in about six seconds with exit code 100. Four rounds
+        # were lost that way on 2026-12-09 (Cairo twice, Giza, Carrefour). Clear
+        # the lock before each retry, and make the last attempt browser-only so a
+        # broken apt cannot cost the round its scan; the browser itself is cached,
+        # so a retry only has to survive the OS packages.
         run: |
-          delays=(20 60)
           ok=0
           for i in 1 2 3; do
-            if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            if [ "$i" = 3 ]; then
+              echo "attempt 3: browser only, no OS packages"
+              if timeout 180 playwright install chromium; then ok=1; break; fi
+            else
+              if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            fi
             echo "playwright install attempt $i failed or timed out"
+            sudo rm -f /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock /var/cache/apt/archives/lock 2>/dev/null || true
+            sudo timeout 60 dpkg --configure -a >/dev/null 2>&1 || true
             if [ "$i" -lt 3 ]; then
-              d=${delays[$((i-1))]}
+              if [ "$i" = 1 ]; then d=20; else d=60; fi
               echo "backing off ${d}s before attempt $((i+1))"
               sleep "$d"
             fi
@@ -275,7 +283,11 @@ jobs:
                       present_groups.append(base[len("sent_now_"):-len(".json")])
           expected_groups = ["a", "b", "c"]
           missing_groups = [g for g in expected_groups if g not in present_groups]
-          if scan_result and scan_result != "success":
+          # Only when NOTHING was recorded is the round genuinely unsaved. When
+          # some groups saved and one did not, the numbers below are real but
+          # partial, and he gets them with the dead group named: a "nothing was
+          # saved" notice would be false for the groups that did run and did send.
+          if scan_result and scan_result != "success" and not present_groups:
               text = ("⚠️ جولة Amazon Now (الجيزة) لم تُحفظ:\n"
                       "• حالة هذه الجولة لم تصل إلى المستودع، فلا أرقام لها.\n"
                       "• الأرقام السابقة لا تُعرض حتى لا تُقرأ كأنها هذه الجولة.\n"
@@ -364,7 +376,9 @@ jobs:
               text += "\n• أرقام الفحص لم تُكتب هذه الجولة؛ عدد العروض من عدّاد التشغيل نفسه."
           if missing_groups:
               text += ("\n• ⚠️ مجموعة الفحص (" + ", ".join(missing_groups) +
-                       ") لم تُسجّل أرقامها هذه الجولة، والأرقام فوق أقل من جولة كاملة.")
+                       ") لم تُسجّل أرقامها هذه الجولة، والأرقام فوق أقل من جولة كاملة"
+                       " (كتبت أرقامها " + str(len(present_groups)) + " من " +
+                       str(len(expected_groups)) + " مجموعات).")
           for cid in chats:
               post_summary(text, cid)
           print(text)

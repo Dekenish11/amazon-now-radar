@@ -49,11 +49,29 @@ jobs:
           path: ~/.cache/ms-playwright
           key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
       - name: Install Playwright (bounded retry)
+        # A killed apt leaves the dpkg lock held, and every later --with-deps
+        # attempt then dies in about six seconds with exit code 100. Four rounds
+        # were lost that way on 2026-12-09 (Cairo twice, Giza, Carrefour). Clear
+        # the lock before each retry, and make the last attempt browser-only so a
+        # broken apt cannot cost the round its scan; the browser itself is cached,
+        # so a retry only has to survive the OS packages.
         run: |
           ok=0
           for i in 1 2 3; do
-            if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
-            echo "playwright install attempt $i failed or timed out"; sleep 5
+            if [ "$i" = 3 ]; then
+              echo "attempt 3: browser only, no OS packages"
+              if timeout 180 playwright install chromium; then ok=1; break; fi
+            else
+              if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            fi
+            echo "playwright install attempt $i failed or timed out"
+            sudo rm -f /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock /var/cache/apt/archives/lock 2>/dev/null || true
+            sudo timeout 60 dpkg --configure -a >/dev/null 2>&1 || true
+            if [ "$i" -lt 3 ]; then
+              if [ "$i" = 1 ]; then d=20; else d=60; fi
+              echo "backing off ${d}s before attempt $((i+1))"
+              sleep "$d"
+            fi
           done
           [ "$ok" = 1 ] || exit 1
       - name: Chat list (owner chats + the Carrefour channel)

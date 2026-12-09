@@ -52,17 +52,26 @@ jobs:
           path: ~/.cache/ms-playwright
           key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
       - name: Install Playwright (bounded retry)
-        # The 19:00 round lost group c here: attempt 1 timed out at 240s and the
-        # next two failed in seconds because they retried straight into the same
-        # broken apt/download window. Real backoff between attempts, same 3 tries.
+        # A killed apt leaves the dpkg lock held, and every later --with-deps
+        # attempt then dies in about six seconds with exit code 100. Four rounds
+        # were lost that way on 2026-12-09 (Cairo twice, Giza, Carrefour). Clear
+        # the lock before each retry, and make the last attempt browser-only so a
+        # broken apt cannot cost the round its scan; the browser itself is cached,
+        # so a retry only has to survive the OS packages.
         run: |
-          delays=(20 60)
           ok=0
           for i in 1 2 3; do
-            if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            if [ "$i" = 3 ]; then
+              echo "attempt 3: browser only, no OS packages"
+              if timeout 180 playwright install chromium; then ok=1; break; fi
+            else
+              if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            fi
             echo "playwright install attempt $i failed or timed out"
+            sudo rm -f /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock /var/cache/apt/archives/lock 2>/dev/null || true
+            sudo timeout 60 dpkg --configure -a >/dev/null 2>&1 || true
             if [ "$i" -lt 3 ]; then
-              d=${delays[$((i-1))]}
+              if [ "$i" = 1 ]; then d=20; else d=60; fi
               echo "backing off ${d}s before attempt $((i+1))"
               sleep "$d"
             fi
@@ -221,7 +230,9 @@ jobs:
               text += "\n• أرقام الفحص لم تُكتب هذه الجولة؛ عدد العروض من عدّاد التشغيل نفسه."
           if missing:
               text += ("\n• ⚠️ جولة ناقصة: مجموعة الفحص (" + ", ".join(missing) +
-                       ") لم تُسجّل أرقامها، والأرقام فوق أقل من جولة كاملة.")
+                       ") لم تُسجّل أرقامها، والأرقام فوق أقل من جولة كاملة"
+                       " (كتبت أرقامها " + str(len(fresh_groups)) + " من " +
+                       str(len(expected_groups)) + " مجموعات).")
           elif scan_result and scan_result != "success":
               text += ("\n• ⚠️ جولة ناقصة: خطوة في الفحص فشلت (" + scan_result +
                        ")، والأرقام فوق قد تكون أقل من جولة كاملة.")
