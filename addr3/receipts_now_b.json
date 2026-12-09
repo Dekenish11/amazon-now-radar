@@ -1,4 +1,37 @@
 {
- "ts": 1796856425,
- "receipts": []
+ "ts": 1796858245,
+ "receipts": [
+  {
+   "ts": 1796858170,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Nestle Sweetened Condensed Milk\n💰 119.69 جنيه بدل 226.85\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BBW3MNH2",
+   "photo": true,
+   "message_id": 17172
+  },
+  {
+   "ts": 1796858170,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Nestle Sweetened Condensed Milk\n💰 119.69 جنيه بدل 226.85\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BBW3MNH2",
+   "photo": true,
+   "message_id": 17173
+  },
+  {
+   "ts": 1796858170,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Nestle Sweetened Condensed Milk\n💰 119.69 جنيه بدل 226.85\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BBW3MNH2",
+   "photo": true,
+   "message_id": 17174
+  },
+  {
+   "ts": 1796858171,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Nestle Sweetened Condensed Milk\n💰 119.69 جنيه بدل 226.85\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BBW3MNH2",
+   "photo": true,
+   "message_id": 497
+  }
+ ]
 }

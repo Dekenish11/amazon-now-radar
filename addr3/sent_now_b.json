@@ -147,12 +147,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1783,
-    "sent": 0,
+    "items": 1784,
+    "sent": 1,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48422118843",
-    "stats_written_at": 1796856425,
+    "run_id": "48427249110",
+    "stats_written_at": 1796858243,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -171,5 +171,21 @@
   "TITLE_fuchs فرشاة فوكس انتردنت too": {
     "price": 28.5,
     "ts": 1796824802
+  },
+  "ASIN_B0BBW3MNH2": {
+    "price": 119.69,
+    "ts": 1796858171
+  },
+  "PROD_B0BBW3MNH2": {
+    "price": 119.69,
+    "ts": 1796858171
+  },
+  "IMG_51mNeq0gVqL": {
+    "price": 119.69,
+    "ts": 1796858171
+  },
+  "TITLE_nestle sweetened condensed m": {
+    "price": 119.69,
+    "ts": 1796858171
   }
 }
