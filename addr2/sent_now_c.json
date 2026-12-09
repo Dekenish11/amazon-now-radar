@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2253,
-    "sent": 0,
+    "items": 2246,
+    "sent": 2,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48324579963",
-    "stats_written_at": 1796827360,
+    "run_id": "48330756504",
+    "stats_written_at": 1796829136,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -235,5 +235,37 @@
   "TITLE_valley greens peeled garlic ": {
     "price": 37,
     "ts": 1796803573
+  },
+  "ASIN_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1796828770
+  },
+  "PROD_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1796828770
+  },
+  "IMG_31tSdjfHbuL": {
+    "price": 13.5,
+    "ts": 1796828770
+  },
+  "TITLE_valley greens balady lemon 2": {
+    "price": 13.5,
+    "ts": 1796828770
+  },
+  "ASIN_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1796828773
+  },
+  "PROD_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1796828773
+  },
+  "IMG_41s3f5qR2cL": {
+    "price": 25,
+    "ts": 1796828773
+  },
+  "TITLE_valley greens iceberg lettuc": {
+    "price": 25,
+    "ts": 1796828773
   }
 }

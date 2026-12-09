@@ -1,4 +1,69 @@
 {
- "ts": 1796827360,
- "receipts": []
+ "ts": 1796829136,
+ "receipts": [
+  {
+   "ts": 1796828769,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Balady Lemon 250g\n💰 13.5 جنيه بدل 22\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTG79D",
+   "photo": true,
+   "message_id": 16582
+  },
+  {
+   "ts": 1796828770,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Balady Lemon 250g\n💰 13.5 جنيه بدل 22\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTG79D",
+   "photo": true,
+   "message_id": 16583
+  },
+  {
+   "ts": 1796828770,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Balady Lemon 250g\n💰 13.5 جنيه بدل 22\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTG79D",
+   "photo": true,
+   "message_id": 16584
+  },
+  {
+   "ts": 1796828770,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Balady Lemon 250g\n💰 13.5 جنيه بدل 22\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTG79D",
+   "photo": true,
+   "message_id": 357
+  },
+  {
+   "ts": 1796828771,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Iceberg Lettuce 1pc\n💰 25 جنيه بدل 44.9\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNMDJ9S",
+   "photo": true,
+   "message_id": 16585
+  },
+  {
+   "ts": 1796828772,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Iceberg Lettuce 1pc\n💰 25 جنيه بدل 44.9\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNMDJ9S",
+   "photo": true,
+   "message_id": 16586
+  },
+  {
+   "ts": 1796828772,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Iceberg Lettuce 1pc\n💰 25 جنيه بدل 44.9\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNMDJ9S",
+   "photo": true,
+   "message_id": 16587
+  },
+  {
+   "ts": 1796828773,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Iceberg Lettuce 1pc\n💰 25 جنيه بدل 44.9\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNMDJ9S",
+   "photo": true,
+   "message_id": 358
+  }
+ ]
 }
