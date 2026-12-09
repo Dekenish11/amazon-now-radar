@@ -3,8 +3,8 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2002,
-    "sent": 3,
+    "items": 2004,
+    "sent": 2,
     "max_disc": 61,
     "session_healthy": true,
     "area": "CAIRO_OR_GIZA"
@@ -43,19 +43,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796790901
+    "ts": 1796792693
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796790901
+    "ts": 1796792693
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796790901
+    "ts": 1796792693
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796790901
+    "ts": 1796792693
   },
   "ASIN_B07QZNNQZ2": {
     "price": 18.38,
@@ -267,19 +267,19 @@
   },
   "ASIN_B099BLYWBX": {
     "price": 30.68,
-    "ts": 1796791142
+    "ts": 1796792923
   },
   "PROD_B099BLYWBX": {
     "price": 30.68,
-    "ts": 1796791142
+    "ts": 1796792923
   },
   "IMG_41pGp44PHzL": {
     "price": 30.68,
-    "ts": 1796791142
+    "ts": 1796792923
   },
   "TITLE_prima ballpoint pen 25 blue ": {
     "price": 30.68,
-    "ts": 1796791142
+    "ts": 1796792923
   },
   "ASIN_B0C2KHCNNZ": {
     "price": 217.35,
