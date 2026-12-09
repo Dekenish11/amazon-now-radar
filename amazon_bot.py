@@ -6,6 +6,8 @@ import time
 import asyncio
 import urllib.parse
 import requests
+
+import state_ckpt
 from playwright.async_api import async_playwright
 from aiogram import Bot, Dispatcher, F
 from aiogram.filters import CommandStart
@@ -29,6 +31,12 @@ WEBHOOK_URL = (os.environ.get("TELEGRAM_WEBHOOK_URL") or "").strip()
 
 CONFIG_FILE = "amazon_config.json"
 STATE_FILE = "sent_amazon.json"
+
+# The round's record has to survive a round that is killed. The state file is
+# written after every accepted send, and this pushes it to origin every couple
+# of minutes while the scan is still running, so a job timeout loses at most
+# the last couple of minutes instead of the whole round.
+CKPT = state_ckpt.Checkpointer([STATE_FILE, CONFIG_FILE], interval=120, label="electronics")
 CACHE_TTL_DAYS = 14
 MAX_REALISTIC_DISCOUNT = 100
 REPEAT_OVERRIDE_DISCOUNT = 66  # لا يُعاد إرسال نفس المنتج إلا لو نزل عليه خصم أكبر من 66% بسعر أقل
@@ -126,8 +134,9 @@ def load_sent() -> dict:
 
 
 def save_sent(data: dict):
-    with open(STATE_FILE, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
+    # Atomic: a kill mid-write must leave the previous complete file, not half
+    # a JSON document that the next round cannot read.
+    state_ckpt.atomic_write_json(STATE_FILE, data, indent=2)
 
 
 # ================= حالات الإدخال (FSM) =================
@@ -423,6 +432,13 @@ async def dispatch_items(items: list, sec_name: str, min_disc: int, shared: dict
             sent_count += 1
             shared["total_sent"] += 1
             print(f"   ✅ أُرسل [{sec_name} | {disc}%]: {it['title'][:45]} ({curr_p} ج)")
+            # Record the send the moment Telegram accepts it, not at the end of
+            # the round: a killed round must not offer this product again.
+            try:
+                save_sent(shared["sent_deals"])
+                CKPT.touch()
+            except Exception as e:
+                print(f"⚠️ تعذر حفظ الحالة بعد الإرسال: {e}")
             await asyncio.sleep(0.5)
     return sent_count
 
@@ -932,10 +948,15 @@ async def main():
         return
 
     if "--once" in sys.argv:
-        await drain_pending_telegram_updates()
-        res = await run_amazon_scan(notify_summary=True)
-        await bot.session.close()
-        print(f"🏁 انتهى الفحص الفردي: {res}")
+        CKPT.start()
+        try:
+            await drain_pending_telegram_updates()
+            res = await run_amazon_scan(notify_summary=True)
+            print(f"🏁 انتهى الفحص الفردي: {res}")
+        finally:
+            CKPT.flush()
+            CKPT.stop()
+            await bot.session.close()
         return
 
     print("🤖 بوت رادار أمازون شغال بلوحة الأزرار الثابتة 24/7...")

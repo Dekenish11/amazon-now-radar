@@ -87,6 +87,36 @@ bot.send_round_summary = _owners_only(bot.send_round_summary)
 bot.maybe_send_cookie_alert = _owners_only(bot.maybe_send_cookie_alert)
 
 
+# The round's record must survive a round that is killed. amazon_now_bot.py
+# writes its state file only at the end of a round, so a job timeout or a
+# cancellation loses every offer it already sent and the next round sends them
+# again. His file stays untouched: record_deal_keys() is the point where a send
+# has just been accepted, so wrap it, save the state right there, and let the
+# background checkpointer push it to origin every couple of minutes.
+import state_ckpt
+
+CKPT = state_ckpt.Checkpointer([bot.STATE_FILE], interval=120, label="now-" + str(bot.SCAN_GROUP))
+
+_orig_record_deal_keys = bot.record_deal_keys
+
+
+def _record_deal_keys_and_save(sent_deals, candidate_keys, price):
+    _orig_record_deal_keys(sent_deals, candidate_keys, price)
+    try:
+        bot.save_sent(sent_deals)
+        CKPT.touch()
+    except Exception as e:
+        print("state save after send failed:", e)
+
+
+bot.record_deal_keys = _record_deal_keys_and_save
+
+
 if __name__ == "__main__":
-    bot.main()
+    CKPT.start()
+    try:
+        bot.main()
+    finally:
+        CKPT.flush()
+        CKPT.stop()
     sys.exit(0)

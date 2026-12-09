@@ -44,6 +44,9 @@ jobs:
           [ "$ok" = 1 ] || exit 1
 
       - name: Run Amazon Deals Radar
+        # A step timeout stops the scan a few minutes before the job timeout, so
+        # the run ends by itself and the save step below still gets to run.
+        timeout-minutes: 26
         env:
           AMAZON_TELEGRAM_TOKEN: ${{ secrets.AMAZON_TELEGRAM_TOKEN || secrets.TELEGRAM_TOKEN }}
           AMAZON_CHAT_ID: ${{ secrets.AMAZON_CHAT_ID || secrets.CHAT_ID || secrets.NOW_CHAT_ID }}
@@ -52,12 +55,25 @@ jobs:
         run: python amazon_bot.py --once
 
       - name: Save config and sent deals cache
+        # always(): a cancelled or timed-out round still has to save the state it
+        # wrote during the round. Without this the save step is skipped and the
+        # next round offers everything again.
+        if: ${{ always() }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add -f amazon_config.json sent_amazon.json 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "chore: update amazon radar state [skip ci]"
-            git pull --rebase origin main || true
-            git push
+            ok=0
+            for i in 1 2 3 4 5; do
+              git rebase --abort >/dev/null 2>&1 || true
+              if git pull -q --rebase --autostash origin main && git push -q origin HEAD:main; then ok=1; break; fi
+              echo "state push attempt $i failed"
+              sleep $((RANDOM % 8 + 2))
+            done
+            if [ "$ok" != 1 ]; then
+              echo "::error::state push failed - this round's state was NOT saved, the next round will re-alert these products"
+              exit 1
+            fi
           fi
