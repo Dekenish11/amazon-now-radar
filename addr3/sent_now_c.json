@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2340,
-    "sent": 0,
+    "items": 2341,
+    "sent": 1,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "48351288163",
-    "stats_written_at": 1796834980,
+    "run_id": "48357596845",
+    "stats_written_at": 1796836781,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -347,5 +347,21 @@
   "TITLE_valley greens cucumber 1kg": {
     "price": 27.25,
     "ts": 1796832525
+  },
+  "ASIN_B0G3VN22VP": {
+    "price": 26.5,
+    "ts": 1796836411
+  },
+  "PROD_B0G3VN22VP": {
+    "price": 26.5,
+    "ts": 1796836411
+  },
+  "IMG_311UlFMEyCL": {
+    "price": 26.5,
+    "ts": 1796836411
+  },
+  "TITLE_fresh pick cucumber": {
+    "price": 26.5,
+    "ts": 1796836411
   }
 }

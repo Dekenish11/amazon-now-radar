@@ -1,4 +1,37 @@
 {
- "ts": 1796834980,
- "receipts": []
+ "ts": 1796836781,
+ "receipts": [
+  {
+   "ts": 1796836407,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 26.5 جنيه بدل 44.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP",
+   "photo": true,
+   "message_id": 16743
+  },
+  {
+   "ts": 1796836407,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 26.5 جنيه بدل 44.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP",
+   "photo": true,
+   "message_id": 16744
+  },
+  {
+   "ts": 1796836408,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 26.5 جنيه بدل 44.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP",
+   "photo": true,
+   "message_id": 16745
+  },
+  {
+   "ts": 1796836411,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 26.5 جنيه بدل 44.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP",
+   "photo": false,
+   "message_id": 395
+  }
+ ]
 }
