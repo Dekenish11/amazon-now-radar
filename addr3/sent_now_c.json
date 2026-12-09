@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2334,
-    "sent": 0,
-    "max_disc": 57,
+    "items": 2326,
+    "sent": 1,
+    "max_disc": 59,
     "session_healthy": true,
-    "run_id": "48375988121",
-    "stats_written_at": 1796842181,
+    "run_id": "48387999106",
+    "stats_written_at": 1796845766,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -411,5 +411,21 @@
   "TITLE_mafaza chicken shish": {
     "price": 209.3,
     "ts": 1796838379
+  },
+  "ASIN_B0HMNTB4PS": {
+    "price": 38.5,
+    "ts": 1796845402
+  },
+  "PROD_B0HMNTB4PS": {
+    "price": 38.5,
+    "ts": 1796845402
+  },
+  "IMG_3194pb6HWNL": {
+    "price": 38.5,
+    "ts": 1796845402
+  },
+  "TITLE_valley greens cherry tomato ": {
+    "price": 38.5,
+    "ts": 1796845402
   }
 }

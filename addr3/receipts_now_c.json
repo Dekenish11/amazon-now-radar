@@ -1,4 +1,37 @@
 {
- "ts": 1796843566,
- "receipts": []
+ "ts": 1796845766,
+ "receipts": [
+  {
+   "ts": 1796845401,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 59% في أمازون ناو\n📦 Valley Greens - Cherry Tomato 250g\n💰 38.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
+   "photo": true,
+   "message_id": 16911
+  },
+  {
+   "ts": 1796845401,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 59% في أمازون ناو\n📦 Valley Greens - Cherry Tomato 250g\n💰 38.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
+   "photo": true,
+   "message_id": 16912
+  },
+  {
+   "ts": 1796845401,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 59% في أمازون ناو\n📦 Valley Greens - Cherry Tomato 250g\n💰 38.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
+   "photo": true,
+   "message_id": 16913
+  },
+  {
+   "ts": 1796845402,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 59% في أمازون ناو\n📦 Valley Greens - Cherry Tomato 250g\n💰 38.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
+   "photo": true,
+   "message_id": 434
+  }
+ ]
 }
