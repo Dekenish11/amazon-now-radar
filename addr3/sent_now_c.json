@@ -179,10 +179,26 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2217,
-    "sent": 11,
-    "max_disc": 58,
+    "items": 2207,
+    "sent": 1,
+    "max_disc": 57,
     "session_healthy": true,
-    "area": "OTHER"
+    "area": "مدينة نصر"
+  },
+  "ASIN_B0HMNLJ54Q": {
+    "price": 37,
+    "ts": 1796794536
+  },
+  "PROD_B0HMNLJ54Q": {
+    "price": 37,
+    "ts": 1796794536
+  },
+  "IMG_31ylnf7lpcL": {
+    "price": 37,
+    "ts": 1796794536
+  },
+  "TITLE_valley greens peeled garlic ": {
+    "price": 37,
+    "ts": 1796794536
   }
 }
