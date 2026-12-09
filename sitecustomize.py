@@ -48,6 +48,12 @@ def _record(url, kw, r):
             except Exception:
                 rec["error"] = "no body"
         _RECS.append(rec)
+        # One flushed line per send: the bots buffer stdout, so without this
+        # a round's sends all land in the log at the moment the process exits
+        # and the send time cannot be read back from the log.
+        print("tg-send ts=%s chat=%s status=%s text=%s" % (
+            rec.get("ts"), rec.get("chat"), rec.get("status"),
+            str(rec.get("caption") or "").replace("\n", " ")[:60]), flush=True)
     except Exception:
         pass
 

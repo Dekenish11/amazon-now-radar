@@ -10,6 +10,10 @@ concurrency:
   group: amazon-radar-scan
   cancel-in-progress: false
 
+env:
+  # the send-recording wrapper in sitecustomize.py needs to be importable
+  PYTHONPATH: ${{ github.workspace }}
+
 jobs:
   scan-amazon:
     runs-on: ubuntu-latest

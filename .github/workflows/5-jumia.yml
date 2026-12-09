@@ -15,6 +15,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  # the send-recording wrapper in sitecustomize.py needs to be importable
+  PYTHONPATH: ${{ github.workspace }}
   MIN_DISCOUNT_PERCENT: "70"
   HEADED: "1"
   MAX_RUN_SECONDS: "720"
