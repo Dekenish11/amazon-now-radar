@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2344,
-    "sent": 0,
+    "items": 2347,
+    "sent": 1,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "48338568527",
-    "stats_written_at": 1796831411,
+    "run_id": "48344903543",
+    "stats_written_at": 1796833154,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -331,5 +331,21 @@
   "TITLE_maxell magic tropical air fr": {
     "price": 39.9,
     "ts": 1796829291
+  },
+  "ASIN_B0HMNLM8KV": {
+    "price": 27.25,
+    "ts": 1796832525
+  },
+  "PROD_B0HMNLM8KV": {
+    "price": 27.25,
+    "ts": 1796832525
+  },
+  "IMG_31nWUUjROEL": {
+    "price": 27.25,
+    "ts": 1796832525
+  },
+  "TITLE_valley greens cucumber 1kg": {
+    "price": 27.25,
+    "ts": 1796832525
   }
 }
