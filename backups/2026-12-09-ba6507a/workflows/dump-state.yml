@@ -1,0 +1,43 @@
+name: dump-state
+
+# Maintenance helper: prints the state files a past run uploaded as artifacts,
+# so a round whose state never landed can still be reconciled by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      runs:
+        description: 'Comma separated run ids'
+        required: true
+      prefix:
+        description: 'Artifact name prefix (state-nasr)'
+        required: false
+        default: 'state-nasr'
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: print state files from the artifacts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUNS: ${{ inputs.runs }}
+          PREFIX: ${{ inputs.prefix }}
+        run: |
+          set -u
+          for r in $(echo "$RUNS" | tr ',' ' '); do
+            for g in a b c; do
+              name="$PREFIX-$g-$r"
+              echo "=== $name"
+              aid=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$r/artifacts" \
+                      --jq ".artifacts[] | select(.name==\"$name\") | .id" 2>/dev/null | head -1)
+              if [ -z "$aid" ]; then echo "no artifact $name"; continue; fi
+              gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$aid/zip" > /tmp/s.zip
+              rm -rf /tmp/x && mkdir -p /tmp/x && unzip -o -q /tmp/s.zip -d /tmp/x
+              find /tmp/x -name '*.json' -print -exec cat {} \; -exec echo \;
+            done
+          done

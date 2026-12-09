@@ -1,0 +1,242 @@
+name: amazon-now-cairo-radar
+
+# Second Amazon Now session, for the Cairo delivery address.
+# His script is untouched: it runs from addr2/ so its "already sent" state
+# lives in addr2/sent_now_<group>.json and never mixes with the Alexandria run.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: now-cairo
+  cancel-in-progress: false
+
+env:
+  NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
+  NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+  AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES_CAIRO }}
+  MIN_DISCOUNT_PERCENT: "35"
+  REPEAT_HIGH_DISCOUNT_MIN: "60"
+  MAX_RUN_SECONDS: "1140"
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [a, b, c]
+    env:
+      SCAN_GROUP: ${{ matrix.group }}
+      NOW_OWNER_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+      # Receipts: sitecustomize.py at the repo root records every Telegram
+      # response (message id or error) without changing the bot's own code.
+      PYTHONPATH: ${{ github.workspace }}
+      TG_RECEIPTS_OUT: ${{ github.workspace }}/addr2/receipts_now_${{ matrix.group }}.json
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Subscribers (add every /start chat to the send list)
+        env:
+          SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+        run: python tg_subs.py export-env --bot now
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - name: Install Playwright (bounded retry)
+        # A killed apt leaves the dpkg lock held, and every later --with-deps
+        # attempt then dies in about six seconds with exit code 100. Four rounds
+        # were lost that way on 2026-12-09 (Cairo twice, Giza, Carrefour). Clear
+        # the lock before each retry, and make the last attempt browser-only so a
+        # broken apt cannot cost the round its scan; the browser itself is cached,
+        # so a retry only has to survive the OS packages.
+        run: |
+          ok=0
+          for i in 1 2 3; do
+            if [ "$i" = 3 ]; then
+              echo "attempt 3: browser only, no OS packages"
+              if timeout 180 playwright install chromium; then ok=1; break; fi
+            else
+              if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            fi
+            echo "playwright install attempt $i failed or timed out"
+            sudo rm -f /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock /var/cache/apt/archives/lock 2>/dev/null || true
+            sudo timeout 60 dpkg --configure -a >/dev/null 2>&1 || true
+            if [ "$i" -lt 3 ]; then
+              if [ "$i" = 1 ]; then d=20; else d=60; fi
+              echo "backing off ${d}s before attempt $((i+1))"
+              sleep "$d"
+            fi
+          done
+          [ "$ok" = 1 ] || exit 1
+      - name: Radar scan (Cairo session, group ${{ matrix.group }})
+        run: |
+          mkdir -p addr2
+          cd addr2
+          python ../now_runner.py
+      - name: Save state
+        if: ${{ always() }}
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          files="addr2/sent_now_${SCAN_GROUP}.json addr2/receipts_now_${SCAN_GROUP}.json"
+          pushed=0
+          for i in 1 2 3 4 5 6; do
+            # Carry this round's state files outside git, then rebuild the attempt
+            # on the newest origin/main. A dirty index, a leftover rebase directory
+            # or a rejected push from the previous attempt cannot poison the next.
+            rm -rf /tmp/statepush && mkdir -p /tmp/statepush
+            for f in $files; do
+              [ -f "$f" ] && mkdir -p "/tmp/statepush/$(dirname "$f")" && cp -f "$f" "/tmp/statepush/$(dirname "$f")/" || true
+            done
+            git rebase --abort 2>/dev/null || true
+            rm -rf .git/rebase-merge .git/rebase-apply
+            if ! git fetch -q origin main; then sleep 5; continue; fi
+            git reset -q --hard origin/main
+            git clean -qfd . >/dev/null 2>&1 || true
+            cp -rf /tmp/statepush/. . 2>/dev/null || true
+            # One path at a time: a path in the list that this round did not
+            # write (addr3/abort_area.txt only exists when the area guard fired)
+            # makes a single "git add" stage NOTHING and exit non-zero, which
+            # silently turned the whole state save into a green no-op.
+            for f in $files; do
+              if [ -f "$f" ]; then git add -f "$f" 2>/dev/null || true; fi
+            done
+            if ! git diff --cached --quiet; then
+              git commit -qm "state cairo ${SCAN_GROUP}" -- . ':(exclude).github'
+            fi
+            if git push -q origin HEAD:main; then pushed=1; break; fi
+            sleep $((RANDOM % 8 + 2))
+          done
+          # A state commit that never reached origin is a lost round: say so instead
+          # of finishing green with the work sitting in the runner.
+          [ "$pushed" = 1 ] || { echo "state commit could not be pushed after 6 tries"; exit 1; }
+  summary:
+    needs: scan
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Cairo round summary
+        env:
+          # Loads sitecustomize so this step's Telegram sends print a
+          # flushed tg-send line; without it the summary sends are
+          # invisible in the log.
+          PYTHONPATH: ${{ github.workspace }}
+          NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
+          NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+          RUN_ID: ${{ github.run_id }}
+          # A matrix group that dies before it scans never writes a stats block,
+          # so the summary needs the aggregate job result too.
+          SCAN_RESULT: ${{ needs.scan.result }}
+        run: |
+          python - <<'PY'
+          import json, os, glob, requests
+          token = (os.environ.get("NOW_TELEGRAM_TOKEN") or "").strip()
+          chats = [c.strip() for c in (os.environ.get("NOW_CHAT_ID") or "").split(",") if c.strip()]
+          def post_summary(text, cid, tries=3):
+              # A connection reset must not cost the other chats their summary:
+              # the 13:30 round died on its third post and one owner chat got nothing.
+              import time as _t
+              for i in range(tries):
+                  try:
+                      r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                                        json={"chat_id": cid, "text": text}, timeout=20)
+                      if r.status_code == 200:
+                          return True
+                      print("summary send status", r.status_code, "chat", cid)
+                  except Exception as e:
+                      print("summary send error", type(e).__name__, "chat", cid, "try", i + 1)
+                  _t.sleep(3 * (i + 1))
+              return False
+          run_id = (os.environ.get("RUN_ID") or "").strip()
+          items = sent = top = 0
+          areas = []
+          healthy = True
+          fresh = 0
+          fresh_groups = []
+          runner_counts = False
+          for f in sorted(glob.glob("addr2/sent_now_*.json")):
+              try:
+                  st = (json.load(open(f, encoding="utf-8")) or {}).get("__LAST_STATS__") or {}
+              except Exception:
+                  continue
+              if not st:
+                  continue
+              # Only this run's own block may be reported. A block without this
+              # run's id is the previous round's numbers.
+              if str(st.get("run_id") or "") != run_id:
+                  continue
+              fresh += 1
+              base = os.path.basename(f)
+              if base.startswith("sent_now_") and base.endswith(".json"):
+                  fresh_groups.append(base[len("sent_now_"):-len(".json")])
+              if str(st.get("stats_source") or "bot") != "bot":
+                  runner_counts = True
+              sent += int(st.get("sent", 0) or 0)
+              if st.get("items") is not None:
+                  items += int(st.get("items") or 0)
+              if st.get("max_disc") is not None:
+                  top = max(top, int(st.get("max_disc") or 0))
+              areas.append(str(st.get("area", "NOT_CHECKED")))
+              if not bool(st.get("session_healthy", True)):
+                  healthy = False
+          if not fresh:
+              # Logged, never messaged: he cannot act on "numbers not written".
+              text = ("[numbers-not-written] Cairo round produced no stats block "
+                      "carrying this run id; nothing numeric was sent to any chat.")
+              print(text)
+              print("::warning::" + text)
+              raise SystemExit(0)
+          # A dead session scans nothing, and the bot has already sent the owners
+          # the renew-your-cookies alert. A "0 products, 0 offers" summary adds
+          # nothing on top of that and reads as a broken round, so it is logged,
+          # not sent.
+          if items == 0 and not healthy:
+              text = ("[dead-session] Cairo round scanned 0 products with an "
+                      "unhealthy session; the summary was not sent to any chat.")
+              print(text)
+              print("::warning::" + text)
+              raise SystemExit(0)
+          # Name a group that never scanned instead of letting its absence read
+          # as a quiet round. Expected letters mirror the matrix above.
+          expected_groups = ["a", "b", "c"]
+          missing = [g for g in expected_groups if g not in fresh_groups]
+          scan_result = (os.environ.get("SCAN_RESULT") or "").strip()
+          ok = all(a == "CAIRO_OR_GIZA" for a in areas)
+          area_line = "📍 المنطقة: القاهرة ✅" if ok else f"📍 المنطقة: ⚠️ مش القاهرة ({', '.join(sorted(set(areas)))})"
+          text = ("🏁 انتهت جولة Amazon Now (القاهرة):\n"
+                  f"• المنتجات المفحوصة: {items}\n"
+                  f"• العروض المُرسلة: {sent}\n"
+                  f"• أعلى خصم: {top}%\n"
+                  f"• {area_line}\n"
+                  f"• حالة الجلسة: {'سليمة ✅' if healthy else 'تحذير ⚠️'}")
+          if runner_counts:
+              text += "\n• أرقام الفحص لم تُكتب هذه الجولة؛ عدد العروض من عدّاد التشغيل نفسه."
+          if missing:
+              text += ("\n• ⚠️ جولة ناقصة: مجموعة الفحص (" + ", ".join(missing) +
+                       ") لم تُسجّل أرقامها، والأرقام فوق أقل من جولة كاملة"
+                       " (كتبت أرقامها " + str(len(fresh_groups)) + " من " +
+                       str(len(expected_groups)) + " مجموعات).")
+          elif scan_result and scan_result != "success":
+              text += ("\n• ⚠️ جولة ناقصة: خطوة في الفحص فشلت (" + scan_result +
+                       ")، والأرقام فوق قد تكون أقل من جولة كاملة.")
+          for cid in chats:
+              post_summary(text, cid)
+          print(text)
+          PY
