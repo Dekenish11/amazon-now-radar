@@ -114,7 +114,14 @@ jobs:
           git add -f "addr3/sent_now_${SCAN_GROUP}.json" "addr3/receipts_now_${SCAN_GROUP}.json" "addr3/cookie_shape.txt" 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -qm "state nasr ${SCAN_GROUP}"
-            for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((RANDOM % 8 + 2)); done
+            pushed=0
+            for i in 1 2 3 4 5 6; do
+              if git pull -q --rebase origin main && git push -q origin HEAD:main; then pushed=1; break; fi
+              sleep $((RANDOM % 8 + 2))
+            done
+            # A state commit that never reached origin is a lost round: say so
+            # instead of finishing green with the work sitting in the runner.
+            [ "$pushed" = 1 ] || { echo "state commit could not be pushed after 6 tries"; exit 1; }
           fi
 
   summary:
