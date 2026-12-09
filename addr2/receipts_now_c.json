@@ -1,4 +1,37 @@
 {
- "ts": 1796832762,
- "receipts": []
+ "ts": 1796834542,
+ "receipts": [
+  {
+   "ts": 1796833914,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Cucumber 1kg\n💰 27.25 جنيه بدل 45\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLM8KV",
+   "photo": true,
+   "message_id": 16689
+  },
+  {
+   "ts": 1796833914,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Cucumber 1kg\n💰 27.25 جنيه بدل 45\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLM8KV",
+   "photo": true,
+   "message_id": 16690
+  },
+  {
+   "ts": 1796833914,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Cucumber 1kg\n💰 27.25 جنيه بدل 45\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLM8KV",
+   "photo": true,
+   "message_id": 16691
+  },
+  {
+   "ts": 1796833915,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Cucumber 1kg\n💰 27.25 جنيه بدل 45\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLM8KV",
+   "photo": true,
+   "message_id": 383
+  }
+ ]
 }
