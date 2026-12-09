@@ -51,9 +51,10 @@ OG_LOOKUPS = {"used": 0, "skipped": 0}
 REPEAT_DISCOUNT_JUMP = 5        # re-alert if discount grew by this many points
 PRICE_DROP_ALERT = 0.15         # re-alert if price fell 15%+ since last alert
 # A very deep discount is worth showing again every round it is found, the way
-# Amazon Now treats its own high-discount band (there it is 60). Below this
-# number the rule above stands: a bigger discount or a real price drop.
-REPEAT_HIGH_DISCOUNT_MIN = int((os.environ.get("REPEAT_HIGH_DISCOUNT_MIN") or "70").strip())
+# Amazon Now treats its own high-discount band. Below this number the rule above
+# stands: a bigger discount or a real price drop. Mohamed set it to 60 on
+# 2026-12-09, the same band Amazon Now uses, after first saying 70.
+REPEAT_HIGH_DISCOUNT_MIN = int((os.environ.get("REPEAT_HIGH_DISCOUNT_MIN") or "60").strip())
 CACHE_TTL_DAYS = 7
 STATE_FILE = "sent_carrefour.json"
 
@@ -375,7 +376,7 @@ def alert_worthy(prev, discount, price):
     """Same rule the round used before: new, a bigger discount, or a real drop."""
     if not prev:
         return True
-    # 70% and above goes out every round it is found, whatever was sent before
+    # 60% and above goes out every round it is found, whatever was sent before
     # and whatever the price did. This is the one bypass Carrefour has.
     if discount >= REPEAT_HIGH_DISCOUNT_MIN:
         return True
