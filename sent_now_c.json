@@ -1,5 +1,4 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "ASIN_B09H6LZR7Y": {
     "price": 20.85,
     "ts": 1796792408
@@ -180,14 +179,14 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2238,
-    "sent": 1,
+    "items": 2324,
+    "sent": 0,
     "max_disc": 59,
     "session_healthy": true,
-    "run_id": "48404042704",
-    "stats_written_at": 1796850744,
+    "run_id": "48399712058",
+    "stats_written_at": 1796849407,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0HMNLJ54Q": {
     "price": 37,
@@ -414,20 +413,20 @@
     "ts": 1796838379
   },
   "ASIN_B0HMNTB4PS": {
-    "price": 38.5,
-    "ts": 1796845402
+    "price": 35.5,
+    "ts": 1796850793
   },
   "PROD_B0HMNTB4PS": {
-    "price": 38.5,
-    "ts": 1796845402
+    "price": 35.5,
+    "ts": 1796850793
   },
   "IMG_3194pb6HWNL": {
-    "price": 38.5,
-    "ts": 1796845402
+    "price": 35.5,
+    "ts": 1796850793
   },
   "TITLE_valley greens cherry tomato ": {
-    "price": 38.5,
-    "ts": 1796845402
+    "price": 35.5,
+    "ts": 1796850793
   },
   "ASIN_B0G64H131Y": {
     "price": 20.95,
@@ -445,68 +444,20 @@
     "price": 20.95,
     "ts": 1796847205
   },
-  "ASIN_B0HGN3G1H7": {
-    "price": 82.6,
-    "ts": 1796847841
-  },
-  "PROD_B0HGN3G1H7": {
-    "price": 82.6,
-    "ts": 1796847841
-  },
-  "IMG_51x3EwnmtML": {
-    "price": 82.6,
-    "ts": 1796847841
-  },
-  "TITLE_mafaza texas marinated wing ": {
-    "price": 82.6,
-    "ts": 1796847841
-  },
-  "ASIN_B0G3TVP9DK": {
-    "price": 60.2,
-    "ts": 1796847967
-  },
-  "PROD_B0G3TVP9DK": {
-    "price": 60.2,
-    "ts": 1796847967
-  },
-  "IMG_31MXcU8l01L": {
-    "price": 60.2,
-    "ts": 1796847967
-  },
-  "TITLE_fresh pick cantalope": {
-    "price": 60.2,
-    "ts": 1796847967
-  },
-  "ASIN_B0FWC9LTVS": {
-    "price": 114.1,
-    "ts": 1796848115
-  },
-  "PROD_B0FWC9LTVS": {
-    "price": 114.1,
-    "ts": 1796848115
-  },
-  "IMG_51WZlFrdhhL": {
-    "price": 114.1,
-    "ts": 1796848115
-  },
-  "TITLE_mafaza chicken gazzard": {
-    "price": 114.1,
-    "ts": 1796848115
-  },
   "ASIN_B0FWCVGVCP": {
     "price": 75.95,
-    "ts": 1796850375
+    "ts": 1796850795
   },
   "PROD_B0FWCVGVCP": {
     "price": 75.95,
-    "ts": 1796850375
+    "ts": 1796850795
   },
   "IMG_21bRXqxfgdL": {
     "price": 75.95,
-    "ts": 1796850375
+    "ts": 1796850795
   },
   "TITLE_agrovate red plums": {
     "price": 75.95,
-    "ts": 1796850375
+    "ts": 1796850795
   }
 }
