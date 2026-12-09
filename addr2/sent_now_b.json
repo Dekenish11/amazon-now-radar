@@ -3,8 +3,8 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1811,
-    "sent": 4,
+    "items": 1808,
+    "sent": 1,
     "max_disc": 55,
     "session_healthy": true,
     "area": "CAIRO_OR_GIZA"
@@ -72,5 +72,21 @@
   "TITLE_feba balsam plus sensitive d": {
     "price": 47.25,
     "ts": 1796789438
+  },
+  "ASIN_B0DDY896Z5": {
+    "price": 57.75,
+    "ts": 1796790953
+  },
+  "PROD_B0DDY896Z5": {
+    "price": 57.75,
+    "ts": 1796790953
+  },
+  "IMG_31xU-fau6aL": {
+    "price": 57.75,
+    "ts": 1796790953
+  },
+  "TITLE_eva man look expert masculin": {
+    "price": 57.75,
+    "ts": 1796790953
   }
 }
