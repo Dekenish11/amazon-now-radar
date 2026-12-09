@@ -1,0 +1,70 @@
+name: scripts-backup
+
+# Daily snapshot of the radar scripts and workflow files into
+# backups/<date>-<sha>/, so a copy exists inside the repo without anyone asking.
+# It only ever writes under backups/. It does not touch the live workflows, the
+# state files, any secret, or anything the radar rounds read: a snapshot holds
+# *.py, requirements.txt and the workflow files, and nothing else.
+on:
+  schedule:
+    # 02:17 UTC = 04:17 Africa/Cairo, well clear of the radar round times.
+    - cron: '17 2 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scripts-backup
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Commit the dated snapshot
+        run: |
+          set -e
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            # Rebuild the attempt on the newest origin/main: the radar rounds
+            # push state to main every few minutes and would otherwise race us.
+            git rebase --abort 2>/dev/null || true
+            rm -rf .git/rebase-merge .git/rebase-apply
+            if ! git fetch -q origin main; then sleep 5; continue; fi
+            git reset -q --hard origin/main
+            sha=$(git rev-parse --short HEAD)
+            dest="backups/$(date -u +%Y-%m-%d)-$sha"
+            if [ -d "$dest" ]; then
+              echo "snapshot $dest already exists; nothing to do"
+              exit 0
+            fi
+            mkdir -p "$dest/scripts" "$dest/workflows"
+            cp -f *.py requirements.txt "$dest/scripts/"
+            cp -f .github/workflows/*.yml "$dest/workflows/"
+            {
+              echo "Radar scripts backup"
+              echo "===================="
+              echo ""
+              echo "Source repo: Dekenish11/amazon-now-radar"
+              echo "Head:        $(git rev-parse HEAD)"
+              echo "Short:       $sha"
+              echo "Taken:       $(date -u '+%Y-%m-%d %H:%M UTC')"
+              echo ""
+              echo "scripts/    every .py at the repo root, plus requirements.txt"
+              echo "workflows/  every workflow file as it is at the head above"
+              echo ""
+              echo "No tokens, cookies, passwords, chat IDs or state data are in these"
+              echo "files. The workflows name GitHub secrets and never contain a value."
+            } > "$dest/README.txt"
+            printf '%s\n' "$dest" > backups/LATEST.txt
+            git add -f "$dest" backups/LATEST.txt
+            git commit -qm "backup: snapshot $(basename "$dest")"
+            if git push -q origin HEAD:main; then pushed=1; break; fi
+            sleep $((RANDOM % 8 + 2))
+          done
+          [ "$pushed" = 1 ] || { echo "backup commit could not be pushed after 5 tries"; exit 1; }

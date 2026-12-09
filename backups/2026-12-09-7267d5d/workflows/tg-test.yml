@@ -1,0 +1,56 @@
+name: tg-test
+
+# One forced send through the Carrefour radar's own tg_send, to the owner
+# chats only, so a delivery question can be answered with a real Telegram
+# message id. The chat ids come from the repo secrets, never from this file.
+# Fires when this file changes; the result is committed as tg_test_result.json.
+on:
+  push:
+    paths:
+      - '.github/workflows/tg-test.yml'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Forced test send through the radar tg_send
+        env:
+          CARREFOUR_TELEGRAM_TOKEN: ${{ secrets.CARREFOUR_TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import json, time, traceback
+          try:
+              import carrefour_radar as cr
+              ok = cr.tg_send("اختبار من رادار كارفور: قناة الإرسال شغالة ✅")
+              out = {"ok": ok, "ts": int(time.time()),
+                     "receipts": getattr(cr, "SEND_RECEIPTS", "SEND_RECEIPTS missing")}
+          except Exception:
+              out = {"ok": False, "ts": int(time.time()),
+                     "error": traceback.format_exc()[-1500:]}
+          with open("tg_test_result.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, ensure_ascii=False, indent=1)
+          print(json.dumps(out, ensure_ascii=False))
+          PY
+      - name: Commit result
+        if: ${{ always() }}
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add -f tg_test_result.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "tg test result"
+            for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 3; done
+          fi
