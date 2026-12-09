@@ -3,10 +3,170 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2305,
-    "sent": 0,
+    "items": 2308,
+    "sent": 10,
     "max_disc": 58,
     "session_healthy": true,
     "area": "CAIRO_OR_GIZA"
+  },
+  "ASIN_B0HMNCDK5Y": {
+    "price": 45,
+    "ts": 1796789564
+  },
+  "PROD_B0HMNCDK5Y": {
+    "price": 45,
+    "ts": 1796789564
+  },
+  "IMG_31GqnaG4hjL": {
+    "price": 45,
+    "ts": 1796789564
+  },
+  "TITLE_valley greens navel orange 1": {
+    "price": 45,
+    "ts": 1796789564
+  },
+  "ASIN_B09H6LZR7Y": {
+    "price": 20.85,
+    "ts": 1796789565
+  },
+  "PROD_B09H6LZR7Y": {
+    "price": 20.85,
+    "ts": 1796789565
+  },
+  "IMG_41RudQSuHFL": {
+    "price": 20.85,
+    "ts": 1796789565
+  },
+  "TITLE_other fresh keeping bags foo": {
+    "price": 20.85,
+    "ts": 1796789565
+  },
+  "ASIN_B0FWCY234L": {
+    "price": 21.75,
+    "ts": 1796789840
+  },
+  "PROD_B0FWCY234L": {
+    "price": 21.75,
+    "ts": 1796789840
+  },
+  "IMG_21v4OhS2glL": {
+    "price": 21.75,
+    "ts": 1796789840
+  },
+  "TITLE_agrovate fresh lemons": {
+    "price": 21.75,
+    "ts": 1796789840
+  },
+  "ASIN_B08X65P9S4": {
+    "price": 39.9,
+    "ts": 1796789905
+  },
+  "PROD_B08X65P9S4": {
+    "price": 39.9,
+    "ts": 1796789905
+  },
+  "IMG_31Vn0wepSwL": {
+    "price": 39.9,
+    "ts": 1796789905
+  },
+  "TITLE_maxell luxury air freshener ": {
+    "price": 39.9,
+    "ts": 1796789905
+  },
+  "ASIN_B08WJNNKC5": {
+    "price": 39.9,
+    "ts": 1796789906
+  },
+  "PROD_B08WJNNKC5": {
+    "price": 39.9,
+    "ts": 1796789906
+  },
+  "IMG_31NyW3drEqL": {
+    "price": 39.9,
+    "ts": 1796789906
+  },
+  "TITLE_maxell waves oud air freshen": {
+    "price": 39.9,
+    "ts": 1796789906
+  },
+  "ASIN_B08WJPYF33": {
+    "price": 39.9,
+    "ts": 1796789908
+  },
+  "PROD_B08WJPYF33": {
+    "price": 39.9,
+    "ts": 1796789908
+  },
+  "IMG_31dXJpn6HcL": {
+    "price": 39.9,
+    "ts": 1796789908
+  },
+  "TITLE_maxell magic sprays air fres": {
+    "price": 39.9,
+    "ts": 1796789908
+  },
+  "ASIN_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1796789910
+  },
+  "PROD_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1796789910
+  },
+  "IMG_31fjQuSETXL": {
+    "price": 92.63,
+    "ts": 1796789910
+  },
+  "TITLE_frida air freshner rose gold": {
+    "price": 92.63,
+    "ts": 1796789910
+  },
+  "ASIN_B0CYDWTVN6": {
+    "price": 78.45,
+    "ts": 1796789911
+  },
+  "PROD_B0CYDWTVN6": {
+    "price": 78.45,
+    "ts": 1796789911
+  },
+  "IMG_41UPKmPGb4L": {
+    "price": 78.45,
+    "ts": 1796789911
+  },
+  "TITLE_glade aerosol mighty mango a": {
+    "price": 78.45,
+    "ts": 1796789911
+  },
+  "ASIN_B07QB4FG5M": {
+    "price": 342.33,
+    "ts": 1796790065
+  },
+  "PROD_B07QB4FG5M": {
+    "price": 342.33,
+    "ts": 1796790065
+  },
+  "IMG_21Ca6mN3B4L": {
+    "price": 342.33,
+    "ts": 1796790065
+  },
+  "TITLE_avent philips anti colic red": {
+    "price": 342.33,
+    "ts": 1796790065
+  },
+  "ASIN_B0D429542W": {
+    "price": 26,
+    "ts": 1796790085
+  },
+  "PROD_B0D429542W": {
+    "price": 26,
+    "ts": 1796790085
+  },
+  "IMG_31PwYjbvKwL": {
+    "price": 26,
+    "ts": 1796790085
+  },
+  "TITLE_pepsi fizz soft drink": {
+    "price": 26,
+    "ts": 1796790085
   }
 }
