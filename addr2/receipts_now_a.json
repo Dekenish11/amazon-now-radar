@@ -1,165 +1,69 @@
 {
- "ts": 1796800278,
+ "ts": 1796802022,
  "receipts": [
   {
-   "ts": 1796799847,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 72% في أمازون ناو\n📦 corona Chocolate Dark Large 45gm\n💰 30.32 جنيه بدل 108\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZND6JK",
-   "photo": true,
-   "message_id": 16150
-  },
-  {
-   "ts": 1796799848,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 72% في أمازون ناو\n📦 corona Chocolate Dark Large 45gm\n💰 30.32 جنيه بدل 108\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZND6JK",
-   "photo": true,
-   "message_id": 16151
-  },
-  {
-   "ts": 1796799848,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 72% في أمازون ناو\n📦 corona Chocolate Dark Large 45gm\n💰 30.32 جنيه بدل 108\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZND6JK",
-   "photo": true,
-   "message_id": 16152
-  },
-  {
-   "ts": 1796799849,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 72% في أمازون ناو\n📦 corona Chocolate Dark Large 45gm\n💰 30.32 جنيه بدل 108\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZND6JK",
-   "photo": true,
-   "message_id": 259
-  },
-  {
-   "ts": 1796799850,
+   "ts": 1796801623,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 77% في أمازون ناو 🔁\n📦 corona Chocolate Milk Large 45gm\n💰 48.3 جنيه بدل 211\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMYKFY",
    "photo": true,
-   "message_id": 16153
+   "message_id": 16216
   },
   {
-   "ts": 1796799850,
+   "ts": 1796801623,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 77% في أمازون ناو 🔁\n📦 corona Chocolate Milk Large 45gm\n💰 48.3 جنيه بدل 211\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMYKFY",
    "photo": true,
-   "message_id": 16154
+   "message_id": 16217
   },
   {
-   "ts": 1796799851,
+   "ts": 1796801623,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 77% في أمازون ناو 🔁\n📦 corona Chocolate Milk Large 45gm\n💰 48.3 جنيه بدل 211\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMYKFY",
    "photo": true,
-   "message_id": 16155
+   "message_id": 16218
   },
   {
-   "ts": 1796799851,
+   "ts": 1796801624,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 77% في أمازون ناو 🔁\n📦 corona Chocolate Milk Large 45gm\n💰 48.3 جنيه بدل 211\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMYKFY",
    "photo": true,
-   "message_id": 260
+   "message_id": 277
   },
   {
-   "ts": 1796799917,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 MAFA Carrot 1 Kg\n💰 31 جنيه بدل 50\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BB7X1XTV",
-   "photo": true,
-   "message_id": 16168
-  },
-  {
-   "ts": 1796799917,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 MAFA Carrot 1 Kg\n💰 31 جنيه بدل 50\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BB7X1XTV",
-   "photo": true,
-   "message_id": 16169
-  },
-  {
-   "ts": 1796799918,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 MAFA Carrot 1 Kg\n💰 31 جنيه بدل 50\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BB7X1XTV",
-   "photo": true,
-   "message_id": 16170
-  },
-  {
-   "ts": 1796799918,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 MAFA Carrot 1 Kg\n💰 31 جنيه بدل 50\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BB7X1XTV",
-   "photo": true,
-   "message_id": 265
-  },
-  {
-   "ts": 1796799919,
+   "ts": 1796801685,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 16171
+   "message_id": 16219
   },
   {
-   "ts": 1796799920,
+   "ts": 1796801685,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 16172
+   "message_id": 16221
   },
   {
-   "ts": 1796799920,
+   "ts": 1796801686,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 16173
+   "message_id": 16223
   },
   {
-   "ts": 1796799927,
+   "ts": 1796801686,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 266
-  },
-  {
-   "ts": 1796799995,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Natural Mud Mask 400 Gm | Bobana Natural Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJMSZYJ",
-   "photo": true,
-   "message_id": 16174
-  },
-  {
-   "ts": 1796799996,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Natural Mud Mask 400 Gm | Bobana Natural Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJMSZYJ",
-   "photo": true,
-   "message_id": 16175
-  },
-  {
-   "ts": 1796799997,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Natural Mud Mask 400 Gm | Bobana Natural Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJMSZYJ",
-   "photo": true,
-   "message_id": 16176
-  },
-  {
-   "ts": 1796799997,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Natural Mud Mask 400 Gm | Bobana Natural Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJMSZYJ",
-   "photo": true,
-   "message_id": 267
+   "message_id": 278
   }
  ]
 }
