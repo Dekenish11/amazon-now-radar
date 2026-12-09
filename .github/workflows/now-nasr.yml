@@ -6,12 +6,21 @@ name: amazon-now-nasr-radar
 # His script is untouched: it runs from addr3/ so its "already sent" state
 # lives in addr3/sent_now_<group>.json and never mixes with the other runs.
 #
-# INERT ON PURPOSE: this workflow has no schedule. It only runs when it is
-# dispatched by hand, which happens after AMAZON_COOKIES_NASR holds a real
-# session whose Amazon delivery address is Nasr City. Until then it must not
-# fire on a timer and fail.
+# SCHEDULED HERE, ON PURPOSE, AND ONLY HERE. The other four radars are
+# dispatched by cron-job.org; this one runs on GitHub's own scheduler. That is
+# deliberate: wiring it on cron-job.org needs the GitHub token in a request
+# header, and this workflow went live without asking Mohamed for a token at 8am.
+# Do not "fix" it by moving it to cron-job.org, and do not read it as an
+# oversight.
+#
+# Staggered off the hour on purpose: 7 and 37 past, so it never lands on the
+# same minute as Carrefour, the electronics bot, the listener and now-cairo,
+# which all fire at 00 and 30. GitHub's cron is UTC; Cairo is UTC+2, so the
+# minute is the same in both and 7/37 past the hour is 7/37 past in Cairo too.
 on:
   workflow_dispatch: {}
+  schedule:
+    - cron: "7,37 * * * *"
 
 permissions:
   contents: write
