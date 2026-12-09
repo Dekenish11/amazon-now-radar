@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2246,
-    "sent": 0,
+    "items": 2244,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48384614378",
-    "stats_written_at": 1796844712,
+    "run_id": "48380588812",
+    "stats_written_at": 1796843558,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNCDK5Y": {
     "price": 45,
@@ -367,34 +366,50 @@
   },
   "ASIN_B0FWC9LTVS": {
     "price": 114.1,
-    "ts": 1796838556
+    "ts": 1796837970
   },
   "PROD_B0FWC9LTVS": {
     "price": 114.1,
-    "ts": 1796838556
+    "ts": 1796837970
   },
   "IMG_51WZlFrdhhL": {
     "price": 114.1,
-    "ts": 1796838556
+    "ts": 1796837970
   },
   "TITLE_mafaza chicken gazzard": {
     "price": 114.1,
-    "ts": 1796838556
+    "ts": 1796837970
   },
   "ASIN_B0FWCVVMFH": {
     "price": 32.5,
-    "ts": 1796843189
+    "ts": 1796843199
   },
   "PROD_B0FWCVVMFH": {
     "price": 32.5,
-    "ts": 1796843189
+    "ts": 1796843199
   },
   "IMG_21s6aKxI3LL": {
     "price": 32.5,
-    "ts": 1796843189
+    "ts": 1796843199
   },
   "TITLE_agrovate chinese garlic": {
     "price": 32.5,
-    "ts": 1796843189
+    "ts": 1796843199
+  },
+  "ASIN_B0HMNTB4PS": {
+    "price": 38.5,
+    "ts": 1796844985
+  },
+  "PROD_B0HMNTB4PS": {
+    "price": 38.5,
+    "ts": 1796844985
+  },
+  "IMG_3194pb6HWNL": {
+    "price": 38.5,
+    "ts": 1796844985
+  },
+  "TITLE_valley greens cherry tomato ": {
+    "price": 38.5,
+    "ts": 1796844985
   }
 }
