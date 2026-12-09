@@ -1,0 +1,18 @@
+{
+ "ts": "2026-12-09T09:16:14Z",
+ "mode": "instinct-browser",
+ "pages": 9,
+ "cards_scanned": 337,
+ "qualified": 4,
+ "dropped_sold_out": 1,
+ "stock_checked": 3,
+ "sent": 3,
+ "chat": "owner",
+ "message_ids": [
+  150,
+  151,
+  152
+ ],
+ "round_seconds": 135,
+ "notes": "jackets: /slp/lc-waikiki-jackets p1-3, /slp/defacto-jackets-coats p1-3; footwear: brand search q=shoes p1 (shoes/sneakers/boots only, no slippers/sandals). Stock filter: product page buy button text 'Sold out' or .bdg._oos badge."
+}
