@@ -3,10 +3,74 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1804,
-    "sent": 0,
+    "items": 1811,
+    "sent": 4,
     "max_disc": 55,
     "session_healthy": true,
     "area": "CAIRO_OR_GIZA"
+  },
+  "ASIN_B08WJJHJQH": {
+    "price": 42,
+    "ts": 1796789037
+  },
+  "PROD_B08WJJHJQH": {
+    "price": 42,
+    "ts": 1796789037
+  },
+  "IMG_31kv8qxnibL": {
+    "price": 42,
+    "ts": 1796789037
+  },
+  "TITLE_private miss teen natural co": {
+    "price": 42,
+    "ts": 1796789037
+  },
+  "ASIN_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796789104
+  },
+  "PROD_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796789104
+  },
+  "IMG_41iSLxMeJGL": {
+    "price": 18.71,
+    "ts": 1796789104
+  },
+  "TITLE_corona dark chocolate bar": {
+    "price": 18.71,
+    "ts": 1796789104
+  },
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1796789107
+  },
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1796789107
+  },
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1796789107
+  },
+  "TITLE_loacker crispy wafers": {
+    "price": 28,
+    "ts": 1796789107
+  },
+  "ASIN_B08WJN74WN": {
+    "price": 47.25,
+    "ts": 1796789438
+  },
+  "PROD_B08WJN74WN": {
+    "price": 47.25,
+    "ts": 1796789438
+  },
+  "IMG_413iNVxeiOL": {
+    "price": 47.25,
+    "ts": 1796789438
+  },
+  "TITLE_feba balsam plus sensitive d": {
+    "price": 47.25,
+    "ts": 1796789438
   }
 }
