@@ -183,7 +183,10 @@
     "sent": 0,
     "max_disc": 0,
     "session_healthy": false,
-    "area": "ALEXANDRIA"
+    "run_id": "48257860823",
+    "stats_written_at": 1796803694,
+    "stats_source": "bot",
+    "area": "مدينة نصر"
   },
   "ASIN_B0HMNLJ54Q": {
     "price": 37,
@@ -232,5 +235,6 @@
   "TITLE_maxell magic sprays air fres": {
     "price": 39.9,
     "ts": 1796800483
-  }
+  },
+  "__COOKIE_ALERT_TS__": 1796803693
 }
