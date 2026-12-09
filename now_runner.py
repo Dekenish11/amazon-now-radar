@@ -50,20 +50,58 @@ requests.post = _post_logging_telegram
 # ALEXANDRIA is never relabelled - that reading means the wrong cookie was
 # supplied and it has to stay loud.
 _AREA_LABEL_IF_OTHER = (os.environ.get("NOW_AREA_LABEL_IF_OTHER") or "").strip()
-if _AREA_LABEL_IF_OTHER:
+
+# The other half of that. A session saved while the site was set to another
+# city reads as that city, not as OTHER, and the round would then scan and send
+# another city's offers under this city's name. NOW_REQUIRE_BUCKET names the one
+# reading this workflow may run in; anything else aborts the round before a
+# single offer goes out, and tells the owners once instead of every half hour.
+_REQUIRE_BUCKET = (os.environ.get("NOW_REQUIRE_BUCKET") or "").strip().upper()
+_RUN_ID = (os.environ.get("GITHUB_RUN_ID") or "").strip()
+
+
+def _abort_wrong_area(bucket):
+    try:
+        os.makedirs("addr3", exist_ok=True)
+        with open(os.path.join("addr3", "abort_area.txt"), "w", encoding="utf-8") as fh:
+            fh.write("%s %s %s\n" % (_RUN_ID, getattr(bot, "SCAN_GROUP", ""), bucket))
+    except Exception as e:
+        print("could not write the area marker:", e)
+    token = (os.environ.get("NOW_TELEGRAM_TOKEN") or "").strip()
+    owners = (os.environ.get("NOW_OWNER_CHAT_ID") or bot.CHAT_ID or "").strip()
+    want = _AREA_LABEL_IF_OTHER or "مدينة نصر"
+    text = ("⚠️ Amazon Now (%s):\n"
+            "• الكوكيز محفوظة على عنوان مختلف (%s).\n"
+            "• الجولة لم تُشغّل، فلم تُرسل عروض مدينة أخرى باسم %s.\n"
+            "• احفظ الكوكيز من جديد والعنوان متظبط على %s.") % (want, bucket, want, want)
+    for cid in [c.strip() for c in owners.split(",") if c.strip()]:
+        try:
+            requests.post("https://api.telegram.org/bot%s/sendMessage" % token,
+                          json={"chat_id": cid, "text": text}, timeout=20)
+        except Exception as e:
+            print("area warning send failed:", e)
+    print("ABORT: delivery area is %r, expected %r - round not run" % (bucket, _REQUIRE_BUCKET))
+    sys.stdout.flush()
+    os._exit(3)
+
+
+if _AREA_LABEL_IF_OTHER or _REQUIRE_BUCKET:
     _orig_check_area = bot.check_area
 
-    def _check_area_labelled(page):
+    def _check_area_guarded(page):
         _orig_check_area(page)
         try:
-            if ((getattr(bot, "AREA_INFO", {}) or {}).get("bucket") or "") == "OTHER":
-                bot.AREA_INFO = {"bucket": _AREA_LABEL_IF_OTHER}
-                print("AREA LABEL: OTHER ->", _AREA_LABEL_IF_OTHER)
+            bucket = ((getattr(bot, "AREA_INFO", {}) or {}).get("bucket") or "")
         except Exception:
-            pass
+            bucket = ""
+        if _REQUIRE_BUCKET and bucket != _REQUIRE_BUCKET:
+            _abort_wrong_area(bucket)
+        if _AREA_LABEL_IF_OTHER and bucket == "OTHER":
+            bot.AREA_INFO = {"bucket": _AREA_LABEL_IF_OTHER}
+            print("AREA LABEL: OTHER ->", _AREA_LABEL_IF_OTHER)
 
-    _check_area_labelled.__name__ = "check_area"
-    bot.check_area = _check_area_labelled
+    _check_area_guarded.__name__ = "check_area"
+    bot.check_area = _check_area_guarded
 
 
 def _owners_only(fn):
