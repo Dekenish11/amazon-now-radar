@@ -63,6 +63,38 @@ CUSTOM_USER_URLS = [
 scan_lock = asyncio.Lock()
 
 
+class ContextDead(Exception):
+    """The browser or its context disappeared mid-scan (a crash or an OOM kill)."""
+
+
+def _is_context_dead(exc: BaseException) -> bool:
+    """True when the error means the page/browser is gone, not that one page was slow."""
+    msg = f"{type(exc).__name__}: {exc}".lower()
+    for marker in (
+        "target page, context or browser has been closed",
+        "target closed",
+        "browser has been closed",
+        "context has been closed",
+        "browser closed",
+        "connection closed",
+    ):
+        if marker in msg:
+            return True
+    return False
+
+
+def _mem_available_mb() -> int:
+    """Available memory in MB, so a round's log can show whether the browser died of OOM."""
+    try:
+        with open("/proc/meminfo", "r", encoding="utf-8") as fh:
+            for line in fh:
+                if line.startswith("MemAvailable:"):
+                    return int(line.split()[1]) // 1024
+    except Exception:
+        pass
+    return -1
+
+
 # ================= إدارة الإعدادات والكاش =================
 def load_config() -> dict:
     preset_map = {item["url"]: item for item in CUSTOM_USER_URLS}
@@ -305,24 +337,32 @@ def send_telegram_deal(caption: str, img_url: str = "", buttons=None) -> bool:
         # Only a real Amazon product image goes out as a photo; anything else
         # (a badge, a sprite, a logo) would arrive as a wrong or blank picture.
         if img_url and img_url.startswith("http") and "/images/I/" in img_url:
-            try:
-                payload = {
-                    "chat_id": cid,
-                    "photo": img_url,
-                    "caption": caption[:1020],
-                    "parse_mode": "Markdown",
-                }
-                if reply_markup:
-                    payload["reply_markup"] = reply_markup
-                r = requests.post(photo_api, json=payload, timeout=15)
-                if r.status_code == 200:
-                    delivered, sent_ok = True, True
-                else:
+            payload = {
+                "chat_id": cid,
+                "photo": img_url,
+                "caption": caption[:1020],
+                "parse_mode": "Markdown",
+            }
+            if reply_markup:
+                payload["reply_markup"] = reply_markup
+            # A dropped connection to Telegram is a blip, not a reason to lose the
+            # photo: try once more before falling back to a text-only message.
+            for attempt in (1, 2):
+                try:
+                    r = requests.post(photo_api, json=payload, timeout=15)
+                    if r.status_code == 200:
+                        delivered, sent_ok = True, True
+                        break
                     LAST_TG_ERROR = f"photo http {r.status_code} {r.text[:120]}"
                     print("Telegram photo error", LAST_TG_ERROR)
-            except Exception as e:
-                LAST_TG_ERROR = f"photo exc {type(e).__name__} {str(e)[:100]}"
-                print("Telegram photo exception", LAST_TG_ERROR)
+                    if r.status_code < 500 and r.status_code != 429:
+                        break
+                except Exception as e:
+                    LAST_TG_ERROR = f"photo exc {type(e).__name__} {str(e)[:100]}"
+                    print("Telegram photo exception", LAST_TG_ERROR)
+                if attempt == 1:
+                    print("↻ إعادة محاولة إرسال الصورة...")
+                    time.sleep(1.5)
 
         if not delivered:
             try:
@@ -445,16 +485,37 @@ async def dispatch_items(items: list, sec_name: str, min_disc: int, shared: dict
 
 async def scan_category_worker(context, sem, sec_name: str, raw_url: str, max_pages: int, min_disc: int, shared: dict):
     async with sem:
-        page = await context.new_page()
-        await page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-
+        page = None
         actual_pages_scanned = 0
+        scanned_items = 0
         cat_found = 0
         cat_sent = 0
         known_last_page = 1
 
         try:
-            await page.goto(raw_url, wait_until="domcontentloaded", timeout=45000, referer="https://www.amazon.eg/")
+            page = await context.new_page()
+            await page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+
+            # A single slow page used to end the section, and a dead browser used
+            # to end the whole round. One retry on the section's first page, then
+            # the section is skipped and the rest of the round carries on.
+            opened = False
+            for attempt in (1, 2):
+                try:
+                    await page.goto(raw_url, wait_until="domcontentloaded", timeout=45000, referer="https://www.amazon.eg/")
+                    opened = True
+                    break
+                except Exception as e:
+                    if _is_context_dead(e):
+                        raise ContextDead(str(e))
+                    if attempt == 1:
+                        print(f"↻ [{sec_name}] الرابط لم يفتح ({type(e).__name__}) — محاولة ثانية...")
+                        await asyncio.sleep(3)
+                    else:
+                        print(f"⚠️ [{sec_name}] تخطي القسم: الرابط لم يفتح بعد محاولتين ({e})")
+            if not opened:
+                return
+
             await asyncio.sleep(2.5)
 
             continue_btn = page.locator(
@@ -501,10 +562,8 @@ async def scan_category_worker(context, sem, sec_name: str, raw_url: str, max_pa
                         break
 
                     actual_pages_scanned += 1
-                    shared["total_pages_scanned"] += 1
-                    shared["total_scanned_items"] += raw_cnt
+                    scanned_items += raw_cnt
                     cat_found += len(items)
-                    shared["total_found"] += len(items)
                     cat_sent += await dispatch_items(items, sec_name, min_disc, shared)
 
                     # البحث عن زرار "التالي / Next" الحقيقي والضغط عليه داخل نفس الصفحة
@@ -533,11 +592,78 @@ async def scan_category_worker(context, sem, sec_name: str, raw_url: str, max_pa
 
                     pg += 1
                 except Exception as e:
+                    if _is_context_dead(e):
+                        raise ContextDead(str(e))
                     print(f"❌ خطأ في {sec_name} [ص{pg}]: {e}")
                     break
+        except ContextDead:
+            raise
+        else:
+            # Counted only when the section finished, so a section that gets
+            # re-run after a browser restart is not counted twice.
+            shared["total_pages_scanned"] += actual_pages_scanned
+            shared["total_scanned_items"] += scanned_items
+            shared["total_found"] += cat_found
         finally:
-            await page.close()
+            if page is not None:
+                try:
+                    await page.close()
+                except Exception:
+                    pass
             print(f"📂 {sec_name:<18} (حد {min_disc}%+) | صفحات: {actual_pages_scanned}/{known_last_page:<2} | مخفض مؤكد: {cat_found:<3} | أُرسل: {cat_sent}")
+
+
+async def _launch_browser(p):
+    """Browser + context with the site's headers, shared by the first attempt and the retry."""
+    browser = await p.chromium.launch(
+        headless=True,
+        args=["--disable-blink-features=AutomationControlled", "--no-sandbox", "--disable-dev-shm-usage"],
+    )
+    context = await browser.new_context(
+        user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        locale="ar-EG",
+        viewport={"width": 1366, "height": 900},
+        extra_http_headers={
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+            "Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8",
+            "Upgrade-Insecure-Requests": "1",
+        },
+    )
+    await context.route(
+        "**/*",
+        lambda route: route.abort()
+        if route.request.resource_type in ("media", "font")
+        else route.continue_(),
+    )
+    return browser, context
+
+
+async def _warm_up(context):
+    """Open the homepage once so the session looks like a browser. Never fatal."""
+    try:
+        init_page = await context.new_page()
+    except Exception as e:
+        print(f"⚠️ تعذر فتح الرئيسية: {e}")
+        return
+    try:
+        await init_page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+        await init_page.goto("https://www.amazon.eg/", wait_until="domcontentloaded", timeout=35000)
+        await asyncio.sleep(2.5)
+        continue_btn = init_page.locator(
+            "button:has-text('Continue shopping'), a:has-text('Continue shopping'), "
+            "button:has-text('متابعة التسوق'), a:has-text('متابعة التسوق')"
+        )
+        if await continue_btn.count() > 0:
+            await continue_btn.first.click()
+            await asyncio.sleep(2.0)
+        print(f"🏠 تم فتح الرئيسية: {(await init_page.title())[:45]}")
+    except Exception as e:
+        print(f"⚠️ تنبيه في الرئيسية: {e}")
+    finally:
+        try:
+            await init_page.close()
+        except Exception:
+            pass
 
 
 async def run_amazon_scan(notify_summary: bool = True) -> dict:
@@ -570,60 +696,48 @@ async def run_amazon_scan(notify_summary: bool = True) -> dict:
         }
 
         async with async_playwright() as p:
-            browser = await p.chromium.launch(
-                headless=True,
-                args=["--disable-blink-features=AutomationControlled", "--no-sandbox", "--disable-dev-shm-usage"],
-            )
-            context = await browser.new_context(
-                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-                locale="ar-EG",
-                viewport={"width": 1366, "height": 900},
-                extra_http_headers={
-                    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
-                    "Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8",
-                    "Upgrade-Insecure-Requests": "1",
-                },
-            )
-            await context.route(
-                "**/*",
-                lambda route: route.abort()
-                if route.request.resource_type in ("media", "font")
-                else route.continue_(),
-            )
+            sections = [entry for entry in urls if entry.get("url")]
+            pending = sections
+            for attempt in (1, 2):
+                print(f"🧠 ذاكرة متاحة قبل التشغيل: {_mem_available_mb()} MB")
+                browser, context = await _launch_browser(p)
+                results = []
+                try:
+                    await _warm_up(context)
+                    sem = asyncio.Semaphore(CONCURRENT_TABS)
+                    tasks = [
+                        scan_category_worker(
+                            context,
+                            sem,
+                            entry["name"],
+                            entry["url"],
+                            max_pages,
+                            int(entry.get("min_discount", global_min_disc)),
+                            shared,
+                        )
+                        for entry in pending
+                    ]
+                    results = await asyncio.gather(*tasks, return_exceptions=True)
+                finally:
+                    try:
+                        await browser.close()
+                    except Exception:
+                        pass
 
-            init_page = await context.new_page()
-            await init_page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-            try:
-                await init_page.goto("https://www.amazon.eg/", wait_until="domcontentloaded", timeout=35000)
-                await asyncio.sleep(2.5)
-                continue_btn = init_page.locator(
-                    "button:has-text('Continue shopping'), a:has-text('Continue shopping'), "
-                    "button:has-text('متابعة التسوق'), a:has-text('متابعة التسوق')"
-                )
-                if await continue_btn.count() > 0:
-                    await continue_btn.first.click()
-                    await asyncio.sleep(2.0)
-                print(f"🏠 تم فتح الرئيسية: {(await init_page.title())[:45]}")
-            except Exception as e:
-                print(f"⚠️ تنبيه في الرئيسية: {e}")
-            finally:
-                await init_page.close()
+                for r in results:
+                    if isinstance(r, Exception) and not isinstance(r, ContextDead):
+                        print(f"⚠️ قسم لم يكمل: {type(r).__name__}: {str(r)[:120]}")
 
-            sem = asyncio.Semaphore(CONCURRENT_TABS)
-            tasks = [
-                scan_category_worker(
-                    context,
-                    sem,
-                    entry["name"],
-                    entry["url"],
-                    max_pages,
-                    int(entry.get("min_discount", global_min_disc)),
-                    shared,
-                )
-                for entry in urls if entry.get("url")
-            ]
-            await asyncio.gather(*tasks)
-            await browser.close()
+                dead = [entry for entry, r in zip(pending, results) if isinstance(r, ContextDead)]
+                if not dead:
+                    break
+                names = ", ".join(entry["name"] for entry in dead)
+                print(f"🧠 ذاكرة متاحة بعد الانقطاع: {_mem_available_mb()} MB")
+                if attempt == 2:
+                    print(f"⛔ انقطع المتصفح مرتين — أقسام لم تُفحص: {names}")
+                    break
+                print(f"♻️ انقطع المتصفح — إعادة تشغيل واحدة ومتابعة {len(dead)} قسم: {names}")
+                pending = dead
 
         save_sent(sent_deals)
         elapsed = round(time.time() - start_t, 1)
