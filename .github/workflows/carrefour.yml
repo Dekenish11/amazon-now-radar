@@ -32,6 +32,11 @@ jobs:
       CARREFOUR_TELEGRAM_TOKEN: ${{ secrets.CARREFOUR_TELEGRAM_TOKEN }}
       NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
       SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+      # Loads sitecustomize, which prints one flushed tg-send line per Telegram
+      # send. Without it the scan jobs' sends only show up in the buffered
+      # "sent now:" line, flushed at process exit, which cannot tell a send
+      # spread across the scan from an end-of-round burst.
+      PYTHONPATH: ${{ github.workspace }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
