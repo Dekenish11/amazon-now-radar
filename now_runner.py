@@ -17,7 +17,29 @@ export-env from the repo Secret plus the private subscriber store.
 import os
 import sys
 
+import requests
+
 import amazon_now_bot as bot
+
+# amazon_now_bot.py is Mohamed's file and is not edited. It sends through
+# requests.post and never says what Telegram answered when a send fails, so the
+# failure is invisible in the log and the same product just fails again next
+# round. Wrap requests.post for the length of this process and print Telegram's
+# status code and the head of its reply. Nothing else about the send changes.
+_orig_post = requests.post
+
+
+def _post_logging_telegram(url=None, *args, **kwargs):
+    resp = _orig_post(url, *args, **kwargs)
+    try:
+        if "api.telegram.org" in str(url) and resp.status_code != 200:
+            print("Telegram error", resp.status_code, resp.text[:160])
+    except Exception:
+        pass
+    return resp
+
+
+requests.post = _post_logging_telegram
 
 
 def _owners_only(fn):
