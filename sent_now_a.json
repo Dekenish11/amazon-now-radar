@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1846,
+    "items": 1849,
     "sent": 1,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48349812375",
-    "stats_written_at": 1796834470,
+    "run_id": "48351922831",
+    "stats_written_at": 1796835064,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B08X49S1Z6": {
     "price": 28,
@@ -46,19 +47,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796834116
+    "ts": 1796835871
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796834116
+    "ts": 1796835871
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796834116
+    "ts": 1796835871
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796834116
+    "ts": 1796835871
   },
   "ASIN_B07QZNNQZ2": {
     "price": 18.38,
@@ -414,18 +415,18 @@
   },
   "ASIN_B0G3VN22VP": {
     "price": 26.5,
-    "ts": 1796835741
+    "ts": 1796835692
   },
   "PROD_B0G3VN22VP": {
     "price": 26.5,
-    "ts": 1796835741
+    "ts": 1796835692
   },
   "IMG_311UlFMEyCL": {
     "price": 26.5,
-    "ts": 1796835741
+    "ts": 1796835692
   },
   "TITLE_fresh pick cucumber": {
     "price": 26.5,
-    "ts": 1796835741
+    "ts": 1796835692
   }
 }
