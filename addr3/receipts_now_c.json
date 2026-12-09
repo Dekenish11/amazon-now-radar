@@ -1,69 +1,29 @@
 {
- "ts": 1796794790,
+ "ts": 1796795945,
  "receipts": [
   {
-   "ts": 1796794533,
-   "status": 400,
-   "chat": "387",
-   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: مدينة نصر\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
-   "photo": true,
-   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
-  },
-  {
-   "ts": 1796794533,
+   "ts": 1796795944,
    "status": 200,
    "chat": "387",
-   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: مدينة نصر\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "caption": "⚠️ تنبيه من رادار Amazon Now!\n\nالسبب: أمازون طلب تسجيل الدخول صراحةً (/ap/signin)\n🔑 الجلسة تحتاج تجديد: افتح تبويب متخفي (Incognito)، سجل دخول في amazon.eg مع تفعيل (تذكرني / Keep me signed in ✅)، انسخ الكوكيز واقفل التبويب دون تسجيل خروج، ثم حدّث AMAZON_COOKIES.",
    "photo": false,
-   "message_id": 15928
+   "message_id": 15961
   },
   {
-   "ts": 1796794534,
-   "status": 400,
-   "chat": "762",
-   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: مدينة نصر\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
-   "photo": true,
-   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
-  },
-  {
-   "ts": 1796794534,
+   "ts": 1796795944,
    "status": 200,
    "chat": "762",
-   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: مدينة نصر\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "caption": "⚠️ تنبيه من رادار Amazon Now!\n\nالسبب: أمازون طلب تسجيل الدخول صراحةً (/ap/signin)\n🔑 الجلسة تحتاج تجديد: افتح تبويب متخفي (Incognito)، سجل دخول في amazon.eg مع تفعيل (تذكرني / Keep me signed in ✅)، انسخ الكوكيز واقفل التبويب دون تسجيل خروج، ثم حدّث AMAZON_COOKIES.",
    "photo": false,
-   "message_id": 15929
+   "message_id": 15962
   },
   {
-   "ts": 1796794534,
-   "status": 400,
-   "chat": "027",
-   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: مدينة نصر\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
-   "photo": true,
-   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
-  },
-  {
-   "ts": 1796794535,
+   "ts": 1796795945,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: مدينة نصر\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "caption": "⚠️ تنبيه من رادار Amazon Now!\n\nالسبب: أمازون طلب تسجيل الدخول صراحةً (/ap/signin)\n🔑 الجلسة تحتاج تجديد: افتح تبويب متخفي (Incognito)، سجل دخول في amazon.eg مع تفعيل (تذكرني / Keep me signed in ✅)، انسخ الكوكيز واقفل التبويب دون تسجيل خروج، ثم حدّث AMAZON_COOKIES.",
    "photo": false,
-   "message_id": 15930
-  },
-  {
-   "ts": 1796794535,
-   "status": 400,
-   "chat": "496",
-   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: مدينة نصر\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
-   "photo": true,
-   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
-  },
-  {
-   "ts": 1796794536,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: مدينة نصر\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
-   "photo": false,
-   "message_id": 201
+   "message_id": 15963
   }
  ]
 }

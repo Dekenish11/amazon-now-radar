@@ -177,13 +177,13 @@
   },
   "__LAST_STATS__": {
     "group": "c",
-    "cats_done": 16,
+    "cats_done": 0,
     "cats_total": 16,
-    "items": 2207,
-    "sent": 1,
-    "max_disc": 57,
-    "session_healthy": true,
-    "area": "مدينة نصر"
+    "items": 0,
+    "sent": 0,
+    "max_disc": 0,
+    "session_healthy": false,
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNLJ54Q": {
     "price": 37,
@@ -200,5 +200,6 @@
   "TITLE_valley greens peeled garlic ": {
     "price": 37,
     "ts": 1796794536
-  }
+  },
+  "__COOKIE_ALERT_TS__": 1796795944
 }
