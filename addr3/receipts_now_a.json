@@ -1,165 +1,37 @@
 {
- "ts": 1796825294,
+ "ts": 1796827731,
  "receipts": [
   {
-   "ts": 1796824914,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 MAFA Carrot 1 Kg\n💰 31 جنيه بدل 50\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BB7X1XTV",
-   "photo": true,
-   "message_id": 16516
-  },
-  {
-   "ts": 1796824914,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 MAFA Carrot 1 Kg\n💰 31 جنيه بدل 50\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BB7X1XTV",
-   "photo": true,
-   "message_id": 16517
-  },
-  {
-   "ts": 1796824917,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 MAFA Carrot 1 Kg\n💰 31 جنيه بدل 50\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BB7X1XTV",
-   "photo": false,
-   "message_id": 16518
-  },
-  {
-   "ts": 1796824917,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 MAFA Carrot 1 Kg\n💰 31 جنيه بدل 50\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BB7X1XTV",
-   "photo": true,
-   "message_id": 342
-  },
-  {
-   "ts": 1796824922,
+   "ts": 1796827377,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
-   "photo": false,
-   "message_id": 16519
+   "photo": true,
+   "message_id": 16564
   },
   {
-   "ts": 1796824923,
+   "ts": 1796827378,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 16520
+   "message_id": 16565
   },
   {
-   "ts": 1796824923,
+   "ts": 1796827378,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 16521
+   "message_id": 16566
   },
   {
-   "ts": 1796824926,
+   "ts": 1796827378,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 343
-  },
-  {
-   "ts": 1796824991,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Bobana- shea butter mud mask, 400 gm | Shea Butter Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0114C3GDA",
-   "photo": true,
-   "message_id": 16525
-  },
-  {
-   "ts": 1796824994,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Bobana- shea butter mud mask, 400 gm | Shea Butter Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0114C3GDA",
-   "photo": true,
-   "message_id": 16526
-  },
-  {
-   "ts": 1796824995,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Bobana- shea butter mud mask, 400 gm | Shea Butter Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0114C3GDA",
-   "photo": true,
-   "message_id": 16527
-  },
-  {
-   "ts": 1796824996,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Bobana- shea butter mud mask, 400 gm | Shea Butter Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0114C3GDA",
-   "photo": true,
-   "message_id": 345
-  },
-  {
-   "ts": 1796825074,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Gorilla Ultimate Energy Drink 500 ml\n💰 40 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H2JC6MK1",
-   "photo": true,
-   "message_id": 16534
-  },
-  {
-   "ts": 1796825079,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Gorilla Ultimate Energy Drink 500 ml\n💰 40 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H2JC6MK1",
-   "photo": false,
-   "message_id": 16535
-  },
-  {
-   "ts": 1796825087,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Gorilla Ultimate Energy Drink 500 ml\n💰 40 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H2JC6MK1",
-   "photo": true,
-   "message_id": 16539
-  },
-  {
-   "ts": 1796825088,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Gorilla Ultimate Energy Drink 500 ml\n💰 40 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H2JC6MK1",
-   "photo": true,
-   "message_id": 349
-  },
-  {
-   "ts": 1796825092,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Dobella Basil Seed Drink\n💰 25 جنيه بدل 46\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B093G5FLP8",
-   "photo": false,
-   "message_id": 16540
-  },
-  {
-   "ts": 1796825092,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Dobella Basil Seed Drink\n💰 25 جنيه بدل 46\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B093G5FLP8",
-   "photo": true,
-   "message_id": 16541
-  },
-  {
-   "ts": 1796825093,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Dobella Basil Seed Drink\n💰 25 جنيه بدل 46\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B093G5FLP8",
-   "photo": true,
-   "message_id": 16542
-  },
-  {
-   "ts": 1796825094,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Dobella Basil Seed Drink\n💰 25 جنيه بدل 46\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B093G5FLP8",
-   "photo": true,
-   "message_id": 350
+   "message_id": 353
   }
  ]
 }

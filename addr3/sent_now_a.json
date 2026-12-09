@@ -49,15 +49,15 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796824926
+    "ts": 1796827378
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796824926
+    "ts": 1796827378
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796824926
+    "ts": 1796827378
   },
   "TITLE_فلاينج جووز سريراتشا شيلى صو": {
     "price": 392.25,
@@ -307,12 +307,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1866,
-    "sent": 5,
+    "items": 1869,
+    "sent": 1,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48317955204",
-    "stats_written_at": 1796825294,
+    "run_id": "48326017340",
+    "stats_written_at": 1796827731,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -334,7 +334,7 @@
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796824926
+    "ts": 1796827378
   },
   "ASIN_B0GHZTPDL7": {
     "price": 301.35,
