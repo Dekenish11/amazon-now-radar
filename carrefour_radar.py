@@ -41,6 +41,9 @@ HEADED = (os.environ.get("HEADED") or "").strip() == "1"
 MIN_DISCOUNT = int((os.environ.get("MIN_DISCOUNT_PERCENT") or "30").strip())
 MAX_RUN_SECONDS = int((os.environ.get("MAX_RUN_SECONDS") or "900").strip())
 MAX_PAGES = int((os.environ.get("MAX_PAGES_PER_TARGET") or "5").strip())
+# A product whose send keeps failing is retried for this many rounds, then
+# parked in the state with the count kept, so it cannot loop forever.
+MAX_RETRIES = int((os.environ.get("MAX_SEND_RETRIES") or "3").strip())
 REPEAT_DISCOUNT_JUMP = 5        # re-alert if discount grew by this many points
 PRICE_DROP_ALERT = 0.15         # re-alert if price fell 15%+ since last alert
 CACHE_TTL_DAYS = 7
@@ -189,8 +192,12 @@ def save_state(state):
         json.dump(state, f, ensure_ascii=False, indent=1)
 
 
+LAST_ERR = ""
+
+
 def tg_send_photo(photo, caption):
     """One offer per message, as a photo with the details in the caption."""
+    global LAST_ERR
     if not TELEGRAM_TOKEN or not CHAT_ID:
         print("Telegram env missing; would send photo:", caption[:80])
         SEND_RECEIPTS.append({"chat": "env", "error": "token or chat id missing",
@@ -205,8 +212,9 @@ def tg_send_photo(photo, caption):
                                          "parse_mode": "HTML"}, timeout=25)
             if r.status_code != 200:
                 ok = False
+                LAST_ERR = f"photo http {r.status_code} {r.text[:120]}"
                 SEND_RECEIPTS.append({"chat": cid[-3:], "photo": True,
-                                      "error": f"http {r.status_code}",
+                                      "error": LAST_ERR[:140],
                                       "ts": int(time.time())})
                 print("Telegram photo error", r.status_code, r.text[:160])
             else:
@@ -218,8 +226,9 @@ def tg_send_photo(photo, caption):
                                       "photo": True, "ts": int(time.time())})
         except Exception as e:
             ok = False
+            LAST_ERR = f"photo exc {type(e).__name__} {str(e)[:100]}"
             SEND_RECEIPTS.append({"chat": cid[-3:], "photo": True,
-                                  "error": str(e)[:120], "ts": int(time.time())})
+                                  "error": LAST_ERR[:140], "ts": int(time.time())})
             print("Telegram photo exception", e)
     return ok
 
@@ -231,6 +240,7 @@ SEND_RECEIPTS = []
 
 
 def tg_send(text, owners_only=False):
+    global LAST_ERR
     if not TELEGRAM_TOKEN or not CHAT_ID:
         print("Telegram env missing; would send:", text[:120])
         SEND_RECEIPTS.append({"chat": "env", "error": "token or chat id missing",
@@ -249,7 +259,8 @@ def tg_send(text, owners_only=False):
             }, timeout=15)
             if r.status_code != 200:
                 ok = False
-                SEND_RECEIPTS.append({"chat": cid[-3:], "error": f"http {r.status_code}",
+                LAST_ERR = f"text http {r.status_code} {r.text[:120]}"
+                SEND_RECEIPTS.append({"chat": cid[-3:], "error": LAST_ERR[:140],
                                       "ts": int(time.time())})
                 print("Telegram error", r.status_code, r.text[:200])
             else:
@@ -261,7 +272,8 @@ def tg_send(text, owners_only=False):
                                       "ts": int(time.time())})
         except Exception as e:
             ok = False
-            SEND_RECEIPTS.append({"chat": cid[-3:], "error": str(e)[:120],
+            LAST_ERR = f"text exc {type(e).__name__} {str(e)[:100]}"
+            SEND_RECEIPTS.append({"chat": cid[-3:], "error": LAST_ERR[:140],
                                   "ts": int(time.time())})
             print("Telegram exception", e)
     return ok
@@ -437,7 +449,11 @@ def send_item(it, state, round_id, sent_here, send_stats):
         print(f"sent now: {pid} {it['discount']}%")
         time.sleep(1)
     else:
-        send_stats["fails"].append(f"{pid}={why or 'send failed'}")
+        # Keep Telegram's own words: the status code and the head of its reply
+        # are what tell a 429 apart from a bad image or a dead chat id.
+        detail = " ".join((LAST_ERR or why or "send failed").split())[:140]
+        send_stats["fails"].append(f"{pid}=send failed ({detail})")
+        print(f"send failed: {pid} {detail}")
 
 
 def scan_main():
@@ -679,9 +695,37 @@ def report_main():
     prio_alerts = sum(int(g.get("prio_alerts") or 0) for g in groups)
     send_fail = [str(x) for g in groups for x in (g.get("send_failures") or [])]
     top = 0
+    sent_ids = {str(s.get("id")) for g in groups for s in (g.get("sent_deals") or [])}
     for it in deals.values():
         top = max(top, it["discount"])
-        state[it["id"]] = {"discount": it["discount"], "price": it["price"], "ts": time.time()}
+        pid = str(it["id"])
+        if pid in sent_ids:
+            state[pid] = {"discount": it["discount"], "price": it["price"], "ts": time.time()}
+    # A failed send is never written as sent: it stays out of the state so the
+    # next round offers it again. Only the retry count is kept, and a product
+    # that keeps failing is parked after MAX_RETRIES rounds instead of looping.
+    retry = dict(((state.get("__retry__") or {}).get("counts") or {}))
+    parked = []
+    for f in send_fail:
+        pid = str(f).split("=")[0]
+        if pid in sent_ids:
+            retry.pop(pid, None)
+            continue
+        n = int(retry.get(pid, 0)) + 1
+        retry[pid] = n
+        if n >= MAX_RETRIES:
+            it = deals.get(pid) or {}
+            state[pid] = {"discount": it.get("discount"), "price": it.get("price"),
+                          "ts": time.time(), "dropped_after": n}
+            parked.append(f"{pid} ({n})")
+            retry.pop(pid, None)
+    for pid in list(retry):
+        if pid in sent_ids:
+            retry.pop(pid, None)
+    if retry:
+        state["__retry__"] = {"counts": retry, "ts": time.time()}
+    else:
+        state.pop("__retry__", None)
     save_state(state)
 
     prio_counts = [f"{esc(l)} {per_label.get(l, 0)}" for l, _ in PRIORITY_TARGETS]
@@ -722,6 +766,10 @@ def report_main():
     status = "سليمة ✅" if not bad else f"مجموعات فيها مشاكل ⚠️: {', '.join(bad)}"
     send_line = ("الإرسال سليم ✅" if not send_fail
                  else f"⚠️ فشل إرسال {len(send_fail)}: " + ", ".join(send_fail[:3]))
+    if retry or parked:
+        send_line += (f"\n• 🔁 إعادة المحاولة: {len(retry)} منتج"
+                      + (f" | وقفت بعد {MAX_RETRIES} محاولات: {', '.join(parked[:3])}"
+                         if parked else ""))
     area_counts = [f"{esc(k)} {v}" for k, v in sorted(per_area.items(), key=lambda x: -x[1])]
     summary = (
         f"🏁 انتهت جولة كارفور:\n"
