@@ -276,11 +276,11 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2107,
-    "sent": 0,
-    "max_disc": 57,
+    "items": 2377,
+    "sent": 1,
+    "max_disc": 58,
     "session_healthy": true,
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B01BUEK1OE": {
     "price": 15,
@@ -729,5 +729,21 @@
   "TITLE_mafa carrot 1 kg": {
     "price": 31,
     "ts": 1796771171
+  },
+  "ASIN_B0DF6GZD8F": {
+    "price": 200.55,
+    "ts": 1796785707
+  },
+  "PROD_B0DF6GZD8F": {
+    "price": 200.55,
+    "ts": 1796785707
+  },
+  "IMG_319avJNHIhL": {
+    "price": 200.55,
+    "ts": 1796785707
+  },
+  "TITLE_dermacy labs moisturizing mi": {
+    "price": 200.55,
+    "ts": 1796785707
   }
 }
