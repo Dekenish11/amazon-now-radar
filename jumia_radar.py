@@ -51,6 +51,9 @@ CHAT_ID = (os.environ.get("JUMIA_CHAT_ID")
 HEADED = (os.environ.get("HEADED") or "").strip() == "1"
 MIN_DISCOUNT = int((os.environ.get("MIN_DISCOUNT_PERCENT") or "70").strip())
 PAGES_PER_TARGET = int((os.environ.get("PAGES_PER_TARGET") or "8").strip())
+# A product whose send keeps failing is retried this many rounds, then
+# parked in the state with the count kept.
+MAX_RETRIES = int((os.environ.get("MAX_SEND_RETRIES") or "3").strip())
 MAX_PAGE_CAP = int((os.environ.get("MAX_PAGE_CAP") or "50").strip())
 MAX_RUN_SECONDS = int((os.environ.get("MAX_RUN_SECONDS") or "720").strip())
 GROUP = int((os.environ.get("GROUP") or "1").strip())
@@ -400,7 +403,9 @@ def send_item(deal, state, round_id, sent_here, send_stats):
         print(f"sent now: {sku} {deal['discount']}%")
         time.sleep(1)
     else:
-        send_stats["fails"].append(f"{sku}={why or 'send failed'}")
+        detail = " ".join((LAST_TG_ERROR or why or "send failed").split())[:140]
+        send_stats["fails"].append(f"{sku}=send failed ({detail})")
+        print(f"send failed: {sku} {detail}")
 
 
 def scan_main():
@@ -644,6 +649,27 @@ def report_main():
         for d in g.get("sent_deals") or []:
             state[d["sku"]] = {"discount": d["discount"], "price": d.get("price"),
                                "ts": time.time()}
+    # A product that failed to send stays unmarked so the next round offers it
+    # again; only the count is kept, and a product that keeps failing is parked
+    # after MAX_RETRIES rounds so one broken item cannot loop forever.
+    sent_skus = {str(d.get("sku")) for g in groups for d in (g.get("sent_deals") or [])}
+    retry = dict(((state.get("__retry__") or {}).get("counts") or {}))
+    parked = []
+    for f in send_fails:
+        sku = str(f).split("=")[0]
+        if sku in sent_skus:
+            retry.pop(sku, None)
+            continue
+        n = int(retry.get(sku, 0)) + 1
+        retry[sku] = n
+        if n >= MAX_RETRIES:
+            state[sku] = {"ts": time.time(), "dropped_after": n}
+            parked.append(f"{sku} ({n})")
+            retry.pop(sku, None)
+    if retry:
+        state["__retry__"] = {"counts": retry, "ts": time.time()}
+    else:
+        state.pop("__retry__", None)
     for d in deals.values():
         top = max(top, d["discount"])
     save_state(state)
@@ -656,6 +682,10 @@ def report_main():
         worst.append("مجموعات فيها أخطاء: " + "، ".join(failed_groups))
     if send_fails:
         worst.append(f"⚠️ فشل إرسال {len(send_fails)}: " + "، ".join(send_fails[:3]))
+    if retry or parked:
+        worst.append(f"🔁 في انتظار إعادة المحاولة: {len(retry)} منتج"
+                     + (f" | اتشالت بعد {MAX_RETRIES} محاولات: " + "، ".join(parked[:3])
+                        if parked else ""))
     status = "سليمة ✅" if not worst else " | ".join(worst)
     summary = (
         f"🏁 انتهت جولة جوميا:\n"
