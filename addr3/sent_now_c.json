@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2331,
-    "sent": 1,
+    "items": 2347,
+    "sent": 2,
     "max_disc": 62,
     "session_healthy": true,
-    "run_id": "48411146223",
-    "stats_written_at": 1796853002,
+    "run_id": "48416664698",
+    "stats_written_at": 1796854807,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -414,19 +414,19 @@
   },
   "ASIN_B0HMNTB4PS": {
     "price": 35.5,
-    "ts": 1796852635
+    "ts": 1796854431
   },
   "PROD_B0HMNTB4PS": {
     "price": 35.5,
-    "ts": 1796852635
+    "ts": 1796854431
   },
   "IMG_3194pb6HWNL": {
     "price": 35.5,
-    "ts": 1796852635
+    "ts": 1796854431
   },
   "TITLE_valley greens cherry tomato ": {
     "price": 35.5,
-    "ts": 1796852635
+    "ts": 1796854431
   },
   "ASIN_B0G64H131Y": {
     "price": 20.95,
@@ -475,5 +475,21 @@
   "TITLE_maxell magic tablets for dis": {
     "price": 168,
     "ts": 1796850860
+  },
+  "ASIN_B0G1ZGGVNW": {
+    "price": 82.5,
+    "ts": 1796854215
+  },
+  "PROD_B0G1ZGGVNW": {
+    "price": 82.5,
+    "ts": 1796854215
+  },
+  "IMG_31euPQrgKcL": {
+    "price": 82.5,
+    "ts": 1796854215
+  },
+  "TITLE_pico black seed honey": {
+    "price": 82.5,
+    "ts": 1796854215
   }
 }
