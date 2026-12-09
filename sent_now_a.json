@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1875,
+    "items": 1879,
     "sent": 1,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48280021717",
-    "stats_written_at": 1796812230,
+    "run_id": "48276536953",
+    "stats_written_at": 1796811024,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B08X49S1Z6": {
     "price": 28,
@@ -47,19 +46,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796811885
+    "ts": 1796812492
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796811885
+    "ts": 1796812492
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796811885
+    "ts": 1796812492
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796811885
+    "ts": 1796812492
   },
   "ASIN_B07QZNNQZ2": {
     "price": 18.38,
@@ -367,19 +366,19 @@
   },
   "ASIN_B0BHZMYKFY": {
     "price": 48.3,
-    "ts": 1796809429
+    "ts": 1796808836
   },
   "PROD_B0BHZMYKFY": {
     "price": 48.3,
-    "ts": 1796809429
+    "ts": 1796808836
   },
   "IMG_41FibgdcePL": {
     "price": 48.3,
-    "ts": 1796809429
+    "ts": 1796808836
   },
   "TITLE_corona chocolate milk large ": {
     "price": 48.3,
-    "ts": 1796809429
+    "ts": 1796808836
   },
   "ASIN_B0BB7X1XTV": {
     "price": 31,
