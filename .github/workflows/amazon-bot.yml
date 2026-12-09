@@ -67,7 +67,12 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add -f amazon_config.json sent_amazon.json 2>/dev/null || true
-          if ! git diff --staged --quiet; then
+          # Ask about these two paths only. A whole-index check passes as soon as
+          # the checkpoint loop stages anything else (sent_now_b.json, for one),
+          # and then "git commit -- amazon_config.json sent_amazon.json" finds
+          # nothing to commit for those paths and fails the step under bash -e.
+          # That is what failed the 16:00 round on 9 Dec.
+          if ! git diff --cached --quiet -- amazon_config.json sent_amazon.json; then
             # Commit these two files and nothing else. The 11:00 round lost its
             # state because this commit also carried sent_now_a.json, which the
             # other bots rewrite every few minutes, so the rebase conflicted on
