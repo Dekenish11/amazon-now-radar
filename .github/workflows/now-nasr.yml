@@ -1,6 +1,8 @@
-name: amazon-now-nasr-radar
+name: amazon-now-giza-radar
 
-# Third Amazon Now session, for the Nasr City delivery address (مدينة نصر).
+# Third Amazon Now session, for the Giza governorate (الجيزة). At governorate
+# level amazon.eg offers Giza without a sign-in, which is what makes a guest jar
+# possible here; Nasr City sits behind a sign-in and is no longer used.
 # Same bot, same runner as the Alexandria and Cairo runs; only the cookie set
 # and the state folder differ, so nothing is shared between the three areas.
 # His script is untouched: it runs from addr3/ so its "already sent" state
@@ -34,15 +36,16 @@ env:
   MIN_DISCOUNT_PERCENT: "35"
   REPEAT_HIGH_DISCOUNT_MIN: "60"
   MAX_RUN_SECONDS: "1140"
-  # The bot reads a Nasr City address as OTHER (it only knows Alexandria
-  # and Cairo/Giza keywords). now_runner.py prints this label instead, for
-  # this workflow only. Alexandria is never relabelled.
-  NOW_AREA_LABEL_IF_OTHER: "مدينة نصر"
-  # Only OTHER may run. A session saved while amazon.eg was set to another city
-  # reads as that city, and the round would post that city's offers under the
-  # Nasr City name; now_runner.py aborts before sending and tells the owners
-  # once instead of every half hour.
-  NOW_REQUIRE_BUCKET: "OTHER"
+  # The bot's own detector knows Giza only as part of its CAIRO_OR_GIZA bucket,
+  # so a Cairo session and a Giza session read the same bucket. now_runner.py
+  # reads the header text itself: it must name Giza and must not name Cairo,
+  # and then the area is relabelled to الجيزة instead of printing القاهرة.
+  NOW_AREA_REQUIRE_GIZA: "1"
+  NOW_AREA_LABEL_IF_GIZA: "الجيزة"
+  # Only a CAIRO_OR_GIZA reading reaches that text check at all. A session saved
+  # while amazon.eg was set to Alexandria reads ALEXANDRIA and aborts before a
+  # single offer goes out; the owners are told once, not every half hour.
+  NOW_REQUIRE_BUCKET: "CAIRO_OR_GIZA"
 
 jobs:
   scan:
@@ -113,7 +116,7 @@ jobs:
           print("\n".join(out))
           PY
 
-      - name: Radar scan (Nasr City session, group ${{ matrix.group }})
+      - name: Radar scan (Giza session, group ${{ matrix.group }})
         run: |
           mkdir -p addr3
           cd addr3
@@ -150,7 +153,7 @@ jobs:
               if [ -f "$f" ]; then git add -f "$f" 2>/dev/null || true; fi
             done
             if ! git diff --cached --quiet; then
-              git commit -qm "state nasr ${SCAN_GROUP}" -- . ':(exclude).github'
+              git commit -qm "state giza ${SCAN_GROUP}" -- . ':(exclude).github'
             fi
             if git push -q origin HEAD:main; then pushed=1; break; fi
             sleep $((RANDOM % 8 + 2))
@@ -165,7 +168,7 @@ jobs:
         if: ${{ always() }}
         uses: actions/upload-artifact@v4
         with:
-          name: state-nasr-${{ matrix.group }}-${{ github.run_id }}
+          name: state-giza-${{ matrix.group }}-${{ github.run_id }}
           path: |
             addr3/sent_now_${{ matrix.group }}.json
             addr3/receipts_now_${{ matrix.group }}.json
@@ -186,7 +189,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -q requests
-      - name: Nasr City round summary
+      - name: Giza round summary
         env:
           # Loads sitecustomize so this step's Telegram sends print a
           # flushed tg-send line; without it the summary sends are
@@ -233,7 +236,7 @@ jobs:
               print("round aborted on delivery area:", " ".join(marker))
               raise SystemExit(0)
           if scan_result and scan_result != "success":
-              text = ("⚠️ جولة Amazon Now (مدينة نصر) لم تُحفظ:\n"
+              text = ("⚠️ جولة Amazon Now (الجيزة) لم تُحفظ:\n"
                       "• حالة هذه الجولة لم تصل إلى المستودع، فلا أرقام لها.\n"
                       "• الأرقام السابقة لا تُعرض حتى لا تُقرأ كأنها هذه الجولة.\n"
                       f"• نتيجة الفحص: {scan_result}")
@@ -279,7 +282,7 @@ jobs:
               # something he cannot act on, and at 30 minutes it is worse than
               # silence. It goes in the log and on the run summary instead, and the
               # agent reads it there.
-              text = ("[numbers-not-written] Nasr round produced no stats block "
+              text = ("[numbers-not-written] Giza round produced no stats block "
                       "carrying this run id; nothing numeric was sent to any chat.")
               print(text)
               print("::warning::" + text)
@@ -293,22 +296,22 @@ jobs:
           # nothing on top of that and reads as a broken round, so it is logged,
           # not sent.
           if items == 0 and not healthy:
-              text = ("[dead-session] Nasr round scanned 0 products with an "
+              text = ("[dead-session] Giza round scanned 0 products with an "
                       "unhealthy session; the summary was not sent to any chat.")
               print(text)
               print("::warning::" + text)
               raise SystemExit(0)
-          # The bot's own area detector knows Alexandria and Cairo/Giza keywords.
-          # "مدينة نصر" on its own is not one of them, so OTHER is a normal
-          # reading for this session; ALEXANDRIA is the reading that means the
-          # wrong cookie was pasted in.
+          # now_runner.py relabels a header that names Giza to "الجيزة", so a
+          # clean Giza round arrives here as الجيزة. A raw CAIRO_OR_GIZA reading
+          # means the jar was saved while the site was set to Cairo; ALEXANDRIA
+          # means the wrong jar entirely.
           if all(a == "ALEXANDRIA" for a in areas):
               area_line = "📍 المنطقة: ⚠️ الجلسة على الإسكندرية — الكوكيز غلط"
           elif all(a == "CAIRO_OR_GIZA" for a in areas):
-              area_line = "📍 المنطقة: ⚠️ القاهرة — الكوكيز على عنوان القاهرة، مش مدينة نصر"
+              area_line = "📍 المنطقة: ⚠️ القاهرة — الكوكيز على عنوان القاهرة، مش الجيزة"
           else:
               area_line = "📍 المنطقة: " + ", ".join(sorted(set(areas)))
-          text = ("🏁 انتهت جولة Amazon Now (مدينة نصر):\n"
+          text = ("🏁 انتهت جولة Amazon Now (الجيزة):\n"
                   f"• المنتجات المفحوصة: {items}\n"
                   f"• العروض المُرسلة: {sent}\n"
                   f"• أعلى خصم: {top}%\n"

@@ -54,13 +54,46 @@ requests.post = _post_logging_telegram
 
 
 # The delivery area label. check_area() in amazon_now_bot.py knows Alexandria
-# keywords and Cairo/Giza keywords, so a Nasr City session reads as OTHER
-# because "مدينة نصر" is not on either list. His file stays untouched, so the
-# relabel happens here, and only for a workflow that asks for it: set
-# NOW_AREA_LABEL_IF_OTHER to the name that should stand in for OTHER.
+# keywords and one Cairo/Giza bucket, so a session saved on a city it does not
+# name reads as OTHER. His file stays untouched, so the relabel happens here,
+# and only for a workflow that asks for it: NOW_AREA_LABEL_IF_OTHER stands in
+# for OTHER, and NOW_AREA_LABEL_IF_GIZA stands in for a header that names Giza.
 # ALEXANDRIA is never relabelled - that reading means the wrong cookie was
 # supplied and it has to stay loud.
 _AREA_LABEL_IF_OTHER = (os.environ.get("NOW_AREA_LABEL_IF_OTHER") or "").strip()
+
+# Giza needs more than a relabel. check_area() puts a Giza header in the same
+# CAIRO_OR_GIZA bucket as a Cairo one, so the bucket alone cannot tell the two
+# apart, and a Cairo jar would then scan Cairo and print Giza. With
+# NOW_AREA_REQUIRE_GIZA=1 the header text is read directly: it has to name Giza
+# and must not name Cairo, and only then is the area relabelled.
+_REQUIRE_GIZA = (os.environ.get("NOW_AREA_REQUIRE_GIZA") or "").strip()
+_AREA_LABEL_IF_GIZA = (os.environ.get("NOW_AREA_LABEL_IF_GIZA") or "").strip()
+
+_GIZA_KEYS = (
+    "giza", "الجيزة", "جيزة", "الدقي", "dokki", "المهندسين", "mohandessin",
+    "الهرم", "haram", "فيصل", "faisal", "اكتوبر", "أكتوبر", "october",
+    "الشيخ زايد", "sheikh zayed", "حدائق الاهرام", "حدائق الأهرام", "العجوزة",
+    "agouza", "إمبابة", "امبابة", "imbaba", "بولاق", "boulaq", "منيب", "moneeb",
+)
+# Words that mean the session is on Cairo, not Giza. "مصر" alone is left out on
+# purpose: it appears in too much page furniture to be a safe signal.
+_CAIRO_KEYS = (
+    "cairo", "القاهرة", "مدينة نصر", "nasr city", "المعادي", "maadi",
+    "مصر الجديدة", "heliopolis", "التجمع", "new cairo", "شبرا", "shubra",
+    "الزمالك", "zamalek", "وسط البلد", "downtown", "مصر القديمة",
+)
+
+
+def _area_header_text(page):
+    """The delivery-location text the bot's own check_area() reads, verbatim."""
+    try:
+        return (page.evaluate(
+            "() => { const s = ['#glow-ingress-block','#nav-global-location-slot','#nav-global-location-popover-link','[id*=glow-ingress]','[data-csa-c-content-id*=location]']; "
+            "for (const q of s) { const e = document.querySelector(q); if (e && e.innerText && e.innerText.trim()) return e.innerText.trim(); } return ''; }"
+        ) or "")
+    except Exception:
+        return ""
 
 # The other half of that. A session saved while the site was set to another
 # city reads as that city, not as OTHER, and the round would then scan and send
@@ -71,7 +104,7 @@ _REQUIRE_BUCKET = (os.environ.get("NOW_REQUIRE_BUCKET") or "").strip().upper()
 _RUN_ID = (os.environ.get("GITHUB_RUN_ID") or "").strip()
 
 
-def _abort_wrong_area(bucket):
+def _abort_wrong_area(bucket, header_text=""):
     try:
         os.makedirs("addr3", exist_ok=True)
         with open(os.path.join("addr3", "abort_area.txt"), "w", encoding="utf-8") as fh:
@@ -80,7 +113,7 @@ def _abort_wrong_area(bucket):
         print("could not write the area marker:", e)
     token = (os.environ.get("NOW_TELEGRAM_TOKEN") or "").strip()
     owners = (os.environ.get("NOW_OWNER_CHAT_ID") or bot.CHAT_ID or "").strip()
-    want = _AREA_LABEL_IF_OTHER or "مدينة نصر"
+    want = _AREA_LABEL_IF_OTHER or _AREA_LABEL_IF_GIZA or "الجيزة"
     text = ("⚠️ Amazon Now (%s):\n"
             "• الكوكيز محفوظة على عنوان مختلف (%s).\n"
             "• الجولة لم تُشغّل، فلم تُرسل عروض مدينة أخرى باسم %s.\n"
@@ -92,11 +125,16 @@ def _abort_wrong_area(bucket):
         except Exception as e:
             print("area warning send failed:", e)
     print("ABORT: delivery area is %r, expected %r - round not run" % (bucket, _REQUIRE_BUCKET))
+    if header_text:
+        print("ABORT: header_len=%d giza=%r cairo=%r"
+              % (len(header_text),
+                 any(k in header_text for k in _GIZA_KEYS),
+                 any(k in header_text for k in _CAIRO_KEYS)))
     sys.stdout.flush()
     os._exit(3)
 
 
-if _AREA_LABEL_IF_OTHER or _REQUIRE_BUCKET:
+if _AREA_LABEL_IF_OTHER or _REQUIRE_BUCKET or _REQUIRE_GIZA:
     _orig_check_area = bot.check_area
 
     def _check_area_guarded(page):
@@ -107,6 +145,12 @@ if _AREA_LABEL_IF_OTHER or _REQUIRE_BUCKET:
             bucket = ""
         if _REQUIRE_BUCKET and bucket != _REQUIRE_BUCKET:
             _abort_wrong_area(bucket)
+        if _REQUIRE_GIZA:
+            txt = _area_header_text(page).lower()
+            if not any(k in txt for k in _GIZA_KEYS) or any(k in txt for k in _CAIRO_KEYS):
+                _abort_wrong_area(bucket, txt)
+            bot.AREA_INFO = {"bucket": _AREA_LABEL_IF_GIZA or "الجيزة"}
+            print("AREA LABEL: %s -> %s" % (bucket, bot.AREA_INFO["bucket"]))
         if _AREA_LABEL_IF_OTHER and bucket == "OTHER":
             bot.AREA_INFO = {"bucket": _AREA_LABEL_IF_OTHER}
             print("AREA LABEL: OTHER ->", _AREA_LABEL_IF_OTHER)
