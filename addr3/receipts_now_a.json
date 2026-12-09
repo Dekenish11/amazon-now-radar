@@ -1,69 +1,101 @@
 {
- "ts": 1796852867,
+ "ts": 1796854684,
  "receipts": [
   {
-   "ts": 1796852502,
+   "ts": 1796854317,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17046
+   "message_id": 17091
   },
   {
-   "ts": 1796852503,
+   "ts": 1796854318,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17047
+   "message_id": 17092
   },
   {
-   "ts": 1796852503,
+   "ts": 1796854318,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17048
+   "message_id": 17093
   },
   {
-   "ts": 1796852504,
+   "ts": 1796854318,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 466
+   "message_id": 478
   },
   {
-   "ts": 1796852827,
+   "ts": 1796854546,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Faber-Castell Textliner Highlighter, Yellow\n💰 39.96 جنيه بدل 85.92\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B000KJPEB6",
+   "photo": true,
+   "message_id": 17103
+  },
+  {
+   "ts": 1796854546,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Faber-Castell Textliner Highlighter, Yellow\n💰 39.96 جنيه بدل 85.92\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B000KJPEB6",
+   "photo": true,
+   "message_id": 17104
+  },
+  {
+   "ts": 1796854546,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Faber-Castell Textliner Highlighter, Yellow\n💰 39.96 جنيه بدل 85.92\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B000KJPEB6",
+   "photo": true,
+   "message_id": 17105
+  },
+  {
+   "ts": 1796854547,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Faber-Castell Textliner Highlighter, Yellow\n💰 39.96 جنيه بدل 85.92\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B000KJPEB6",
+   "photo": true,
+   "message_id": 480
+  },
+  {
+   "ts": 1796854645,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17061
+   "message_id": 17106
   },
   {
-   "ts": 1796852828,
+   "ts": 1796854645,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17062
+   "message_id": 17107
   },
   {
-   "ts": 1796852828,
+   "ts": 1796854645,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17063
+   "message_id": 17108
   },
   {
-   "ts": 1796852829,
+   "ts": 1796854646,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 470
+   "message_id": 481
   }
  ]
 }
