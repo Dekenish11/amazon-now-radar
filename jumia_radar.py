@@ -370,40 +370,37 @@ def alert_worthy(prev, discount, price):
     return bool(price and prev.get("price") and price <= prev["price"] * (1 - PRICE_DROP_ALERT))
 
 
-def send_found(deals, state):
-    """Post every alert-worthy deal now, from the group that found it.
+def send_item(deal, state, round_id, sent_here, send_stats):
+    """Send one product the moment it qualifies; never raise into the scan.
 
     The claim in the private store is what stops two groups posting the same
     product in one round, and it is scoped to the round so the product can
-    alert again in a later round. A failed send never fails the scan: it is
-    recorded and the summary reports it.
+    alert again in a later round. A failed send is recorded for the summary and
+    the scan carries on.
     """
-    alerts, n80, fails, sent = 0, 0, [], []
-    if not TOKEN or not CHAT_ID:
-        print("send-as-found: no token or chat ids, nothing sent from this group")
-        return alerts, n80, fails, sent
-    round_id = (os.environ.get("GITHUB_RUN_ID") or "").strip() or str(int(START_TS))
-    for d in sorted(deals.values(), key=lambda x: -x["discount"]):
-        if not alert_worthy(state.get(d["sku"]), d["discount"], d.get("price")):
-            continue
-        if not tg_subs.claim_item("jumia", round_id, d["sku"]):
-            continue
-        try:
-            ok = tg_send(alert_text(d))
-        except Exception as e:
-            ok = False
-            fails.append(f"{d['sku']}=exc {type(e).__name__}")
-        if ok:
-            alerts += 1
-            if d["discount"] >= 80:
-                n80 += 1
-            sent.append({"sku": d["sku"], "discount": d["discount"], "price": d.get("price")})
-            time.sleep(1)
-        else:
-            fails.append(f"{d['sku']}=send failed")
-    if alerts or fails:
-        print(f"send-as-found: sent {alerts}, failed {len(fails)}")
-    return alerts, n80, fails, sent
+    sku = deal["sku"]
+    if sku in sent_here:
+        return
+    if not alert_worthy(state.get(sku), deal["discount"], deal.get("price")):
+        return
+    if not tg_subs.claim_item("jumia", round_id, sku):
+        sent_here.add(sku)
+        return
+    sent_here.add(sku)
+    ok, why = False, ""
+    try:
+        ok = tg_send(alert_text(deal))
+    except Exception as e:
+        ok, why = False, f"exc {type(e).__name__}"
+    if ok:
+        send_stats["alerts"] += 1
+        if deal["discount"] >= 80:
+            send_stats["n80"] += 1
+        send_stats["sent"].append({"sku": sku, "discount": deal["discount"], "price": deal.get("price")})
+        print(f"sent now: {sku} {deal['discount']}%")
+        time.sleep(1)
+    else:
+        send_stats["fails"].append(f"{sku}={why or 'send failed'}")
 
 
 def scan_main():
@@ -413,6 +410,12 @@ def scan_main():
     deals = {}
     stats = {"blocked": False, "nav_failures": 0, "pages": 0,
              "backend": "none", "errors": [], "probe": None}
+    sent_here = set()
+    send_stats = {"alerts": 0, "n80": 0, "fails": [], "sent": []}
+    round_id = (os.environ.get("GITHUB_RUN_ID") or "").strip() or str(int(START_TS))
+    can_send = bool(TOKEN and CHAT_ID)
+    if not can_send:
+        print("send-as-found: no token or chat ids, this group will not send")
 
     def note_err(msg):
         if len(stats["errors"]) < 6:
@@ -516,6 +519,8 @@ def scan_main():
                                           brand=p.get("brand") or t["brand"],
                                           url=urllib.parse.urljoin(BASE, p.get("url") or ""),
                                           image=p.get("image"))
+                        if can_send:
+                            send_item(deals[sku], state, round_id, sent_here, send_stats)
                     pageno = nxt
             except Blocked as e:
                 note_err(f"blocked at {t['key']}: {e}")
@@ -533,13 +538,11 @@ def scan_main():
             except Exception:
                 pass
 
-    alerts_sent, n80_sent, send_failures, sent_deals = send_found(deals, state)
-
     os.makedirs(OUT_DIR, exist_ok=True)
     res = {
         "group": GROUP, "scanned_ids": sorted(scanned_ids), "per_target": per_target,
-        "alerts_sent": alerts_sent, "n80_sent": n80_sent,
-        "send_failures": send_failures, "sent_deals": sent_deals,
+        "alerts_sent": send_stats["alerts"], "n80_sent": send_stats["n80"],
+        "send_failures": send_stats["fails"], "sent_deals": send_stats["sent"],
         "deals": list(deals.values()), "blocked": stats["blocked"],
         "nav_failures": stats["nav_failures"], "pages": stats["pages"],
         "backend": stats["backend"], "channel": stats.get("channel"),

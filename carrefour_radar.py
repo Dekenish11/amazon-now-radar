@@ -361,45 +361,41 @@ def alert_message(it):
     )
 
 
-def send_found(deals, state):
-    """Post every alert-worthy deal now, from the group that found it.
+def send_item(it, state, round_id, sent_here, send_stats):
+    """Send one product the moment it qualifies; never raise into the scan.
 
     The claim in the private store is what stops two groups posting the same
     product in one round, and it is scoped to the round so the product can
-    alert again in a later round. A failed send never fails the scan: it is
-    recorded in the group artifact and the summary counts it.
+    alert again in a later round. A failed send is recorded for the summary and
+    the scan carries on.
     """
-    alerts, prio_alerts, fails, sent = 0, 0, [], []
-    if not TELEGRAM_TOKEN or not CHAT_ID:
-        print("send-as-found: no token or chat ids, nothing sent from this group")
-        return alerts, prio_alerts, fails, sent
-    round_id = (os.environ.get("GITHUB_RUN_ID") or "").strip() or str(int(START_TS))
-    ordered = sorted(deals.values(), key=lambda x: (x["label"] not in PRIORITY_LABELS, -x["discount"]))
-    for it in ordered:
-        if not alert_worthy(state.get(it["id"]), it["discount"], it["price"]):
-            continue
-        if not tg_subs.claim_item("carrefour", round_id, it["id"]):
-            continue
-        msg = alert_message(it)
-        ok, why = False, ""
-        try:
-            if it.get("img"):
-                ok = tg_send_photo(it["img"], msg)
-            if not ok:
-                ok = tg_send(msg)
-        except Exception as e:
-            ok, why = False, f"exc {type(e).__name__}"
-        if ok:
-            alerts += 1
-            if it["label"] in PRIORITY_LABELS:
-                prio_alerts += 1
-            sent.append({"id": it["id"], "discount": it["discount"], "price": it["price"]})
-            time.sleep(1)
-        else:
-            fails.append(f"{it['id']}={why or 'send failed'}")
-    if alerts or fails:
-        print(f"send-as-found: sent {alerts} (prio {prio_alerts}), failed {len(fails)}")
-    return alerts, prio_alerts, fails, sent
+    pid = it["id"]
+    if pid in sent_here:
+        return
+    if not alert_worthy(state.get(pid), it["discount"], it["price"]):
+        return
+    if not tg_subs.claim_item("carrefour", round_id, pid):
+        sent_here.add(pid)
+        return
+    sent_here.add(pid)
+    msg = alert_message(it)
+    ok, why = False, ""
+    try:
+        if it.get("img"):
+            ok = tg_send_photo(it["img"], msg)
+        if not ok:
+            ok = tg_send(msg)
+    except Exception as e:
+        ok, why = False, f"exc {type(e).__name__}"
+    if ok:
+        send_stats["alerts"] += 1
+        if it["label"] in PRIORITY_LABELS:
+            send_stats["prio"] += 1
+        send_stats["sent"].append({"id": pid, "discount": it["discount"], "price": it["price"]})
+        print(f"sent now: {pid} {it['discount']}%")
+        time.sleep(1)
+    else:
+        send_stats["fails"].append(f"{pid}={why or 'send failed'}")
 
 
 def scan_main():
@@ -410,6 +406,12 @@ def scan_main():
     per_area = {}
     deals = {}
     stats = {"nav_failures": 0, "blocked": False, "areas": {}}
+    sent_here = set()
+    send_stats = {"alerts": 0, "prio": 0, "fails": [], "sent": []}
+    round_id = (os.environ.get("GITHUB_RUN_ID") or "").strip() or str(int(START_TS))
+    can_send = bool(TELEGRAM_TOKEN and CHAT_ID)
+    if not can_send:
+        print("send-as-found: no token or chat ids, this group will not send")
 
     def collect(items, label, area):
         for it in items:
@@ -427,8 +429,12 @@ def scan_main():
                 if keep_old:
                     continue
                 deals[it["id"]] = dict(it, label=label, area=area, areas=seen)
+                if can_send:
+                    send_item(deals[it["id"]], state, round_id, sent_here, send_stats)
                 continue
             deals[it["id"]] = dict(it, label=label, area=area, areas=[area])
+            if can_send:
+                send_item(deals[it["id"]], state, round_id, sent_here, send_stats)
 
     def run_target(page, label, path, start_page, max_pages, area):
         seen_first = None
@@ -562,15 +568,13 @@ def scan_main():
             state[f"__cat_rotate_g{GROUP}__"] = (rotate + 1) % len(GROUP_AREAS)
         browser.close()
 
-    alerts_sent, prio_sent, send_failures, sent_deals = send_found(deals, state)
-
     os.makedirs(OUT_DIR, exist_ok=True)
     res = {
         "group": GROUP,
-        "alerts_sent": alerts_sent,
-        "prio_alerts": prio_sent,
-        "send_failures": send_failures,
-        "sent_deals": sent_deals,
+        "alerts_sent": send_stats["alerts"],
+        "prio_alerts": send_stats["prio"],
+        "send_failures": send_stats["fails"],
+        "sent_deals": send_stats["sent"],
         "scanned_ids": sorted(scanned_ids),
         "per_label": per_label,
         "per_area": per_area,
