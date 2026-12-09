@@ -52,11 +52,20 @@ jobs:
           path: ~/.cache/ms-playwright
           key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
       - name: Install Playwright (bounded retry)
+        # The 19:00 round lost group c here: attempt 1 timed out at 240s and the
+        # next two failed in seconds because they retried straight into the same
+        # broken apt/download window. Real backoff between attempts, same 3 tries.
         run: |
+          delays=(20 60)
           ok=0
           for i in 1 2 3; do
             if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
-            echo "playwright install attempt $i failed or timed out"; sleep 5
+            echo "playwright install attempt $i failed or timed out"
+            if [ "$i" -lt 3 ]; then
+              d=${delays[$((i-1))]}
+              echo "backing off ${d}s before attempt $((i+1))"
+              sleep "$d"
+            fi
           done
           [ "$ok" = 1 ] || exit 1
       - name: Radar scan (Cairo session, group ${{ matrix.group }})
@@ -123,6 +132,9 @@ jobs:
           NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
           NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
           RUN_ID: ${{ github.run_id }}
+          # A matrix group that dies before it scans never writes a stats block,
+          # so the summary needs the aggregate job result too.
+          SCAN_RESULT: ${{ needs.scan.result }}
         run: |
           python - <<'PY'
           import json, os, glob, requests
@@ -148,6 +160,7 @@ jobs:
           areas = []
           healthy = True
           fresh = 0
+          fresh_groups = []
           runner_counts = False
           for f in sorted(glob.glob("addr2/sent_now_*.json")):
               try:
@@ -161,6 +174,9 @@ jobs:
               if str(st.get("run_id") or "") != run_id:
                   continue
               fresh += 1
+              base = os.path.basename(f)
+              if base.startswith("sent_now_") and base.endswith(".json"):
+                  fresh_groups.append(base[len("sent_now_"):-len(".json")])
               if str(st.get("stats_source") or "bot") != "bot":
                   runner_counts = True
               sent += int(st.get("sent", 0) or 0)
@@ -188,6 +204,11 @@ jobs:
               print(text)
               print("::warning::" + text)
               raise SystemExit(0)
+          # Name a group that never scanned instead of letting its absence read
+          # as a quiet round. Expected letters mirror the matrix above.
+          expected_groups = ["a", "b", "c"]
+          missing = [g for g in expected_groups if g not in fresh_groups]
+          scan_result = (os.environ.get("SCAN_RESULT") or "").strip()
           ok = all(a == "CAIRO_OR_GIZA" for a in areas)
           area_line = "📍 المنطقة: القاهرة ✅" if ok else f"📍 المنطقة: ⚠️ مش القاهرة ({', '.join(sorted(set(areas)))})"
           text = ("🏁 انتهت جولة Amazon Now (القاهرة):\n"
@@ -198,6 +219,12 @@ jobs:
                   f"• حالة الجلسة: {'سليمة ✅' if healthy else 'تحذير ⚠️'}")
           if runner_counts:
               text += "\n• أرقام الفحص لم تُكتب هذه الجولة؛ عدد العروض من عدّاد التشغيل نفسه."
+          if missing:
+              text += ("\n• ⚠️ جولة ناقصة: مجموعة الفحص (" + ", ".join(missing) +
+                       ") لم تفحص، والأرقام فوق أقل من جولة كاملة.")
+          elif scan_result and scan_result != "success":
+              text += ("\n• ⚠️ جولة ناقصة: خطوة في الفحص فشلت (" + scan_result +
+                       ")، والأرقام فوق قد تكون أقل من جولة كاملة.")
           for cid in chats:
               post_summary(text, cid)
           print(text)
