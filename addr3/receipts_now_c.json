@@ -1,4 +1,101 @@
 {
- "ts": 1796849407,
- "receipts": []
+ "ts": 1796851156,
+ "receipts": [
+  {
+   "ts": 1796850792,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Cherry Tomato 250g\n💰 35.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
+   "photo": true,
+   "message_id": 17010
+  },
+  {
+   "ts": 1796850792,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Cherry Tomato 250g\n💰 35.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
+   "photo": true,
+   "message_id": 17011
+  },
+  {
+   "ts": 1796850793,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Cherry Tomato 250g\n💰 35.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
+   "photo": true,
+   "message_id": 17012
+  },
+  {
+   "ts": 1796850793,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Cherry Tomato 250g\n💰 35.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
+   "photo": true,
+   "message_id": 456
+  },
+  {
+   "ts": 1796850794,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Agrovate Red Plums\n💰 75.95 جنيه بدل 123.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVGVCP",
+   "photo": true,
+   "message_id": 17013
+  },
+  {
+   "ts": 1796850794,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Agrovate Red Plums\n💰 75.95 جنيه بدل 123.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVGVCP",
+   "photo": true,
+   "message_id": 17014
+  },
+  {
+   "ts": 1796850795,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Agrovate Red Plums\n💰 75.95 جنيه بدل 123.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVGVCP",
+   "photo": true,
+   "message_id": 17015
+  },
+  {
+   "ts": 1796850795,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Agrovate Red Plums\n💰 75.95 جنيه بدل 123.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVGVCP",
+   "photo": true,
+   "message_id": 457
+  },
+  {
+   "ts": 1796850858,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maxell Magic Tablets For Dishwasher Cleaners - 15 Tabs\n💰 168 جنيه بدل 268\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJJFYT6",
+   "photo": true,
+   "message_id": 17016
+  },
+  {
+   "ts": 1796850859,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maxell Magic Tablets For Dishwasher Cleaners - 15 Tabs\n💰 168 جنيه بدل 268\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJJFYT6",
+   "photo": true,
+   "message_id": 17017
+  },
+  {
+   "ts": 1796850859,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maxell Magic Tablets For Dishwasher Cleaners - 15 Tabs\n💰 168 جنيه بدل 268\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJJFYT6",
+   "photo": true,
+   "message_id": 17018
+  },
+  {
+   "ts": 1796850860,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maxell Magic Tablets For Dishwasher Cleaners - 15 Tabs\n💰 168 جنيه بدل 268\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJJFYT6",
+   "photo": true,
+   "message_id": 458
+  }
+ ]
 }

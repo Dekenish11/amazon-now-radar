@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2324,
-    "sent": 0,
-    "max_disc": 59,
+    "items": 2326,
+    "sent": 3,
+    "max_disc": 62,
     "session_healthy": true,
-    "run_id": "48399712058",
-    "stats_written_at": 1796849407,
+    "run_id": "48405399239",
+    "stats_written_at": 1796851156,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -413,20 +413,20 @@
     "ts": 1796838379
   },
   "ASIN_B0HMNTB4PS": {
-    "price": 38.5,
-    "ts": 1796845402
+    "price": 35.5,
+    "ts": 1796850793
   },
   "PROD_B0HMNTB4PS": {
-    "price": 38.5,
-    "ts": 1796845402
+    "price": 35.5,
+    "ts": 1796850793
   },
   "IMG_3194pb6HWNL": {
-    "price": 38.5,
-    "ts": 1796845402
+    "price": 35.5,
+    "ts": 1796850793
   },
   "TITLE_valley greens cherry tomato ": {
-    "price": 38.5,
-    "ts": 1796845402
+    "price": 35.5,
+    "ts": 1796850793
   },
   "ASIN_B0G64H131Y": {
     "price": 20.95,
@@ -443,5 +443,37 @@
   "TITLE_fresh source cucumber": {
     "price": 20.95,
     "ts": 1796847205
+  },
+  "ASIN_B0FWCVGVCP": {
+    "price": 75.95,
+    "ts": 1796850795
+  },
+  "PROD_B0FWCVGVCP": {
+    "price": 75.95,
+    "ts": 1796850795
+  },
+  "IMG_21bRXqxfgdL": {
+    "price": 75.95,
+    "ts": 1796850795
+  },
+  "TITLE_agrovate red plums": {
+    "price": 75.95,
+    "ts": 1796850795
+  },
+  "ASIN_B08WJJFYT6": {
+    "price": 168,
+    "ts": 1796850860
+  },
+  "PROD_B08WJJFYT6": {
+    "price": 168,
+    "ts": 1796850860
+  },
+  "IMG_41SEowUuWHL": {
+    "price": 168,
+    "ts": 1796850860
+  },
+  "TITLE_maxell magic tablets for dis": {
+    "price": 168,
+    "ts": 1796850860
   }
 }
