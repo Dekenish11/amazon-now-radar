@@ -8,9 +8,10 @@
 # Needs: git and the GitHub CLI (`gh`) signed in to the account that will own the
 # restored repo: `gh auth login`. Nothing else.
 #
-# What it does NOT do: it never contains or prints a secret value, and it cannot
-# recreate the schedules, because no workflow has a cron of its own. After it
-# finishes, follow restore/SCHEDULES.md to recreate the six dispatcher jobs.
+# It restores the state files first (the seen/sent memory each radar uses to
+# avoid re-sending), then the code, then the secrets. It cannot recreate the
+# schedules, because no workflow has a cron of its own: follow
+# restore/SCHEDULES.md for the six dispatcher jobs.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -20,7 +21,7 @@ while [ $# -gt 0 ]; do
   case "$1" in
     --check) MODE="check"; shift ;;
     --env-file) ENVFILE="${2:-}"; shift 2 ;;
-    -h|--help) sed -n '2,14p' "$0"; exit 0 ;;
+    -h|--help) sed -n '2,15p' "$0"; exit 0 ;;
     *) echo "unknown argument: $1" >&2; exit 2 ;;
   esac
 done
@@ -28,6 +29,20 @@ done
 command -v git >/dev/null || { echo "git is required" >&2; exit 1; }
 command -v gh  >/dev/null || { echo "the GitHub CLI (gh) is required: https://cli.github.com" >&2; exit 1; }
 gh auth status >/dev/null 2>&1 || { echo "gh is not signed in: run 'gh auth login' first" >&2; exit 1; }
+
+# State first: every radar keeps a sent/seen file, and a restore that loses it
+# re-sends offers the owner already got. `state/` in this archive mirrors the
+# live paths, so copying it back is all that is needed.
+if [ "$MODE" = "apply" ] && [ -d "$ROOT/state" ]; then
+  n=0
+  while IFS= read -r -d '' f; do
+    rel="${f#"$ROOT"/state/}"
+    mkdir -p "$ROOT/$(dirname "$rel")"
+    cp -f "$f" "$ROOT/$rel"
+    n=$((n + 1))
+  done < <(find "$ROOT/state" -type f -print0)
+  echo "state files copied to their live paths: $n"
+fi
 
 # Every secret the workflows and scripts read. See restore/SECRETS.md.
 SECRETS=(
@@ -109,7 +124,7 @@ fi
 
 cat <<'NEXT'
 
-Secrets are in. Two things are still needed, and neither is inside this archive:
+Secrets are in. Three things are still needed, and none is inside this archive:
 
 1. Schedules. No workflow has a cron of its own; each schedule is an external
    dispatcher job. Recreate the six jobs in cron-job.org (or any scheduler) from
@@ -118,6 +133,9 @@ Secrets are in. Two things are still needed, and neither is inside this archive:
 2. Subscribers. The private store repo (radar-subscribers) holds the subscriber
    chat IDs and is backed up separately. Point SUBS_TOKEN at it, or let people
    send /start again.
+3. The state in this archive is a point-in-time copy. Anything a radar sent after
+   the archive was taken will be sent again on the first round after a restore,
+   so take the archive again if the gap matters.
 
 Then check restore/SCHEDULES.md's verification list.
 NEXT

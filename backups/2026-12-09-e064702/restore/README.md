@@ -11,14 +11,32 @@ carries no secret value.
 
 ## What is in the archive
 
-- `scripts/` - every Python file the project runs, including `now_runner.py`
-  (which drives the untouched `amazon_now_bot.py`), the four radars, the Telegram
-  store and listener helpers, `requirements.txt`.
-- `workflows/` - every workflow file. Six of them are scheduled from outside
-  GitHub; `SCHEDULES.md` says how.
-- `config/` - the JSON config the radars read (`amazon_config.json`).
-- `backups/` - the dated snapshot folder and its README.
+- every Python file at the root, including `now_runner.py` (which drives the
+  untouched `amazon_now_bot.py`), the four radars, the Telegram store and
+  listener helpers, plus `requirements.txt` and `amazon_config.json`.
+- `.github/workflows/` - every workflow file. Six of them are scheduled from
+  outside GitHub; `SCHEDULES.md` says how.
+- `state/` - the seen/sent memory each radar keeps, at the exact paths the
+  scripts read. Without it a restored radar re-sends what the owner already got.
+- `backups/` - the dated code snapshot and its README.
 - `restore/` - this kit.
+
+### The state files, and what they hold
+
+| File | Written by | What it stops |
+| --- | --- | --- |
+| `sent_now.json`, `sent_now_a.json`, `sent_now_b.json`, `sent_now_c.json` | Amazon Now, Alexandria session (`radar.yml`) | re-sending an Alexandria offer |
+| `addr2/sent_now_a.json`, `_b`, `_c` | Amazon Now, Cairo session (`now-cairo.yml`) | re-sending a Cairo offer |
+| `addr3/sent_now_a.json`, `_b`, `_c` | Amazon Now, Giza session (`now-nasr.yml`) | re-sending a Giza offer |
+| `sent_amazon.json` | electronics (`amazon_bot.py`) | re-sending an electronics offer |
+| `sent_carrefour.json` | `carrefour_radar.py` | re-sending a Carrefour offer |
+| `sent_jumia.json` | `jumia_radar.py` | re-sending a Jumia offer |
+| `addr2/receipts_now_*.json`, `addr3/receipts_now_*.json` | the send step | nothing; they are the round's send record |
+| `addr3/cookie_shape.txt` | the cookie-shape step | nothing; it is the last jar's shape |
+
+`restore.sh` copies everything under `state/` to those live paths before it
+commits, so the pushed repo is already in the right shape. The `state/` folder
+itself stays in the archive as a staging copy and can be deleted afterwards.
 
 ## Runbook
 
@@ -26,7 +44,8 @@ carries no secret value.
    Unzip it. `cd` into the unzipped folder. Install `gh` if needed and sign in to
    the account that will own the restored project: `gh auth login`.
 
-2. **Create the repo and push.** One command:
+2. **Create the repo and push.** One command (it copies `state/` into place
+   first, then pushes):
 
    ```
    ./restore/restore.sh
