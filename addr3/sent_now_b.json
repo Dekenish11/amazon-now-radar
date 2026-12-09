@@ -145,16 +145,31 @@
   },
   "__LAST_STATS__": {
     "group": "b",
-    "cats_done": 0,
+    "cats_done": 17,
     "cats_total": 17,
-    "items": 0,
-    "sent": 0,
-    "max_disc": 0,
-    "session_healthy": false,
-    "run_id": "48314273546",
-    "stats_written_at": 1796823470,
+    "items": 1832,
+    "sent": 1,
+    "max_disc": 72,
+    "session_healthy": true,
+    "run_id": "48317955204",
+    "stats_written_at": 1796825217,
     "stats_source": "bot",
-    "area": "مدينة نصر"
+    "area": "الجيزة"
   },
-  "__COOKIE_ALERT_TS__": 1796803694
+  "ASIN_B08WJM7NZQ": {
+    "price": 28.5,
+    "ts": 1796824802
+  },
+  "PROD_B08WJM7NZQ": {
+    "price": 28.5,
+    "ts": 1796824802
+  },
+  "IMG_31Vd-62MwXL": {
+    "price": 28.5,
+    "ts": 1796824802
+  },
+  "TITLE_fuchs فرشاة فوكس انتردنت too": {
+    "price": 28.5,
+    "ts": 1796824802
+  }
 }

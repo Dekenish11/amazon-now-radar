@@ -1,4 +1,37 @@
 {
- "ts": 1796823470,
- "receipts": []
+ "ts": 1796825217,
+ "receipts": [
+  {
+   "ts": 1796824800,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Fuchs فرشاة فوكس انتردنت ( Toothbrush Interdent ) , assorted color\n💰 28.5 جنيه بدل 66.26\n🏷 القسم: الصحة (Health)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJM7NZQ",
+   "photo": false,
+   "message_id": 16513
+  },
+  {
+   "ts": 1796824801,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Fuchs فرشاة فوكس انتردنت ( Toothbrush Interdent ) , assorted color\n💰 28.5 جنيه بدل 66.26\n🏷 القسم: الصحة (Health)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJM7NZQ",
+   "photo": true,
+   "message_id": 16514
+  },
+  {
+   "ts": 1796824802,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Fuchs فرشاة فوكس انتردنت ( Toothbrush Interdent ) , assorted color\n💰 28.5 جنيه بدل 66.26\n🏷 القسم: الصحة (Health)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJM7NZQ",
+   "photo": true,
+   "message_id": 16515
+  },
+  {
+   "ts": 1796824802,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Fuchs فرشاة فوكس انتردنت ( Toothbrush Interdent ) , assorted color\n💰 28.5 جنيه بدل 66.26\n🏷 القسم: الصحة (Health)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJM7NZQ",
+   "photo": true,
+   "message_id": 341
+  }
+ ]
 }
