@@ -1,0 +1,65 @@
+{
+ "mode": "browser",
+ "steps": [
+  {
+   "step": "browser_landing",
+   "ts": "2026-12-08T23:31:08Z",
+   "title": "لحظة…",
+   "cleared": true,
+   "seconds": 4.5,
+   "cards": 0
+  },
+  {
+   "step": "browser_ajax",
+   "ts": "2026-12-08T23:31:08Z",
+   "url": "https://www.jumia.com.eg/lc-waikiki/?q=jacket&ajax=true",
+   "status": 403,
+   "ct": "text/html; charset=UTF-8",
+   "parsed": false,
+   "n": null,
+   "found": null,
+   "sample": null,
+   "ms": 18,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm"
+  },
+  {
+   "step": "browser_ajax",
+   "ts": "2026-12-08T23:31:08Z",
+   "url": "https://www.jumia.com.eg/defacto/?q=pants&ajax=true",
+   "status": 403,
+   "ct": "text/html; charset=UTF-8",
+   "parsed": false,
+   "n": null,
+   "found": null,
+   "sample": null,
+   "ms": 72,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm"
+  },
+  {
+   "step": "browser_ajax",
+   "ts": "2026-12-08T23:31:08Z",
+   "url": "https://www.jumia.com.eg/colin-s/?q=pants&ajax=true",
+   "status": 403,
+   "ct": "text/html; charset=UTF-8",
+   "parsed": false,
+   "n": null,
+   "found": null,
+   "sample": null,
+   "ms": 15,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm"
+  },
+  {
+   "step": "browser_ajax",
+   "ts": "2026-12-08T23:31:08Z",
+   "url": "https://www.jumia.com.eg/lc-waikiki/?q=pants&page=3&ajax=true",
+   "status": 403,
+   "ct": "text/html; charset=UTF-8",
+   "parsed": false,
+   "n": null,
+   "found": null,
+   "sample": null,
+   "ms": 13,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm"
+  }
+ ]
+}

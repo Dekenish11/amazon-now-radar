@@ -1,0 +1,53 @@
+name: jumia-offer
+
+# Posts the Jumia deals as photo messages with their links: one message per
+# product, to the owner chats, the Jumia channel and every subscriber. The
+# chat ids come from the private subscriber store through tg_subs.py, never
+# from this public repo.
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Items file to post"
+        required: false
+        default: "jumia_items.json"
+      limit:
+        description: "Max offers to post (0 = all)"
+        required: false
+        default: "0"
+      dry_run:
+        description: "1 = print what would be sent, send nothing"
+        required: false
+        default: "0"
+
+permissions:
+  contents: read
+
+jobs:
+  offer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      JUMIA_TELEGRAM_TOKEN: ${{ secrets.JUMIA_TELEGRAM_TOKEN }}
+      JUMIA_CHAT_ID: ${{ secrets.JUMIA_CHAT_ID }}
+      NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+      SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+      PYTHONPATH: ${{ github.workspace }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r requirements.txt
+      - name: Post the offers
+        env:
+          SRC: ${{ inputs.source }}
+          LIM: ${{ inputs.limit }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          EXTRA=""
+          if [ "$DRY" = "1" ]; then EXTRA="--dry-run"; fi
+          python jumia_offer.py --source "$SRC" --limit "$LIM" $EXTRA
+      - name: Send list (masked)
+        run: python tg_subs.py list

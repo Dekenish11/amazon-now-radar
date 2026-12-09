@@ -1,0 +1,40 @@
+name: jumia-listener
+
+# Reads the Jumia bot's pending updates: /start and /stop from anyone, and the
+# moment the bot is added to a group or channel (which is how the Jumia
+# channel id is picked up). Chat ids go to the private subscriber store only.
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "*/10 * * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jumia-listener
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      JUMIA_TELEGRAM_TOKEN: ${{ secrets.JUMIA_TELEGRAM_TOKEN }}
+      JUMIA_CHAT_ID: ${{ secrets.JUMIA_CHAT_ID }}
+      NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+      SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+      PYTHONPATH: ${{ github.workspace }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r requirements.txt
+      - name: Read /start, /stop and any group or channel the bot was added to
+        run: |
+          python tg_subs.py poll --bot jumia
+          python tg_subs.py healthcheck --bot jumia
+      - name: Store summary (masked)
+        run: python tg_subs.py list

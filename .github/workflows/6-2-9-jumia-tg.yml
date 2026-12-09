@@ -1,0 +1,41 @@
+name: jumia-tg
+
+on:
+  workflow_dispatch:
+    inputs:
+      note:
+        description: "report bot identity and chats that messaged the bot"
+        default: "probe"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jumia-tg
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      JUMIA_TELEGRAM_TOKEN: ${{ secrets.JUMIA_TELEGRAM_TOKEN }}
+      NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Probe
+        run: python "$(ls *jumia_tg.py | head -1)"
+      - name: Save result
+        if: ${{ always() }}
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add -f jumia_tg_out.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "jumia tg probe"
+            for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((RANDOM % 8 + 2)); done
+          fi

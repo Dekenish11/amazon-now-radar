@@ -1,0 +1,136 @@
+name: amazon-now-cairo-radar
+
+# Second Amazon Now session, for the Cairo delivery address.
+# His script is untouched: it runs from addr2/ so its "already sent" state
+# lives in addr2/sent_now_<group>.json and never mixes with the Alexandria run.
+on:
+  workflow_dispatch: {}
+  schedule:
+    # Cairo is a whole number of hours from UTC (UTC+2 winter, UTC+3 summer),
+    # so minute 10 stays minute 10 locally all year: 10 minutes past each hour.
+    # Alexandria's round runs at :00, :20 and :40, so this never overlaps it.
+    - cron: "10 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: now-cairo
+  cancel-in-progress: false
+
+env:
+  NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
+  NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+  AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES_CAIRO }}
+  MIN_DISCOUNT_PERCENT: "35"
+  REPEAT_HIGH_DISCOUNT_MIN: "60"
+  MAX_RUN_SECONDS: "1140"
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [a, b, c]
+    env:
+      SCAN_GROUP: ${{ matrix.group }}
+      NOW_OWNER_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+      # Receipts: sitecustomize.py at the repo root records every Telegram
+      # response (message id or error) without changing the bot's own code.
+      PYTHONPATH: ${{ github.workspace }}
+      TG_RECEIPTS_OUT: ${{ github.workspace }}/addr2/receipts_now_${{ matrix.group }}.json
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Subscribers (add every /start chat to the send list)
+        env:
+          SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+        run: python tg_subs.py export-env --bot now
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - name: Install Playwright (bounded retry)
+        run: |
+          ok=0
+          for i in 1 2 3; do
+            if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            echo "playwright install attempt $i failed or timed out"; sleep 5
+          done
+          [ "$ok" = 1 ] || exit 1
+      - name: Radar scan (Cairo session, group ${{ matrix.group }})
+        run: |
+          mkdir -p addr2
+          cd addr2
+          python ../now_runner.py
+      - name: Save state
+        if: ${{ always() }}
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add -f "addr2/sent_now_${SCAN_GROUP}.json" "addr2/receipts_now_${SCAN_GROUP}.json" 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "state cairo ${SCAN_GROUP}"
+            for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((RANDOM % 8 + 2)); done
+          fi
+
+  summary:
+    needs: scan
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Cairo round summary
+        env:
+          NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
+          NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import json, os, glob, requests
+          token = (os.environ.get("NOW_TELEGRAM_TOKEN") or "").strip()
+          chats = [c.strip() for c in (os.environ.get("NOW_CHAT_ID") or "").split(",") if c.strip()]
+          items = sent = top = 0
+          areas = []
+          healthy = True
+          for f in sorted(glob.glob("addr2/sent_now_*.json")):
+              try:
+                  st = (json.load(open(f, encoding="utf-8")) or {}).get("__LAST_STATS__") or {}
+              except Exception:
+                  continue
+              if not st:
+                  continue
+              items += int(st.get("items", 0) or 0)
+              sent += int(st.get("sent", 0) or 0)
+              top = max(top, int(st.get("max_disc", 0) or 0))
+              areas.append(str(st.get("area", "NOT_CHECKED")))
+              if not bool(st.get("session_healthy", True)):
+                  healthy = False
+          if not areas:
+              raise SystemExit("no Cairo state yet")
+          ok = all(a == "CAIRO_OR_GIZA" for a in areas)
+          area_line = "📍 المنطقة: القاهرة ✅" if ok else f"📍 المنطقة: ⚠️ مش القاهرة ({', '.join(sorted(set(areas)))})"
+          text = ("🏁 انتهت جولة Amazon Now (القاهرة):\n"
+                  f"• المنتجات المفحوصة: {items}\n"
+                  f"• العروض المُرسلة: {sent}\n"
+                  f"• أعلى خصم: {top}%\n"
+                  f"• {area_line}\n"
+                  f"• حالة الجلسة: {'سليمة ✅' if healthy else 'تحذير ⚠️'}")
+          for cid in chats:
+              requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                            json={"chat_id": cid, "text": text}, timeout=20)
+          print(text)
+          PY

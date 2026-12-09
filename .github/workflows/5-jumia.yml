@@ -1,0 +1,133 @@
+name: jumia-deals-radar
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "scan (full radar) or selftest (bot check only)"
+        default: "scan"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jumia-radar
+  cancel-in-progress: false
+
+env:
+  MIN_DISCOUNT_PERCENT: "70"
+  HEADED: "1"
+  MAX_RUN_SECONDS: "720"
+  PAGES_PER_TARGET: "8"
+  GROUPS: "4"
+
+jobs:
+  selftest:
+    if: ${{ inputs.mode == 'selftest' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      JUMIA_TELEGRAM_TOKEN: ${{ secrets.JUMIA_TELEGRAM_TOKEN }}
+      NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Telegram self-test
+        run: python jumia_radar.py selftest
+      - name: Save result
+        if: ${{ always() }}
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add -f jumia_selftest.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "jumia selftest"
+            for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((RANDOM % 8 + 2)); done
+          fi
+
+  scan:
+    if: ${{ inputs.mode != 'selftest' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [1, 2, 3, 4]
+    env:
+      GROUP: ${{ matrix.group }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pip install -q curl_cffi
+      - name: Install patchright Chromium (bounded retry)
+        run: |
+          pip install -q patchright
+          ok=0
+          for i in 1 2 3; do
+            if timeout 240 patchright install chromium; then ok=1; break; fi
+            echo "patchright install attempt $i failed"; sleep 5
+          done
+          [ "$ok" = 1 ] || echo "patchright install failed; the script will fall back to playwright" 
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - name: Install Playwright (bounded retry)
+        run: |
+          ok=0
+          for i in 1 2 3; do
+            if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            echo "playwright install attempt $i failed or timed out"; sleep 5
+          done
+          [ "$ok" = 1 ] || exit 1
+      - name: Jumia scan group ${{ matrix.group }}
+        run: |
+          sleep $(( (GROUP - 1) * 7 ))
+          xvfb-run -a python jumia_radar.py scan
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: jumia-group-${{ matrix.group }}
+          path: out/group_${{ matrix.group }}.json
+          if-no-files-found: ignore
+          retention-days: 1
+
+  report:
+    needs: scan
+    if: ${{ always() && inputs.mode != 'selftest' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      JUMIA_TELEGRAM_TOKEN: ${{ secrets.JUMIA_TELEGRAM_TOKEN }}
+      NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: jumia-group-*
+          path: out
+          merge-multiple: true
+      - name: Merge, alert, summarize
+        run: python jumia_radar.py report
+      - name: Save state
+        if: ${{ always() }}
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add -f sent_jumia.json jumia_last_round.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "state jumia"
+            for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((RANDOM % 8 + 2)); done
+          fi

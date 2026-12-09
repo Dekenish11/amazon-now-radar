@@ -1,0 +1,10 @@
+{
+ "ts": "2026-12-09T00:09:26Z",
+ "has_token": true,
+ "chars": 0,
+ "per_chat": [],
+ "text_head": "",
+ "error": "missing token or message text",
+ "chats_ok": [],
+ "chats_failed": []
+}

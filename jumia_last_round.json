@@ -1,0 +1,72 @@
+{
+ "ts": "2026-12-08T23:58:14Z",
+ "groups": 4,
+ "scanned": 0,
+ "pages": 0,
+ "deals": 0,
+ "backends": {
+  "1": "none",
+  "2": "none",
+  "3": "none",
+  "4": "none"
+ },
+ "errors": [
+  "curl_cffi probe: {\"backend\": \"curl_cffi\", \"status\": 403, \"parsed\": false, \"n\": 0, \"head\": \"<!DOCTYPE html><html lang=\\\"en-US\\\"><head><title>Just a moment...</title><meta http-equiv=\\\"Content-Type\\\" co",
+  "browser warm-up never cleared the challenge",
+  "curl_cffi probe: {\"backend\": \"curl_cffi\", \"status\": 403, \"parsed\": false, \"n\": 0, \"head\": \"<!DOCTYPE html><html lang=\\\"en-US\\\"><head><title>Just a moment...</title><meta http-equiv=\\\"Content-Type\\\" co",
+  "browser warm-up never cleared the challenge",
+  "curl_cffi probe: {\"backend\": \"curl_cffi\", \"status\": 403, \"parsed\": false, \"n\": 0, \"head\": \"<!DOCTYPE html><html lang=\\\"en-US\\\"><head><title>Just a moment...</title><meta http-equiv=\\\"Content-Type\\\" co",
+  "browser warm-up never cleared the challenge",
+  "curl_cffi probe: {\"backend\": \"curl_cffi\", \"status\": 403, \"parsed\": false, \"n\": 0, \"head\": \"<!DOCTYPE html><html lang=\\\"en-US\\\"><head><title>Just a moment...</title><meta http-equiv=\\\"Content-Type\\\" co",
+  "browser warm-up never cleared the challenge"
+ ],
+ "drivers": {
+  "1": "patchright",
+  "2": "patchright",
+  "3": "patchright",
+  "4": "patchright"
+ },
+ "channels": {
+  "1": "chrome",
+  "2": "chrome",
+  "3": "chrome",
+  "4": "chrome"
+ },
+ "blocked_groups": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "failed_groups": [],
+ "warmups": [
+  {
+   "title": "لحظة…",
+   "cards": 0,
+   "cf_clearance": false,
+   "seconds": 38.6,
+   "ok": false
+  },
+  {
+   "title": "لحظة…",
+   "cards": 0,
+   "cf_clearance": false,
+   "seconds": 39.7,
+   "ok": false
+  },
+  {
+   "title": "لحظة…",
+   "cards": 0,
+   "cf_clearance": false,
+   "seconds": 38.3,
+   "ok": false
+  },
+  {
+   "title": "لحظة…",
+   "cards": 0,
+   "cf_clearance": false,
+   "seconds": 38.7,
+   "ok": false
+  }
+ ]
+}
