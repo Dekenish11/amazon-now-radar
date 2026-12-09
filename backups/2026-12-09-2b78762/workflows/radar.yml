@@ -1,0 +1,141 @@
+name: amazon-now-radar
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: radar
+  cancel-in-progress: false
+env:
+  NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
+  NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+  AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES }}
+  MIN_DISCOUNT_PERCENT: "35"
+  REPEAT_HIGH_DISCOUNT_MIN: "60"
+  MAX_RUN_SECONDS: "1140"
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [a, b, c]
+    env:
+      SCAN_GROUP: ${{ matrix.group }}
+      NOW_OWNER_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+      PYTHONPATH: ${{ github.workspace }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Subscribers (add every /start chat to the send list)
+        env:
+          SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+        run: python tg_subs.py export-env --bot now
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - name: Install Playwright (bounded retry)
+        # A killed apt leaves the dpkg lock held, and every later --with-deps
+        # attempt then dies in about six seconds with exit code 100. Four rounds
+        # were lost that way on 2026-12-09 (Cairo twice, Giza, Carrefour). Clear
+        # the lock before each retry, and make the last attempt browser-only so a
+        # broken apt cannot cost the round its scan; the browser itself is cached,
+        # so a retry only has to survive the OS packages.
+        run: |
+          ok=0
+          for i in 1 2 3; do
+            if [ "$i" = 3 ]; then
+              echo "attempt 3: browser only, no OS packages"
+              if timeout 180 playwright install chromium; then ok=1; break; fi
+            else
+              if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            fi
+            echo "playwright install attempt $i failed or timed out"
+            sudo rm -f /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock /var/cache/apt/archives/lock 2>/dev/null || true
+            sudo timeout 60 dpkg --configure -a >/dev/null 2>&1 || true
+            if [ "$i" -lt 3 ]; then
+              if [ "$i" = 1 ]; then d=20; else d=60; fi
+              echo "backing off ${d}s before attempt $((i+1))"
+              sleep "$d"
+            fi
+          done
+          [ "$ok" = 1 ] || exit 1
+      - name: Load latest Telegram settings into this group
+        run: |
+          cat > /tmp/sync.py <<'PY'
+          import json,os,sys
+          g=os.environ["SCAN_GROUP"]; f="sent_now_%s.json" % g
+          try: s=json.load(open(sys.argv[1]))
+          except Exception: sys.exit(0)
+          try: d=json.load(open(f))
+          except Exception: d={}
+          for k in ("__CUSTOM_DISCOUNT__","__CUSTOM_TARGETS__","__LAST_TG_UPDATE_ID__"):
+              if k in s: d[k]=s[k]
+              else: d.pop(k,None)
+          json.dump(d,open(f,"w"),ensure_ascii=False,indent=2)
+          PY
+          python /tmp/sync.py sent_now.json
+      - name: Radar scan (group ${{ matrix.group }})
+        run: python now_runner.py
+      - name: Save state
+        if: ${{ always() }}
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git fetch -q origin main
+          if git show origin/main:sent_now.json > /tmp/shared.json 2>/dev/null; then
+            python /tmp/sync.py /tmp/shared.json
+          fi
+          files="sent_now_${SCAN_GROUP}.json"
+          pushed=0
+          for i in 1 2 3 4 5 6; do
+            # Carry this round's state files outside git, then rebuild the attempt
+            # on the newest origin/main. A dirty index, a leftover rebase directory
+            # or a rejected push from the previous attempt cannot poison the next.
+            rm -rf /tmp/statepush && mkdir -p /tmp/statepush
+            for f in $files; do
+              [ -f "$f" ] && mkdir -p "/tmp/statepush/$(dirname "$f")" && cp -f "$f" "/tmp/statepush/$(dirname "$f")/" || true
+            done
+            git rebase --abort 2>/dev/null || true
+            rm -rf .git/rebase-merge .git/rebase-apply
+            if ! git fetch -q origin main; then sleep 5; continue; fi
+            git reset -q --hard origin/main
+            git clean -qfd . >/dev/null 2>&1 || true
+            cp -rf /tmp/statepush/. . 2>/dev/null || true
+            # One path at a time: a path in the list that this round did not
+            # write (addr3/abort_area.txt only exists when the area guard fired)
+            # makes a single "git add" stage NOTHING and exit non-zero, which
+            # silently turned the whole state save into a green no-op.
+            for f in $files; do
+              if [ -f "$f" ]; then git add -f "$f" 2>/dev/null || true; fi
+            done
+            if ! git diff --cached --quiet; then
+              git commit -qm "state ${SCAN_GROUP}" -- . ':(exclude).github'
+            fi
+            if git push -q origin HEAD:main; then pushed=1; break; fi
+            sleep $((RANDOM % 8 + 2))
+          done
+          # A state commit that never reached origin is a lost round: say so instead
+          # of finishing green with the work sitting in the runner.
+          [ "$pushed" = 1 ] || { echo "state commit could not be pushed after 6 tries"; exit 1; }
+  summary:
+    needs: scan
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Combined Telegram summary
+        run: python -c "import run_all_groups as r; r.send_combined_summary()"

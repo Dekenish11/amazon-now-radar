@@ -1,0 +1,47 @@
+name: cookie-shape
+
+# Maintenance helper: prints the shape of the three Amazon Now cookie jars -
+# every field except the value, which never leaves the runner. Manual only.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  shape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: print the three jars' shapes
+        env:
+          ALEX: ${{ secrets.AMAZON_COOKIES }}
+          CAIRO: ${{ secrets.AMAZON_COOKIES_CAIRO }}
+          NASR: ${{ secrets.AMAZON_COOKIES_NASR }}
+        run: |
+          python - <<'PY'
+          import json, os
+
+          for label, var in (("alexandria", "ALEX"), ("cairo", "CAIRO"), ("nasr", "NASR")):
+              raw = (os.environ.get(var) or "").strip()
+              print("=== jar:", label, "bytes:", len(raw))
+              try:
+                  arr = json.loads(raw)
+              except Exception as e:
+                  print("   not valid JSON:", type(e).__name__)
+                  continue
+              if not isinstance(arr, list):
+                  print("   JSON but not a list:", type(arr).__name__)
+                  continue
+              eg = [c for c in arr if isinstance(c, dict) and "amazon.eg" in str(c.get("domain", ""))]
+              print("   items:", len(arr), "| on amazon.eg:", len(eg),
+                    "| with a value:", len([c for c in eg if str(c.get("value") or "")]))
+              print("   domains:", ", ".join(sorted({str(c.get("domain")) for c in eg})))
+              print("   sameSite:", ", ".join(sorted({str(c.get("sameSite")) for c in eg})))
+              print("   names:", ", ".join(sorted({str(c.get("name")) for c in eg})))
+              for c in sorted(eg, key=lambda x: str(x.get("name"))):
+                  print("     %-18s len=%-5d secure=%-5s httpOnly=%-5s sameSite=%-8s domain=%s" % (
+                      c.get("name"), len(str(c.get("value") or "")), bool(c.get("secure", True)),
+                      bool(c.get("httpOnly", False)), c.get("sameSite"), c.get("domain")))
+              print("   total value length:", sum(len(str(c.get("value") or "")) for c in eg))
+          PY
