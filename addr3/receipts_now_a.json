@@ -1,101 +1,101 @@
 {
- "ts": 1796854684,
+ "ts": 1796856499,
  "receipts": [
   {
-   "ts": 1796854317,
+   "ts": 1796855991,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Classic Cookies\n💰 55 جنيه بدل 150\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CM1DHQMY",
+   "photo": true,
+   "message_id": 17130
+  },
+  {
+   "ts": 1796855991,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Classic Cookies\n💰 55 جنيه بدل 150\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CM1DHQMY",
+   "photo": true,
+   "message_id": 17131
+  },
+  {
+   "ts": 1796855992,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Classic Cookies\n💰 55 جنيه بدل 150\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CM1DHQMY",
+   "photo": true,
+   "message_id": 17132
+  },
+  {
+   "ts": 1796855992,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Classic Cookies\n💰 55 جنيه بدل 150\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CM1DHQMY",
+   "photo": true,
+   "message_id": 487
+  },
+  {
+   "ts": 1796856120,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17091
+   "message_id": 17136
   },
   {
-   "ts": 1796854318,
+   "ts": 1796856121,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17092
+   "message_id": 17137
   },
   {
-   "ts": 1796854318,
+   "ts": 1796856121,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17093
+   "message_id": 17138
   },
   {
-   "ts": 1796854318,
+   "ts": 1796856122,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 478
+   "message_id": 488
   },
   {
-   "ts": 1796854546,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Faber-Castell Textliner Highlighter, Yellow\n💰 39.96 جنيه بدل 85.92\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B000KJPEB6",
-   "photo": true,
-   "message_id": 17103
-  },
-  {
-   "ts": 1796854546,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Faber-Castell Textliner Highlighter, Yellow\n💰 39.96 جنيه بدل 85.92\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B000KJPEB6",
-   "photo": true,
-   "message_id": 17104
-  },
-  {
-   "ts": 1796854546,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Faber-Castell Textliner Highlighter, Yellow\n💰 39.96 جنيه بدل 85.92\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B000KJPEB6",
-   "photo": true,
-   "message_id": 17105
-  },
-  {
-   "ts": 1796854547,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Faber-Castell Textliner Highlighter, Yellow\n💰 39.96 جنيه بدل 85.92\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B000KJPEB6",
-   "photo": true,
-   "message_id": 480
-  },
-  {
-   "ts": 1796854645,
+   "ts": 1796856457,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17106
+   "message_id": 17148
   },
   {
-   "ts": 1796854645,
+   "ts": 1796856458,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17107
+   "message_id": 17149
   },
   {
-   "ts": 1796854645,
+   "ts": 1796856458,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17108
+   "message_id": 17150
   },
   {
-   "ts": 1796854646,
+   "ts": 1796856458,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 481
+   "message_id": 492
   }
  ]
 }
