@@ -14,8 +14,10 @@ NOW_OWNER_CHAT_ID carries just the owners; both are set by tg_subs.py
 export-env from the repo Secret plus the private subscriber store.
 """
 
+import json
 import os
 import sys
+import time
 
 import requests
 
@@ -29,11 +31,20 @@ import amazon_now_bot as bot
 _orig_post = requests.post
 
 
+_SENT_THIS_RUN = [0]
+
+
 def _post_logging_telegram(url=None, *args, **kwargs):
     resp = _orig_post(url, *args, **kwargs)
     try:
-        if "api.telegram.org" in str(url) and resp.status_code != 200:
-            print("Telegram error", resp.status_code, resp.text[:160])
+        if "api.telegram.org" in str(url):
+            if resp.status_code != 200:
+                print("Telegram error", resp.status_code, resp.text[:160])
+            elif "sendPhoto" in str(url):
+                # One accepted photo send is one offer that really went out. The
+                # runner keeps its own count so a round can still say how many
+                # offers it sent when the bot never writes its own round stats.
+                _SENT_THIS_RUN[0] += 1
     except Exception:
         pass
     return resp
@@ -150,11 +161,67 @@ def _record_deal_keys_and_save(sent_deals, *args, **kwargs):
 bot.record_deal_keys = _record_deal_keys_and_save
 
 
+# A round's numbers must belong to that round. The bot writes __LAST_STATS__ at
+# the end of a round; when it does not reach that line, the state file keeps the
+# PREVIOUS round's block and the summary prints it as this round's result. So
+# every stats write is tagged with the run, and at exit the runner fills in its
+# own counts if the tag is missing.
+_orig_save_stats = bot.save_stats
+
+
+def _save_stats_tagged(stats_dict, sent_deals=None, *args, **kwargs):
+    try:
+        if isinstance(stats_dict, dict):
+            stats_dict["run_id"] = _RUN_ID
+            stats_dict["stats_written_at"] = int(time.time())
+            stats_dict["stats_source"] = "bot"
+    except Exception:
+        pass
+    return _orig_save_stats(stats_dict, sent_deals, *args, **kwargs)
+
+
+bot.save_stats = _save_stats_tagged
+
+
+def _ensure_round_stats():
+    try:
+        with open(bot.STATE_FILE, "r", encoding="utf-8") as fh:
+            data = json.load(fh)
+    except Exception as e:
+        print("stats: state file unreadable at exit:", e)
+        return
+    if not isinstance(data, dict):
+        return
+    st = data.get("__LAST_STATS__") or {}
+    if str(st.get("run_id") or "") == _RUN_ID:
+        return
+    data["__LAST_STATS__"] = {
+        "run_id": _RUN_ID,
+        "stats_source": "runner",
+        "group": getattr(bot, "SCAN_GROUP", ""),
+        "area": ((getattr(bot, "AREA_INFO", {}) or {}).get("bucket") or "NOT_CHECKED"),
+        "sent": _SENT_THIS_RUN[0],
+        "items": None,
+        "max_disc": None,
+        "session_healthy": True,
+        "note": "the bot did not write its own round stats; these are the runner's own counts",
+    }
+    tmp = bot.STATE_FILE + ".tmp"
+    try:
+        with open(tmp, "w", encoding="utf-8") as fh:
+            json.dump(data, fh, ensure_ascii=False, indent=2)
+        os.replace(tmp, bot.STATE_FILE)
+        print("stats: bot wrote none this round, runner wrote its own counts (sent=%d)" % _SENT_THIS_RUN[0])
+    except Exception as e:
+        print("stats: could not write the runner's own counts:", e)
+
+
 if __name__ == "__main__":
     CKPT.start()
     try:
         bot.main()
     finally:
+        _ensure_round_stats()
         CKPT.flush()
         CKPT.stop()
     sys.exit(0)
