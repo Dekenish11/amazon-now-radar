@@ -4,10 +4,330 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1864,
-    "sent": 2,
+    "items": 1869,
+    "sent": 20,
     "max_disc": 77,
     "session_healthy": true,
     "area": "ALEXANDRIA"
+  },
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1796788988
+  },
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1796788988
+  },
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1796788988
+  },
+  "TITLE_loacker crispy wafers": {
+    "price": 28,
+    "ts": 1796788988
+  },
+  "ASIN_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796789052
+  },
+  "PROD_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796789052
+  },
+  "IMG_41buM4EhPnL": {
+    "price": 30.32,
+    "ts": 1796789052
+  },
+  "TITLE_corona chocolate dark large ": {
+    "price": 30.32,
+    "ts": 1796789052
+  },
+  "ASIN_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796789055
+  },
+  "PROD_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796789055
+  },
+  "IMG_41iSLxMeJGL": {
+    "price": 18.71,
+    "ts": 1796789055
+  },
+  "TITLE_corona dark chocolate bar": {
+    "price": 18.71,
+    "ts": 1796789055
+  },
+  "ASIN_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796789057
+  },
+  "PROD_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796789057
+  },
+  "IMG_41FibgdcePL": {
+    "price": 48.3,
+    "ts": 1796789057
+  },
+  "TITLE_corona chocolate milk large ": {
+    "price": 48.3,
+    "ts": 1796789057
+  },
+  "ASIN_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796789123
+  },
+  "PROD_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796789123
+  },
+  "IMG_41BcneErDGL": {
+    "price": 31,
+    "ts": 1796789123
+  },
+  "TITLE_mafa carrot 1 kg": {
+    "price": 31,
+    "ts": 1796789123
+  },
+  "ASIN_B07YP1DG5T": {
+    "price": 392.25,
+    "ts": 1796789125
+  },
+  "PROD_B07YP1DG5T": {
+    "price": 392.25,
+    "ts": 1796789125
+  },
+  "IMG_41hz1q1BP7L": {
+    "price": 392.25,
+    "ts": 1796789125
+  },
+  "TITLE_flying goose sriracha hot ch": {
+    "price": 392.25,
+    "ts": 1796789125
+  },
+  "ASIN_B07QZNNQZ2": {
+    "price": 18.38,
+    "ts": 1796789131
+  },
+  "PROD_B07QZNNQZ2": {
+    "price": 18.38,
+    "ts": 1796789131
+  },
+  "IMG_41Ki9JyzHPL": {
+    "price": 18.38,
+    "ts": 1796789131
+  },
+  "TITLE_cooks salt 700g": {
+    "price": 18.38,
+    "ts": 1796789131
+  },
+  "ASIN_B08T1MQR5L": {
+    "price": 20.95,
+    "ts": 1796789201
+  },
+  "PROD_B08T1MQR5L": {
+    "price": 20.95,
+    "ts": 1796789201
+  },
+  "IMG_41hk-Y4Rf9L": {
+    "price": 20.95,
+    "ts": 1796789201
+  },
+  "TITLE_temperia double sided foot f": {
+    "price": 20.95,
+    "ts": 1796789201
+  },
+  "ASIN_B07Y8JTWT3": {
+    "price": 36.21,
+    "ts": 1796789203
+  },
+  "PROD_B07Y8JTWT3": {
+    "price": 36.21,
+    "ts": 1796789203
+  },
+  "IMG_31sFGfIG5WL": {
+    "price": 36.21,
+    "ts": 1796789203
+  },
+  "TITLE_bobana yogurt spa salt 300gm": {
+    "price": 36.21,
+    "ts": 1796789203
+  },
+  "ASIN_B0DY31TBNW": {
+    "price": 15.75,
+    "ts": 1796789206
+  },
+  "PROD_B0DY31TBNW": {
+    "price": 15.75,
+    "ts": 1796789206
+  },
+  "IMG_51IdO11JcoL": {
+    "price": 15.75,
+    "ts": 1796789206
+  },
+  "TITLE_exfoliating gloves 1pc skin ": {
+    "price": 15.75,
+    "ts": 1796789206
+  },
+  "ASIN_B0114C7JQU": {
+    "price": 127.98,
+    "ts": 1796789208
+  },
+  "PROD_B0114C7JQU": {
+    "price": 127.98,
+    "ts": 1796789208
+  },
+  "IMG_31jk3Bykr0L": {
+    "price": 127.98,
+    "ts": 1796789208
+  },
+  "TITLE_bobana hair serum jojoba oil": {
+    "price": 127.98,
+    "ts": 1796789208
+  },
+  "ASIN_B0HH99VFKV": {
+    "price": 23.1,
+    "ts": 1796789211
+  },
+  "PROD_B0HH99VFKV": {
+    "price": 23.1,
+    "ts": 1796789211
+  },
+  "IMG_31cVg7lvwqL": {
+    "price": 23.1,
+    "ts": 1796789211
+  },
+  "TITLE_diva mini foaming hand wash ": {
+    "price": 23.1,
+    "ts": 1796789211
+  },
+  "ASIN_B0DF6GZD8F": {
+    "price": 200.55,
+    "ts": 1796789213
+  },
+  "PROD_B0DF6GZD8F": {
+    "price": 200.55,
+    "ts": 1796789213
+  },
+  "IMG_319avJNHIhL": {
+    "price": 200.55,
+    "ts": 1796789213
+  },
+  "TITLE_dermacy labs moisturizing mi": {
+    "price": 200.55,
+    "ts": 1796789213
+  },
+  "ASIN_B08WJMSZYJ": {
+    "price": 50.91,
+    "ts": 1796789216
+  },
+  "PROD_B08WJMSZYJ": {
+    "price": 50.91,
+    "ts": 1796789216
+  },
+  "IMG_3190gFAuqML": {
+    "price": 50.91,
+    "ts": 1796789216
+  },
+  "TITLE_bobana natural mud mask 400 ": {
+    "price": 50.91,
+    "ts": 1796789216
+  },
+  "ASIN_B0114C3GDA": {
+    "price": 50.91,
+    "ts": 1796789218
+  },
+  "PROD_B0114C3GDA": {
+    "price": 50.91,
+    "ts": 1796789218
+  },
+  "IMG_31PR0CxGe0L": {
+    "price": 50.91,
+    "ts": 1796789218
+  },
+  "TITLE_bobana bobana shea butter mu": {
+    "price": 50.91,
+    "ts": 1796789218
+  },
+  "ASIN_B0H2JC6MK1": {
+    "price": 40,
+    "ts": 1796789300
+  },
+  "PROD_B0H2JC6MK1": {
+    "price": 40,
+    "ts": 1796789300
+  },
+  "IMG_41ejyLfOMEL": {
+    "price": 40,
+    "ts": 1796789300
+  },
+  "TITLE_gorilla ultimate energy drin": {
+    "price": 40,
+    "ts": 1796789300
+  },
+  "ASIN_B0D429542W": {
+    "price": 26,
+    "ts": 1796789302
+  },
+  "PROD_B0D429542W": {
+    "price": 26,
+    "ts": 1796789302
+  },
+  "IMG_31PwYjbvKwL": {
+    "price": 26,
+    "ts": 1796789302
+  },
+  "TITLE_pepsi fizz soft drink": {
+    "price": 26,
+    "ts": 1796789302
+  },
+  "ASIN_B0FWCY234L": {
+    "price": 21.75,
+    "ts": 1796789305
+  },
+  "PROD_B0FWCY234L": {
+    "price": 21.75,
+    "ts": 1796789305
+  },
+  "IMG_21v4OhS2glL": {
+    "price": 21.75,
+    "ts": 1796789305
+  },
+  "TITLE_agrovate fresh lemons": {
+    "price": 21.75,
+    "ts": 1796789305
+  },
+  "ASIN_B093G5FLP8": {
+    "price": 25,
+    "ts": 1796789307
+  },
+  "PROD_B093G5FLP8": {
+    "price": 25,
+    "ts": 1796789307
+  },
+  "IMG_41NmtS2Sl7L": {
+    "price": 25,
+    "ts": 1796789307
+  },
+  "TITLE_dobella basil seed drink": {
+    "price": 25,
+    "ts": 1796789307
+  },
+  "ASIN_B007BFB27W": {
+    "price": 47.24,
+    "ts": 1796789348
+  },
+  "PROD_B007BFB27W": {
+    "price": 47.24,
+    "ts": 1796789348
+  },
+  "IMG_51sFl7baSnL": {
+    "price": 47.24,
+    "ts": 1796789348
+  },
+  "TITLE_كيس حلوى جيلي جولد بير من ها": {
+    "price": 47.24,
+    "ts": 1796789348
   }
 }
