@@ -1,29 +1,4 @@
 {
- "ts": 1796795960,
- "receipts": [
-  {
-   "ts": 1796795959,
-   "status": 200,
-   "chat": "387",
-   "caption": "⚠️ تنبيه من رادار Amazon Now!\n\nالسبب: أمازون طلب تسجيل الدخول صراحةً (/ap/signin)\n🔑 الجلسة تحتاج تجديد: افتح تبويب متخفي (Incognito)، سجل دخول في amazon.eg مع تفعيل (تذكرني / Keep me signed in ✅)، انسخ الكوكيز واقفل التبويب دون تسجيل خروج، ثم حدّث AMAZON_COOKIES.",
-   "photo": false,
-   "message_id": 15964
-  },
-  {
-   "ts": 1796795959,
-   "status": 200,
-   "chat": "762",
-   "caption": "⚠️ تنبيه من رادار Amazon Now!\n\nالسبب: أمازون طلب تسجيل الدخول صراحةً (/ap/signin)\n🔑 الجلسة تحتاج تجديد: افتح تبويب متخفي (Incognito)، سجل دخول في amazon.eg مع تفعيل (تذكرني / Keep me signed in ✅)، انسخ الكوكيز واقفل التبويب دون تسجيل خروج، ثم حدّث AMAZON_COOKIES.",
-   "photo": false,
-   "message_id": 15965
-  },
-  {
-   "ts": 1796795960,
-   "status": 200,
-   "chat": "027",
-   "caption": "⚠️ تنبيه من رادار Amazon Now!\n\nالسبب: أمازون طلب تسجيل الدخول صراحةً (/ap/signin)\n🔑 الجلسة تحتاج تجديد: افتح تبويب متخفي (Incognito)، سجل دخول في amazon.eg مع تفعيل (تذكرني / Keep me signed in ✅)، انسخ الكوكيز واقفل التبويب دون تسجيل خروج، ثم حدّث AMAZON_COOKIES.",
-   "photo": false,
-   "message_id": 15966
-  }
- ]
+ "ts": 1796796469,
+ "receipts": []
 }
