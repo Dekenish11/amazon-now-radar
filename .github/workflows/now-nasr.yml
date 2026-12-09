@@ -270,6 +270,16 @@ jobs:
                   with open(step_summary, "a", encoding="utf-8") as fh:
                       fh.write(text + "\n")
               raise SystemExit(0)
+          # A dead session scans nothing, and the bot has already sent the owners
+          # the renew-your-cookies alert. A "0 products, 0 offers" summary adds
+          # nothing on top of that and reads as a broken round, so it is logged,
+          # not sent.
+          if items == 0 and not healthy:
+              text = ("[dead-session] Nasr round scanned 0 products with an "
+                      "unhealthy session; the summary was not sent to any chat.")
+              print(text)
+              print("::warning::" + text)
+              raise SystemExit(0)
           # The bot's own area detector knows Alexandria and Cairo/Giza keywords.
           # "مدينة نصر" on its own is not one of them, so OTHER is a normal
           # reading for this session; ALEXANDRIA is the reading that means the

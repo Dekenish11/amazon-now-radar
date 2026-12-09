@@ -65,7 +65,16 @@ def send_combined_summary():
               "carrying this run id; nothing numeric was sent to any chat.")
         print("::warning::[numbers-not-written] Alexandria round: no stats block for this run")
 
-    if TOKEN and CHAT_ID and found_any:
+    # A dead session scans nothing, and the bot has already sent the owners the
+    # renew-your-cookies alert. A "0 products, 0 offers" summary adds nothing on
+    # top of that and reads as a broken round, so it is logged, not sent.
+    dead_session = found_any and total_items == 0 and not all_healthy
+    if dead_session:
+        print("[dead-session] Alexandria round scanned 0 products with an unhealthy "
+              "session; the summary was not sent to any chat.")
+        print("::warning::[dead-session] Alexandria round: 0 products, session warning, summary suppressed")
+
+    if TOKEN and CHAT_ID and found_any and not dead_session:
         status_text = "سليمة ✅" if all_healthy else "تحذير ⚠️"
         area_ok = bool(areas) and all(a == "ALEXANDRIA" for a in areas)
         area_line = "📍 المنطقة: الإسكندرية ✅\n" if area_ok else f"📍 المنطقة: ⚠️ مش إسكندرية ({', '.join(areas)})\n"
