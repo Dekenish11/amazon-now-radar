@@ -73,9 +73,11 @@ jobs:
             # other bots rewrite every few minutes, so the rebase conflicted on
             # it five times in a row.
             git commit -m "chore: update amazon radar state [skip ci]" -- amazon_config.json sent_amazon.json
-            # Nothing else in this tree is ours to push, and a dirty tree is
-            # what the autostash below would fight over.
-            git checkout -- . >/dev/null 2>&1 || true
+            # Nothing else in this tree is ours to push. Unstage whatever the
+            # checkpoint loop left in the index and restore the tracked files,
+            # so the pull has nothing to autostash and cannot conflict.
+            git reset -q HEAD >/dev/null 2>&1 || true
+            git checkout -q -- . >/dev/null 2>&1 || true
             ok=0
             for i in 1 2 3 4 5; do
               git rebase --abort >/dev/null 2>&1 || true
