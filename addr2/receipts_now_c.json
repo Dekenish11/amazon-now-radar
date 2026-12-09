@@ -1,4 +1,69 @@
 {
- "ts": 1796802174,
- "receipts": []
+ "ts": 1796803941,
+ "receipts": [
+  {
+   "ts": 1796803570,
+   "status": 400,
+   "chat": "387",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "photo": true,
+   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
+  },
+  {
+   "ts": 1796803571,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "photo": false,
+   "message_id": 16279
+  },
+  {
+   "ts": 1796803572,
+   "status": 400,
+   "chat": "762",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "photo": true,
+   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
+  },
+  {
+   "ts": 1796803572,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "photo": false,
+   "message_id": 16280
+  },
+  {
+   "ts": 1796803572,
+   "status": 400,
+   "chat": "027",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "photo": true,
+   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
+  },
+  {
+   "ts": 1796803573,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "photo": false,
+   "message_id": 16281
+  },
+  {
+   "ts": 1796803573,
+   "status": 400,
+   "chat": "496",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "photo": true,
+   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
+  },
+  {
+   "ts": 1796803573,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Valley Greens - Peeled Garlic 250g\n💰 37 جنيه بدل 77\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLJ54Q",
+   "photo": false,
+   "message_id": 294
+  }
+ ]
 }

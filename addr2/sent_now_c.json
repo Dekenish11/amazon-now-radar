@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2243,
-    "sent": 0,
+    "items": 2255,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48252511307",
-    "stats_written_at": 1796802174,
+    "run_id": "48256796196",
+    "stats_written_at": 1796803941,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -219,5 +219,21 @@
   "TITLE_مناديل مطبخ فاين برو 3 طبقة ": {
     "price": 41.75,
     "ts": 1796800186
+  },
+  "ASIN_B0HMNLJ54Q": {
+    "price": 37,
+    "ts": 1796803573
+  },
+  "PROD_B0HMNLJ54Q": {
+    "price": 37,
+    "ts": 1796803573
+  },
+  "IMG_31ylnf7lpcL": {
+    "price": 37,
+    "ts": 1796803573
+  },
+  "TITLE_valley greens peeled garlic ": {
+    "price": 37,
+    "ts": 1796803573
   }
 }
