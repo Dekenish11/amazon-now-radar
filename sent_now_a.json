@@ -4,12 +4,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1869,
+    "items": 1868,
     "sent": 2,
     "max_disc": 77,
     "session_healthy": true,
-    "run_id": "48251102689",
-    "stats_written_at": 1796801440,
+    "run_id": "48253917866",
+    "stats_written_at": 1796802632,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -63,19 +63,19 @@
   },
   "ASIN_B0BHZMYKFY": {
     "price": 48.3,
-    "ts": 1796801031
+    "ts": 1796802225
   },
   "PROD_B0BHZMYKFY": {
     "price": 48.3,
-    "ts": 1796801031
+    "ts": 1796802225
   },
   "IMG_41FibgdcePL": {
     "price": 48.3,
-    "ts": 1796801031
+    "ts": 1796802225
   },
   "TITLE_corona chocolate milk large ": {
     "price": 48.3,
-    "ts": 1796801031
+    "ts": 1796802225
   },
   "ASIN_B0BB7X1XTV": {
     "price": 31,
@@ -95,19 +95,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796801097
+    "ts": 1796802288
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796801097
+    "ts": 1796802288
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796801097
+    "ts": 1796802288
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796801097
+    "ts": 1796802288
   },
   "ASIN_B07QZNNQZ2": {
     "price": 18.38,
