@@ -60,7 +60,11 @@ jobs:
         if: ${{ always() }}
         with:
           name: group-${{ matrix.group }}
-          path: out/group_${{ matrix.group }}.json
+          # The jsonl journal holds every accepted send as it happened, so a
+          # group killed before it writes its own file still has its record.
+          path: |
+            out/group_${{ matrix.group }}.json
+            out/sent_g${{ matrix.group }}.jsonl
           if-no-files-found: ignore
           retention-days: 1
 

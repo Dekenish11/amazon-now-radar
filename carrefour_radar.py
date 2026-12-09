@@ -464,6 +464,17 @@ def send_item(it, state, round_id, sent_here, send_stats):
         if it["label"] in PRIORITY_LABELS:
             send_stats["prio"] += 1
         send_stats["sent"].append({"id": pid, "discount": it["discount"], "price": it["price"]})
+        # Journal the send as it happens. This group may be killed before it can
+        # write out/group_N.json, and then the round's own record of what it
+        # already posted would be gone; the journal is what the report job reads
+        # to keep those products out of the next round.
+        try:
+            os.makedirs(OUT_DIR, exist_ok=True)
+            with open(f"{OUT_DIR}/sent_g{GROUP}.jsonl", "a", encoding="utf-8") as jf:
+                jf.write(json.dumps({"id": pid, "discount": it["discount"],
+                                     "price": it["price"]}, ensure_ascii=False) + "\n")
+        except Exception as e:
+            print("sent journal write failed", e)
         print(f"sent now: {pid} {it['discount']}%")
         time.sleep(1)
     else:
@@ -744,6 +755,31 @@ def report_main():
     og_skipped = sum(int(g.get("og_skipped") or 0) for g in groups)
     top = 0
     sent_ids = {str(s.get("id")) for g in groups for s in (g.get("sent_deals") or [])}
+    # Each accepted send is journalled by the scan group as it happens, so a
+    # group killed before it could write its own file still counts: those
+    # products are marked sent here instead of being offered again next round.
+    journalled = {}
+    try:
+        for jf_name in sorted(glob.glob(f"{OUT_DIR}/sent_g*.jsonl")):
+            with open(jf_name, "r", encoding="utf-8") as jf:
+                for line in jf:
+                    line = line.strip()
+                    if not line:
+                        continue
+                    try:
+                        rec = json.loads(line)
+                    except Exception:
+                        continue
+                    jid = str(rec.get("id") or "")
+                    if jid and jid not in journalled:
+                        journalled[jid] = rec
+    except Exception as e:
+        print("sent journal read failed", e)
+    for jid, rec in journalled.items():
+        sent_ids.add(jid)
+        if jid not in state:
+            state[jid] = {"discount": rec.get("discount"), "price": rec.get("price"),
+                          "ts": time.time()}
     for it in deals.values():
         top = max(top, it["discount"])
         pid = str(it["id"])

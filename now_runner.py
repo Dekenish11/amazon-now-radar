@@ -100,8 +100,8 @@ CKPT = state_ckpt.Checkpointer([bot.STATE_FILE], interval=120, label="now-" + st
 _orig_record_deal_keys = bot.record_deal_keys
 
 
-def _record_deal_keys_and_save(sent_deals, candidate_keys, price):
-    _orig_record_deal_keys(sent_deals, candidate_keys, price)
+def _record_deal_keys_and_save(sent_deals, *args, **kwargs):
+    _orig_record_deal_keys(sent_deals, *args, **kwargs)
     try:
         bot.save_sent(sent_deals)
         CKPT.touch()
