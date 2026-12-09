@@ -284,5 +284,21 @@
   "TITLE_maxell magic tropical air fr": {
     "price": 39.9,
     "ts": 1796830667
+  },
+  "ASIN_B0HMNLM8KV": {
+    "price": 27.25,
+    "ts": 1796833317
+  },
+  "PROD_B0HMNLM8KV": {
+    "price": 27.25,
+    "ts": 1796833317
+  },
+  "IMG_31nWUUjROEL": {
+    "price": 27.25,
+    "ts": 1796833317
+  },
+  "TITLE_valley greens cucumber 1kg": {
+    "price": 27.25,
+    "ts": 1796833317
   }
 }
