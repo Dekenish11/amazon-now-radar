@@ -49,15 +49,15 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796845314
+    "ts": 1796847106
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796845314
+    "ts": 1796847106
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796845314
+    "ts": 1796847106
   },
   "TITLE_فلاينج جووز سريراتشا شيلى صو": {
     "price": 392.25,
@@ -307,12 +307,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1947,
-    "sent": 2,
+    "items": 1948,
+    "sent": 3,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48387999106",
-    "stats_written_at": 1796845683,
+    "run_id": "48393869259",
+    "stats_written_at": 1796847471,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -334,7 +334,7 @@
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796845314
+    "ts": 1796847106
   },
   "ASIN_B0GHZTPDL7": {
     "price": 301.35,
@@ -466,19 +466,19 @@
   },
   "ASIN_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796845644
+    "ts": 1796847433
   },
   "PROD_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796845644
+    "ts": 1796847433
   },
   "IMG_51kf3JsjO1L": {
     "price": 15.75,
-    "ts": 1796845644
+    "ts": 1796847433
   },
   "TITLE_knorr hawawshi mix": {
     "price": 15.75,
-    "ts": 1796845644
+    "ts": 1796847433
   },
   "ASIN_B0G3VN22VP": {
     "price": 26.5,
@@ -511,5 +511,21 @@
   "TITLE_avanti feta cheese": {
     "price": 88.86,
     "ts": 1796837953
+  },
+  "ASIN_B0H2J2G8NF": {
+    "price": 42,
+    "ts": 1796847251
+  },
+  "PROD_B0H2J2G8NF": {
+    "price": 42,
+    "ts": 1796847251
+  },
+  "IMG_41UyNmllbgL": {
+    "price": 42,
+    "ts": 1796847251
+  },
+  "TITLE_gorilla ultimate watermelon ": {
+    "price": 42,
+    "ts": 1796847251
   }
 }

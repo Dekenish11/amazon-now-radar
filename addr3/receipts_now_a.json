@@ -1,69 +1,101 @@
 {
- "ts": 1796845683,
+ "ts": 1796847471,
  "receipts": [
   {
-   "ts": 1796845313,
+   "ts": 1796847104,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 16905
+   "message_id": 16932
   },
   {
-   "ts": 1796845313,
+   "ts": 1796847105,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
-   "photo": true,
-   "message_id": 16906
+   "photo": false,
+   "message_id": 16933
   },
   {
-   "ts": 1796845314,
+   "ts": 1796847105,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 16907
+   "message_id": 16934
   },
   {
-   "ts": 1796845314,
+   "ts": 1796847106,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 433
+   "message_id": 439
   },
   {
-   "ts": 1796845643,
+   "ts": 1796847249,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Gorilla Ultimate watermelon-melon Energy Drink 500 ml\n💰 42 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H2J2G8NF",
+   "photo": true,
+   "message_id": 16944
+  },
+  {
+   "ts": 1796847251,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Gorilla Ultimate watermelon-melon Energy Drink 500 ml\n💰 42 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H2J2G8NF",
+   "photo": false,
+   "message_id": 16945
+  },
+  {
+   "ts": 1796847251,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Gorilla Ultimate watermelon-melon Energy Drink 500 ml\n💰 42 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H2J2G8NF",
+   "photo": true,
+   "message_id": 16946
+  },
+  {
+   "ts": 1796847251,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Gorilla Ultimate watermelon-melon Energy Drink 500 ml\n💰 42 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H2J2G8NF",
+   "photo": true,
+   "message_id": 441
+  },
+  {
+   "ts": 1796847432,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
-   "photo": true,
-   "message_id": 16917
+   "photo": false,
+   "message_id": 16947
   },
   {
-   "ts": 1796845643,
+   "ts": 1796847432,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 16918
+   "message_id": 16948
   },
   {
-   "ts": 1796845643,
+   "ts": 1796847433,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 16919
+   "message_id": 16949
   },
   {
-   "ts": 1796845644,
+   "ts": 1796847433,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 436
+   "message_id": 442
   }
  ]
 }
