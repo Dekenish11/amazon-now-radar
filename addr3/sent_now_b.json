@@ -145,12 +145,13 @@
   },
   "__LAST_STATS__": {
     "group": "b",
-    "cats_done": 17,
+    "cats_done": 0,
     "cats_total": 17,
-    "items": 1840,
+    "items": 0,
     "sent": 0,
-    "max_disc": 72,
-    "session_healthy": true,
-    "area": "مدينة نصر"
-  }
+    "max_disc": 0,
+    "session_healthy": false,
+    "area": "ALEXANDRIA"
+  },
+  "__COOKIE_ALERT_TS__": 1796795939
 }
