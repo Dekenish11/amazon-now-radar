@@ -278,7 +278,11 @@ EXTRACT_AMAZON_JS = r"""
 """
 
 
+LAST_TG_ERROR = ""
+
+
 def send_telegram_deal(caption: str, img_url: str = "", buttons=None) -> bool:
+    global LAST_TG_ERROR
     if not TELEGRAM_TOKEN or not ADMIN_CHAT_ID:
         return False
 
@@ -289,7 +293,9 @@ def send_telegram_deal(caption: str, img_url: str = "", buttons=None) -> bool:
     sent_ok = False
     for cid in [c.strip() for c in ADMIN_CHAT_ID.split(",") if c.strip()]:
         delivered = False
-        if img_url and img_url.startswith("http"):
+        # Only a real Amazon product image goes out as a photo; anything else
+        # (a badge, a sprite, a logo) would arrive as a wrong or blank picture.
+        if img_url and img_url.startswith("http") and "/images/I/" in img_url:
             try:
                 payload = {
                     "chat_id": cid,
@@ -302,8 +308,12 @@ def send_telegram_deal(caption: str, img_url: str = "", buttons=None) -> bool:
                 r = requests.post(photo_api, json=payload, timeout=15)
                 if r.status_code == 200:
                     delivered, sent_ok = True, True
-            except Exception:
-                pass
+                else:
+                    LAST_TG_ERROR = f"photo http {r.status_code} {r.text[:120]}"
+                    print("Telegram photo error", LAST_TG_ERROR)
+            except Exception as e:
+                LAST_TG_ERROR = f"photo exc {type(e).__name__} {str(e)[:100]}"
+                print("Telegram photo exception", LAST_TG_ERROR)
 
         if not delivered:
             try:
@@ -318,8 +328,12 @@ def send_telegram_deal(caption: str, img_url: str = "", buttons=None) -> bool:
                 r = requests.post(msg_api, json=payload, timeout=15)
                 if r.status_code == 200:
                     sent_ok = True
-            except Exception:
-                pass
+                else:
+                    LAST_TG_ERROR = f"text http {r.status_code} {r.text[:120]}"
+                    print("Telegram error", LAST_TG_ERROR)
+            except Exception as e:
+                LAST_TG_ERROR = f"text exc {type(e).__name__} {str(e)[:100]}"
+                print("Telegram exception", LAST_TG_ERROR)
     return sent_ok
 
 
@@ -379,7 +393,6 @@ async def dispatch_items(items: list, sec_name: str, min_disc: int, shared: dict
                 continue
             is_mega_drop_repeat = True
 
-        shared["sent_in_run"].add(asin)
         saved_egp = round(old_p - curr_p, 2)
         aff_url = f"https://www.amazon.eg/dp/{asin}?tag={ASSOCIATE_TAG}"
         safe_title = it["title"].replace("`", "'")
@@ -403,6 +416,9 @@ async def dispatch_items(items: list, sec_name: str, min_disc: int, shared: dict
         buttons = [[{"text": "🛍️ اشترِ الآن من أمازون مصر", "url": aff_url}]]
 
         if send_telegram_deal(caption, img_url=it.get("imgUrl", ""), buttons=buttons):
+            # Marked as seen only after Telegram accepted it, so a failed send is
+            # offered again instead of being treated as done for the round.
+            shared["sent_in_run"].add(asin)
             shared["sent_deals"][asin] = {"price": curr_p, "disc": disc, "ts": shared["now_ts"]}
             sent_count += 1
             shared["total_sent"] += 1
