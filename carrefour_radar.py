@@ -833,6 +833,25 @@ def report_main():
     for d in deals.values():
         k = d.get("label") or "?"
         deals_by_label[k] = deals_by_label.get(k, 0) + 1
+
+    # How this round's discounts are spread. Without it the only answer to "how
+    # many offers are at 70%+" lives inside an artifact nobody can open later.
+    discount_bands = {"30-39": 0, "40-49": 0, "50-59": 0, "60-69": 0, "70+": 0}
+    for d in deals.values():
+        try:
+            dd = int(d.get("discount") or 0)
+        except Exception:
+            continue
+        if dd >= 70:
+            discount_bands["70+"] += 1
+        elif dd >= 60:
+            discount_bands["60-69"] += 1
+        elif dd >= 50:
+            discount_bands["50-59"] += 1
+        elif dd >= 40:
+            discount_bands["40-49"] += 1
+        elif dd >= 30:
+            discount_bands["30-39"] += 1
     state["__last_stats__"] = {
         "ts": int(time.time()),
         "scanned": scanned,
@@ -857,6 +876,7 @@ def report_main():
         } for g in groups},
         "per_label": per_label,
         "deals_by_label": deals_by_label,
+        "discount_bands": discount_bands,
         "areas": {n: ((i or {}).get("c") or "") for n, i in area_stats.items()},
     }
     save_state(state)
