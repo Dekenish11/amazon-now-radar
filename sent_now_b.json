@@ -5,9 +5,137 @@
     "cats_done": 17,
     "cats_total": 17,
     "items": 1780,
-    "sent": 1,
+    "sent": 8,
     "max_disc": 77,
     "session_healthy": true,
     "area": "ALEXANDRIA"
+  },
+  "ASIN_B08WJM7NZQ": {
+    "price": 28.5,
+    "ts": 1796789011
+  },
+  "PROD_B08WJM7NZQ": {
+    "price": 28.5,
+    "ts": 1796789011
+  },
+  "IMG_31Vd-62MwXL": {
+    "price": 28.5,
+    "ts": 1796789011
+  },
+  "TITLE_fuchs فرشاة فوكس انتردنت too": {
+    "price": 28.5,
+    "ts": 1796789011
+  },
+  "ASIN_B08WJJHJQH": {
+    "price": 42,
+    "ts": 1796789013
+  },
+  "PROD_B08WJJHJQH": {
+    "price": 42,
+    "ts": 1796789013
+  },
+  "IMG_31kv8qxnibL": {
+    "price": 42,
+    "ts": 1796789013
+  },
+  "TITLE_private miss teen natural co": {
+    "price": 42,
+    "ts": 1796789013
+  },
+  "ASIN_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1796789015
+  },
+  "PROD_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1796789015
+  },
+  "IMG_31qJjFJ8BrL": {
+    "price": 28.5,
+    "ts": 1796789015
+  },
+  "TITLE_fuchs فرشاة فوكس بي ليفل too": {
+    "price": 28.5,
+    "ts": 1796789015
+  },
+  "ASIN_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796789082
+  },
+  "PROD_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796789082
+  },
+  "IMG_41buM4EhPnL": {
+    "price": 30.32,
+    "ts": 1796789082
+  },
+  "TITLE_corona chocolate dark large ": {
+    "price": 30.32,
+    "ts": 1796789082
+  },
+  "ASIN_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796789084
+  },
+  "PROD_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796789084
+  },
+  "IMG_41iSLxMeJGL": {
+    "price": 18.71,
+    "ts": 1796789084
+  },
+  "TITLE_corona dark chocolate bar": {
+    "price": 18.71,
+    "ts": 1796789084
+  },
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1796789086
+  },
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1796789086
+  },
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1796789086
+  },
+  "TITLE_loacker crispy wafers": {
+    "price": 28,
+    "ts": 1796789086
+  },
+  "ASIN_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796789088
+  },
+  "PROD_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796789088
+  },
+  "IMG_41FibgdcePL": {
+    "price": 48.3,
+    "ts": 1796789088
+  },
+  "TITLE_corona chocolate milk large ": {
+    "price": 48.3,
+    "ts": 1796789088
+  },
+  "ASIN_B0BBDF2GCH": {
+    "price": 70.96,
+    "ts": 1796789176
+  },
+  "PROD_B0BBDF2GCH": {
+    "price": 70.96,
+    "ts": 1796789176
+  },
+  "IMG_31bnuwO4PgL": {
+    "price": 70.96,
+    "ts": 1796789176
+  },
+  "TITLE_luna eau de cologne twist be": {
+    "price": 70.96,
+    "ts": 1796789176
   }
 }
