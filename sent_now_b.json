@@ -1,144 +1,175 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1796,
+    "items": 1799,
     "sent": 1,
     "max_disc": 77,
     "session_healthy": true,
-    "run_id": "48259850026",
-    "stats_written_at": 1796805031,
+    "run_id": "48256796196",
+    "stats_written_at": 1796803814,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
-  },
-  "ASIN_B08WJM7NZQ": {
-    "price": 28.5,
-    "ts": 1796789011
-  },
-  "PROD_B08WJM7NZQ": {
-    "price": 28.5,
-    "ts": 1796789011
-  },
-  "IMG_31Vd-62MwXL": {
-    "price": 28.5,
-    "ts": 1796789011
-  },
-  "TITLE_fuchs فرشاة فوكس انتردنت too": {
-    "price": 28.5,
-    "ts": 1796789011
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B08WJJHJQH": {
     "price": 42,
-    "ts": 1796789013
+    "ts": 1796789037
   },
   "PROD_B08WJJHJQH": {
     "price": 42,
-    "ts": 1796789013
+    "ts": 1796789037
   },
   "IMG_31kv8qxnibL": {
     "price": 42,
-    "ts": 1796789013
+    "ts": 1796789037
   },
   "TITLE_private miss teen natural co": {
     "price": 42,
-    "ts": 1796789013
-  },
-  "ASIN_B085D3QHQX": {
-    "price": 28.5,
-    "ts": 1796789015
-  },
-  "PROD_B085D3QHQX": {
-    "price": 28.5,
-    "ts": 1796789015
-  },
-  "IMG_31qJjFJ8BrL": {
-    "price": 28.5,
-    "ts": 1796789015
-  },
-  "TITLE_fuchs فرشاة فوكس بي ليفل too": {
-    "price": 28.5,
-    "ts": 1796789015
-  },
-  "ASIN_B0BHZND6JK": {
-    "price": 30.32,
-    "ts": 1796789082
-  },
-  "PROD_B0BHZND6JK": {
-    "price": 30.32,
-    "ts": 1796789082
-  },
-  "IMG_41buM4EhPnL": {
-    "price": 30.32,
-    "ts": 1796789082
-  },
-  "TITLE_corona chocolate dark large ": {
-    "price": 30.32,
-    "ts": 1796789082
+    "ts": 1796789037
   },
   "ASIN_B0BHZPTPY2": {
     "price": 18.71,
-    "ts": 1796789084
+    "ts": 1796789104
   },
   "PROD_B0BHZPTPY2": {
     "price": 18.71,
-    "ts": 1796789084
+    "ts": 1796789104
   },
   "IMG_41iSLxMeJGL": {
     "price": 18.71,
-    "ts": 1796789084
+    "ts": 1796789104
   },
   "TITLE_corona dark chocolate bar": {
     "price": 18.71,
-    "ts": 1796789084
+    "ts": 1796789104
   },
   "ASIN_B08X49S1Z6": {
     "price": 28,
-    "ts": 1796789086
+    "ts": 1796789107
   },
   "PROD_B08X49S1Z6": {
     "price": 28,
-    "ts": 1796789086
+    "ts": 1796789107
   },
   "IMG_4135CE8KF1S": {
     "price": 28,
-    "ts": 1796789086
+    "ts": 1796789107
   },
   "TITLE_loacker crispy wafers": {
     "price": 28,
-    "ts": 1796789086
+    "ts": 1796789107
   },
-  "ASIN_B0BHZMYKFY": {
-    "price": 48.3,
-    "ts": 1796804693
+  "ASIN_B08WJN74WN": {
+    "price": 47.25,
+    "ts": 1796789438
   },
-  "PROD_B0BHZMYKFY": {
-    "price": 48.3,
-    "ts": 1796804693
+  "PROD_B08WJN74WN": {
+    "price": 47.25,
+    "ts": 1796789438
   },
-  "IMG_41FibgdcePL": {
-    "price": 48.3,
-    "ts": 1796804693
+  "IMG_413iNVxeiOL": {
+    "price": 47.25,
+    "ts": 1796789438
   },
-  "TITLE_corona chocolate milk large ": {
-    "price": 48.3,
-    "ts": 1796804693
+  "TITLE_feba balsam plus sensitive d": {
+    "price": 47.25,
+    "ts": 1796789438
+  },
+  "ASIN_B0DDY896Z5": {
+    "price": 57.75,
+    "ts": 1796790953
+  },
+  "PROD_B0DDY896Z5": {
+    "price": 57.75,
+    "ts": 1796790953
+  },
+  "IMG_31xU-fau6aL": {
+    "price": 57.75,
+    "ts": 1796790953
+  },
+  "TITLE_eva man look expert masculin": {
+    "price": 57.75,
+    "ts": 1796790953
   },
   "ASIN_B0BBDF2GCH": {
     "price": 70.96,
-    "ts": 1796789176
+    "ts": 1796792775
   },
   "PROD_B0BBDF2GCH": {
     "price": 70.96,
-    "ts": 1796789176
+    "ts": 1796792775
   },
   "IMG_31bnuwO4PgL": {
     "price": 70.96,
-    "ts": 1796789176
+    "ts": 1796792775
   },
   "TITLE_luna eau de cologne twist be": {
     "price": 70.96,
-    "ts": 1796789176
+    "ts": 1796792775
+  },
+  "ASIN_B08WJM7NZQ": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "PROD_B08WJM7NZQ": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "IMG_31Vd-62MwXL": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "TITLE_fuchs فرشاة فوكس انتردنت too": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "ASIN_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "PROD_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "IMG_31qJjFJ8BrL": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "TITLE_fuchs فرشاة فوكس بي ليفل too": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "ASIN_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "PROD_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "IMG_41buM4EhPnL": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "TITLE_corona chocolate dark large ": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "ASIN_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796805274
+  },
+  "PROD_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796805274
+  },
+  "IMG_41FibgdcePL": {
+    "price": 48.3,
+    "ts": 1796805274
+  },
+  "TITLE_corona chocolate milk large ": {
+    "price": 48.3,
+    "ts": 1796805274
   }
 }
