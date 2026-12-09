@@ -118,6 +118,14 @@ jobs:
 
       - name: Radar scan (Giza session, group ${{ matrix.group }})
         run: |
+          # Armed only once a guest Giza jar is in place and proven. Until then
+          # the round exits without scanning: the old Nasr jar reads as another
+          # area, and the area guard would abort it and message the owners every
+          # half hour. Committing addr3/giza_armed is what turns this on.
+          if [ ! -f addr3/giza_armed ]; then
+            echo "Giza session not armed yet (addr3/giza_armed missing): round skipped, nothing sent."
+            exit 0
+          fi
           mkdir -p addr3
           cd addr3
           python ../now_runner.py
