@@ -3,9 +3,9 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2012,
-    "sent": 4,
-    "max_disc": 82,
+    "items": 1869,
+    "sent": 5,
+    "max_disc": 77,
     "session_healthy": true,
     "area": "CAIRO_OR_GIZA"
   },
@@ -43,19 +43,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796794505
+    "ts": 1796799927
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796794505
+    "ts": 1796799927
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796794505
+    "ts": 1796799927
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796794505
+    "ts": 1796799927
   },
   "ASIN_B07QZNNQZ2": {
     "price": 18.38,
@@ -344,5 +344,69 @@
   "TITLE_knorr hawawshi mix": {
     "price": 15.75,
     "ts": 1796794849
+  },
+  "ASIN_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796799849
+  },
+  "PROD_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796799849
+  },
+  "IMG_41buM4EhPnL": {
+    "price": 30.32,
+    "ts": 1796799849
+  },
+  "TITLE_corona chocolate dark large ": {
+    "price": 30.32,
+    "ts": 1796799849
+  },
+  "ASIN_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796799851
+  },
+  "PROD_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796799851
+  },
+  "IMG_41FibgdcePL": {
+    "price": 48.3,
+    "ts": 1796799851
+  },
+  "TITLE_corona chocolate milk large ": {
+    "price": 48.3,
+    "ts": 1796799851
+  },
+  "ASIN_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796799918
+  },
+  "PROD_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796799918
+  },
+  "IMG_41BcneErDGL": {
+    "price": 31,
+    "ts": 1796799918
+  },
+  "TITLE_mafa carrot 1 kg": {
+    "price": 31,
+    "ts": 1796799918
+  },
+  "ASIN_B08WJMSZYJ": {
+    "price": 50.91,
+    "ts": 1796799997
+  },
+  "PROD_B08WJMSZYJ": {
+    "price": 50.91,
+    "ts": 1796799997
+  },
+  "IMG_3190gFAuqML": {
+    "price": 50.91,
+    "ts": 1796799997
+  },
+  "TITLE_bobana natural mud mask 400 ": {
+    "price": 50.91,
+    "ts": 1796799997
   }
 }
