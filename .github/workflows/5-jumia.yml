@@ -144,7 +144,13 @@ jobs:
             git reset -q --hard origin/main
             git clean -qfd . >/dev/null 2>&1 || true
             cp -rf /tmp/statepush/. . 2>/dev/null || true
-            git add -f $files 2>/dev/null || true
+            # One path at a time: a path in the list that this round did not
+            # write (addr3/abort_area.txt only exists when the area guard fired)
+            # makes a single "git add" stage NOTHING and exit non-zero, which
+            # silently turned the whole state save into a green no-op.
+            for f in $files; do
+              if [ -f "$f" ]; then git add -f "$f" 2>/dev/null || true; fi
+            done
             if ! git diff --cached --quiet; then
               git commit -qm "state jumia"
             fi
