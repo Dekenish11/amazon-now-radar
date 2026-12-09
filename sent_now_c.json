@@ -460,5 +460,21 @@
   "TITLE_mafaza texas marinated wing ": {
     "price": 82.6,
     "ts": 1796847841
+  },
+  "ASIN_B0G3TVP9DK": {
+    "price": 60.2,
+    "ts": 1796847967
+  },
+  "PROD_B0G3TVP9DK": {
+    "price": 60.2,
+    "ts": 1796847967
+  },
+  "IMG_31MXcU8l01L": {
+    "price": 60.2,
+    "ts": 1796847967
+  },
+  "TITLE_fresh pick cantalope": {
+    "price": 60.2,
+    "ts": 1796847967
   }
 }
