@@ -492,5 +492,21 @@
   "TITLE_fresh pick cantalope": {
     "price": 60.2,
     "ts": 1796851573
+  },
+  "ASIN_B0FWC9LTVS": {
+    "price": 114.1,
+    "ts": 1796851718
+  },
+  "PROD_B0FWC9LTVS": {
+    "price": 114.1,
+    "ts": 1796851718
+  },
+  "IMG_51WZlFrdhhL": {
+    "price": 114.1,
+    "ts": 1796851718
+  },
+  "TITLE_mafaza chicken gazzard": {
+    "price": 114.1,
+    "ts": 1796851718
   }
 }
