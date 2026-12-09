@@ -1,5 +1,4 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "ASIN_B09H6LZR7Y": {
     "price": 20.85,
     "ts": 1796792408
@@ -180,14 +179,14 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2294,
-    "sent": 0,
-    "max_disc": 58,
+    "items": 2342,
+    "sent": 2,
+    "max_disc": 62,
     "session_healthy": true,
-    "run_id": "48426041865",
-    "stats_written_at": 1796857979,
+    "run_id": "48422118843",
+    "stats_written_at": 1796856591,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0HMNLJ54Q": {
     "price": 37,
@@ -415,19 +414,19 @@
   },
   "ASIN_B0HMNTB4PS": {
     "price": 35.5,
-    "ts": 1796856368
+    "ts": 1796856219
   },
   "PROD_B0HMNTB4PS": {
     "price": 35.5,
-    "ts": 1796856368
+    "ts": 1796856219
   },
   "IMG_3194pb6HWNL": {
     "price": 35.5,
-    "ts": 1796856368
+    "ts": 1796856219
   },
   "TITLE_valley greens cherry tomato ": {
     "price": 35.5,
-    "ts": 1796856368
+    "ts": 1796856219
   },
   "ASIN_B0G64H131Y": {
     "price": 20.95,
@@ -508,5 +507,21 @@
   "TITLE_portal elegant glass cup for": {
     "price": 55.51,
     "ts": 1796855928
+  },
+  "ASIN_B0BBW3MNH2": {
+    "price": 119.69,
+    "ts": 1796858347
+  },
+  "PROD_B0BBW3MNH2": {
+    "price": 119.69,
+    "ts": 1796858347
+  },
+  "IMG_51mNeq0gVqL": {
+    "price": 119.69,
+    "ts": 1796858347
+  },
+  "TITLE_nestle sweetened condensed m": {
+    "price": 119.69,
+    "ts": 1796858347
   }
 }
