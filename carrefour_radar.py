@@ -767,8 +767,8 @@ def report_main():
     send_line = ("الإرسال سليم ✅" if not send_fail
                  else f"⚠️ فشل إرسال {len(send_fail)}: " + ", ".join(send_fail[:3]))
     if retry or parked:
-        send_line += (f"\n• 🔁 إعادة المحاولة: {len(retry)} منتج"
-                      + (f" | وقفت بعد {MAX_RETRIES} محاولات: {', '.join(parked[:3])}"
+        send_line += (f"\n• 🔁 في انتظار إعادة المحاولة: {len(retry)} منتج"
+                      + (f" | اتشالت بعد {MAX_RETRIES} محاولات: {', '.join(parked[:3])}"
                          if parked else ""))
     area_counts = [f"{esc(k)} {v}" for k, v in sorted(per_area.items(), key=lambda x: -x[1])]
     summary = (
