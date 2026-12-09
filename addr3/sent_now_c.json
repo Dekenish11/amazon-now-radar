@@ -216,5 +216,21 @@
   "TITLE_valley greens navel orange 1": {
     "price": 45,
     "ts": 1796798980
+  },
+  "ASIN_B08WJPYF33": {
+    "price": 39.9,
+    "ts": 1796800483
+  },
+  "PROD_B08WJPYF33": {
+    "price": 39.9,
+    "ts": 1796800483
+  },
+  "IMG_31dXJpn6HcL": {
+    "price": 39.9,
+    "ts": 1796800483
+  },
+  "TITLE_maxell magic sprays air fres": {
+    "price": 39.9,
+    "ts": 1796800483
   }
 }

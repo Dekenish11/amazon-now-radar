@@ -329,5 +329,25 @@
     "price": 31.48,
     "ts": 1796794497
   },
-  "__COOKIE_ALERT_TS__": 1796795959
+  "__COOKIE_ALERT_TS__": 1796795959,
+  "TITLE_flying goose sriracha hot ch": {
+    "price": 392.25,
+    "ts": 1796800311
+  },
+  "ASIN_B0GHZTPDL7": {
+    "price": 301.35,
+    "ts": 1796800375
+  },
+  "PROD_B0GHZTPDL7": {
+    "price": 301.35,
+    "ts": 1796800375
+  },
+  "IMG_31nPEVeapsL": {
+    "price": 301.35,
+    "ts": 1796800375
+  },
+  "TITLE_dermacy labs overnight azela": {
+    "price": 301.35,
+    "ts": 1796800375
+  }
 }
