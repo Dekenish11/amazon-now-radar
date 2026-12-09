@@ -117,7 +117,16 @@ class Checkpointer:
                 self._dirty = True
                 print("checkpoint: commit failed:", (commit.stderr or "").strip()[:200])
                 return False
-            for attempt in range(4):
+            for attempt in range(5):
+                # A pull that conflicts leaves a rebase in progress, and every
+                # later attempt then fails for that reason alone - which is why
+                # the logs were full of "push failed, will retry" while the state
+                # was in fact fine locally. Clear it before each attempt.
+                _git(["rebase", "--abort"])
+                if os.path.isdir(".git/rebase-merge") or os.path.isdir(".git/rebase-apply"):
+                    import shutil
+                    for d in (".git/rebase-merge", ".git/rebase-apply"):
+                        shutil.rmtree(d, ignore_errors=True)
                 pull = _git(["pull", "-q", "--rebase", "--autostash", self.remote, self.branch])
                 if pull.returncode == 0:
                     push = _git(["push", "-q", self.remote, "HEAD:%s" % self.branch])
@@ -125,7 +134,7 @@ class Checkpointer:
                         self.commits += 1
                         print("checkpoint: %s pushed (#%d)" % (self.label, self.commits))
                         return True
-                time.sleep(2 + attempt * 2)
+                time.sleep(2 + attempt * 3 + (os.getpid() % 3))
             self.failures += 1
             self._dirty = True
             print("checkpoint: push failed, will retry on the next tick")
