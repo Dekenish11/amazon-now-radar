@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2233,
-    "sent": 0,
+    "items": 2243,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48343403073",
-    "stats_written_at": 1796832762,
+    "run_id": "48347664363",
+    "stats_written_at": 1796833953,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNCDK5Y": {
     "price": 45,
@@ -286,18 +287,18 @@
   },
   "ASIN_B0HMNLM8KV": {
     "price": 27.25,
-    "ts": 1796833915
+    "ts": 1796833317
   },
   "PROD_B0HMNLM8KV": {
     "price": 27.25,
-    "ts": 1796833915
+    "ts": 1796833317
   },
   "IMG_31nWUUjROEL": {
     "price": 27.25,
-    "ts": 1796833915
+    "ts": 1796833317
   },
   "TITLE_valley greens cucumber 1kg": {
     "price": 27.25,
-    "ts": 1796833915
+    "ts": 1796833317
   }
 }
