@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2257,
-    "sent": 0,
-    "max_disc": 58,
+    "items": 2338,
+    "sent": 4,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "48326017340",
-    "stats_written_at": 1796827768,
+    "run_id": "48332226479",
+    "stats_written_at": 1796829595,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -267,5 +267,69 @@
   "TITLE_fine kitchen tissue paper su": {
     "price": 41.75,
     "ts": 1796825043
+  },
+  "ASIN_B01N6K5YUZ": {
+    "price": 393.7,
+    "ts": 1796828943
+  },
+  "PROD_B01N6K5YUZ": {
+    "price": 393.7,
+    "ts": 1796828943
+  },
+  "IMG_31Ckuh2g0FL": {
+    "price": 393.7,
+    "ts": 1796828943
+  },
+  "TITLE_maybelline new york fit me m": {
+    "price": 393.7,
+    "ts": 1796828943
+  },
+  "ASIN_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1796829221
+  },
+  "PROD_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1796829221
+  },
+  "IMG_31tSdjfHbuL": {
+    "price": 13.5,
+    "ts": 1796829221
+  },
+  "TITLE_valley greens balady lemon 2": {
+    "price": 13.5,
+    "ts": 1796829221
+  },
+  "ASIN_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1796829225
+  },
+  "PROD_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1796829225
+  },
+  "IMG_41s3f5qR2cL": {
+    "price": 25,
+    "ts": 1796829225
+  },
+  "TITLE_valley greens iceberg lettuc": {
+    "price": 25,
+    "ts": 1796829225
+  },
+  "ASIN_B08WJMF51S": {
+    "price": 39.9,
+    "ts": 1796829291
+  },
+  "PROD_B08WJMF51S": {
+    "price": 39.9,
+    "ts": 1796829291
+  },
+  "IMG_31XtCgiYp9L": {
+    "price": 39.9,
+    "ts": 1796829291
+  },
+  "TITLE_maxell magic tropical air fr": {
+    "price": 39.9,
+    "ts": 1796829291
   }
 }
