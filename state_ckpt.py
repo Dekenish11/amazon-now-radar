@@ -37,6 +37,18 @@ def atomic_write_json(path, data, **kwargs):
     os.replace(tmp, path)
 
 
+def _run_git(args, env, timeout=90):
+    try:
+        return subprocess.run(["git"] + args, capture_output=True, text=True,
+                              timeout=timeout, env=env)
+    except Exception as e:
+        class _R:
+            returncode = 1
+            stdout = ""
+            stderr = str(e)
+        return _R()
+
+
 def _git(args, timeout=90):
     try:
         return subprocess.run(
@@ -117,25 +129,90 @@ class Checkpointer:
                 self._dirty = True
                 print("checkpoint: commit failed:", (commit.stderr or "").strip()[:200])
                 return False
-            for attempt in range(5):
-                # A pull that conflicts leaves a rebase in progress, and every
-                # later attempt then fails for that reason alone - which is why
-                # the logs were full of "push failed, will retry" while the state
-                # was in fact fine locally. Clear it before each attempt.
-                _git(["rebase", "--abort"])
-                if os.path.isdir(".git/rebase-merge") or os.path.isdir(".git/rebase-apply"):
-                    import shutil
-                    for d in (".git/rebase-merge", ".git/rebase-apply"):
-                        shutil.rmtree(d, ignore_errors=True)
-                pull = _git(["pull", "-q", "--rebase", "--autostash", self.remote, self.branch])
-                if pull.returncode == 0:
-                    push = _git(["push", "-q", self.remote, "HEAD:%s" % self.branch])
-                    if push.returncode == 0:
-                        self.commits += 1
-                        print("checkpoint: %s pushed (#%d)" % (self.label, self.commits))
-                        return True
-                time.sleep(2 + attempt * 3 + (os.getpid() % 3))
+            ok, why = self._publish()
+            if ok:
+                self.commits += 1
+                print("checkpoint: %s pushed (#%d)" % (self.label, self.commits))
+                return True
             self.failures += 1
             self._dirty = True
-            print("checkpoint: push failed, will retry on the next tick")
+            print("checkpoint: push failed, will retry on the next tick (%s)" % why)
             return False
+
+    def _publish(self, attempts=6):
+        """Publish the state on top of the newest origin branch.
+
+        The old code pulled with --rebase --autostash in the live worktree while
+        the radar was still writing the same file. A write landing between the
+        stash and its pop made the rebase fail, and three jobs ticking on the
+        same 120s cadence kept colliding, so the checkpoint - the only thing
+        standing between a killed round and lost sent-keys - kept failing while
+        the state was fine on disk. This builds the commit with plumbing
+        instead: the file bytes are hashed, put into a tree on top of the newest
+        origin tip in a throwaway index, committed and pushed. The worktree is
+        never touched, so nothing races with the radar, and a rival push just
+        means another pass.
+        """
+        last = "no attempt"
+        for attempt in range(attempts):
+            fetch = _git(["fetch", "-q", self.remote, self.branch])
+            if fetch.returncode != 0:
+                last = "fetch: %s" % (fetch.stderr or "").strip().replace("\n", " ")[:180]
+                time.sleep(1 + attempt * 2 + (os.getpid() % 3))
+                continue
+            base = (_git(["rev-parse", "FETCH_HEAD"]).stdout or "").strip()
+            if not base:
+                last = "rev-parse FETCH_HEAD returned nothing"
+                break
+            idx = "/tmp/ckpt-%d-%s.idx" % (os.getpid(), self.label)
+            env = dict(os.environ, GIT_INDEX_FILE=idx)
+            try:
+                if _run_git(["read-tree", base], env).returncode != 0:
+                    last = "read-tree failed"
+                    continue
+                bad = None
+                for path in self.paths:
+                    if not os.path.exists(path):
+                        continue
+                    blob = _run_git(["hash-object", "-w", path], env)
+                    sha = (blob.stdout or "").strip()
+                    if blob.returncode != 0 or not sha:
+                        bad = "hash-object %s: %s" % (path, (blob.stderr or "").strip()[:120])
+                        break
+                    add = _run_git(["update-index", "--add", "--cacheinfo",
+                                    "100644,%s,%s" % (sha, path)], env)
+                    if add.returncode != 0:
+                        bad = "update-index %s: %s" % (path, (add.stderr or "").strip()[:120])
+                        break
+                if bad:
+                    last = bad
+                    continue
+                tree = _run_git(["write-tree"], env)
+                if tree.returncode != 0:
+                    last = "write-tree: %s" % (tree.stderr or "").strip()[:180]
+                    continue
+                cenv = dict(os.environ,
+                            GIT_AUTHOR_NAME="radar-bot",
+                            GIT_AUTHOR_EMAIL="radar-bot@users.noreply.github.com",
+                            GIT_COMMITTER_NAME="radar-bot",
+                            GIT_COMMITTER_EMAIL="radar-bot@users.noreply.github.com")
+                commit = _run_git(["commit-tree", (tree.stdout or "").strip(), "-p", base,
+                                   "-m", "checkpoint: %s state mid-round" % self.label], cenv)
+                sha = (commit.stdout or "").strip()
+                if commit.returncode != 0 or not sha:
+                    last = "commit-tree: %s" % (commit.stderr or "").strip()[:180]
+                    continue
+                push = _git(["push", "-q", self.remote, "%s:refs/heads/%s" % (sha, self.branch)])
+                if push.returncode == 0:
+                    # keep the local branch in step with what we just published,
+                    # so the round's own final save does not push an older base
+                    _git(["update-ref", "refs/heads/%s" % self.branch, sha])
+                    return True, ""
+                last = "push: %s" % (push.stderr or "").strip().replace("\n", " ")[:180]
+            finally:
+                try:
+                    os.unlink(idx)
+                except OSError:
+                    pass
+            time.sleep(1 + attempt * 2 + (os.getpid() % 3))
+        return False, last
