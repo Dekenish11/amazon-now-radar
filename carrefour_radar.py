@@ -34,6 +34,8 @@ CHAT_ID = (
     or os.environ.get("CHAT_ID")
     or ""
 ).strip()
+# Owner chats only (no channel): the end-of-round summary goes here, offers do not.
+OWNER_CHAT_ID = (os.environ.get("CARREFOUR_OWNER_CHAT_ID") or "").strip()
 
 HEADED = (os.environ.get("HEADED") or "").strip() == "1"
 MIN_DISCOUNT = int((os.environ.get("MIN_DISCOUNT_PERCENT") or "30").strip())
@@ -228,7 +230,7 @@ def tg_send_photo(photo, caption):
 SEND_RECEIPTS = []
 
 
-def tg_send(text):
+def tg_send(text, owners_only=False):
     if not TELEGRAM_TOKEN or not CHAT_ID:
         print("Telegram env missing; would send:", text[:120])
         SEND_RECEIPTS.append({"chat": "env", "error": "token or chat id missing",
@@ -236,7 +238,8 @@ def tg_send(text):
         return False
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
     ok = True
-    for cid in [c.strip() for c in CHAT_ID.split(",") if c.strip()]:
+    ids = OWNER_CHAT_ID if (owners_only and OWNER_CHAT_ID) else CHAT_ID
+    for cid in [c.strip() for c in ids.split(",") if c.strip()]:
         try:
             r = requests.post(url, json={
                 "chat_id": cid,
@@ -696,7 +699,7 @@ def report_main():
         f"• {area_line}\n"
         f"• حالة الجلسة: {status}"
     )
-    summary_ok = tg_send(summary)
+    summary_ok = tg_send(summary, owners_only=True)
     state["__last_send__"] = {
         "ts": int(time.time()),
         "alerts_sent": alerts,

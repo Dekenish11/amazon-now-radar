@@ -446,6 +446,8 @@ def export_env(bot):
             f.write(f"{chat_env}={','.join(ids)}\n")
             if bot == "now":
                 f.write(f"NOW_OWNER_CHAT_ID={','.join(owners)}\n")
+            elif bot == "carrefour":
+                f.write(f"CARREFOUR_OWNER_CHAT_ID={','.join(owners)}\n")
     print(f"{bot}: {len(owners)} owner chat(s) + {len(groups)} group/channel(s)")
     return 0
 
