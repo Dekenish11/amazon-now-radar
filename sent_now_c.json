@@ -331,5 +331,37 @@
   "TITLE_mafaza argentinain chicken s": {
     "price": 214.9,
     "ts": 1796837700
+  },
+  "ASIN_B0G3VN22VP": {
+    "price": 26.5,
+    "ts": 1796837822
+  },
+  "PROD_B0G3VN22VP": {
+    "price": 26.5,
+    "ts": 1796837822
+  },
+  "IMG_311UlFMEyCL": {
+    "price": 26.5,
+    "ts": 1796837822
+  },
+  "TITLE_fresh pick cucumber": {
+    "price": 26.5,
+    "ts": 1796837822
+  },
+  "ASIN_B0G3TVP9DK": {
+    "price": 60.2,
+    "ts": 1796837825
+  },
+  "PROD_B0G3TVP9DK": {
+    "price": 60.2,
+    "ts": 1796837825
+  },
+  "IMG_31MXcU8l01L": {
+    "price": 60.2,
+    "ts": 1796837825
+  },
+  "TITLE_fresh pick cantalope": {
+    "price": 60.2,
+    "ts": 1796837825
   }
 }
