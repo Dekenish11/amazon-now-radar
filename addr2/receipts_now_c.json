@@ -1,4 +1,37 @@
 {
- "ts": 1796841750,
- "receipts": []
+ "ts": 1796843558,
+ "receipts": [
+  {
+   "ts": 1796843198,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Agrovate Chinese Garlic\n💰 32.5 جنيه بدل 74.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVVMFH",
+   "photo": true,
+   "message_id": 16872
+  },
+  {
+   "ts": 1796843199,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Agrovate Chinese Garlic\n💰 32.5 جنيه بدل 74.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVVMFH",
+   "photo": true,
+   "message_id": 16873
+  },
+  {
+   "ts": 1796843199,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Agrovate Chinese Garlic\n💰 32.5 جنيه بدل 74.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVVMFH",
+   "photo": true,
+   "message_id": 16874
+  },
+  {
+   "ts": 1796843199,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Agrovate Chinese Garlic\n💰 32.5 جنيه بدل 74.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVVMFH",
+   "photo": true,
+   "message_id": 426
+  }
+ ]
 }
