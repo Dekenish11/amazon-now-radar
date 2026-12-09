@@ -3,7 +3,7 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1808,
+    "items": 1812,
     "sent": 1,
     "max_disc": 55,
     "session_healthy": true,
@@ -88,5 +88,21 @@
   "TITLE_eva man look expert masculin": {
     "price": 57.75,
     "ts": 1796790953
+  },
+  "ASIN_B0BBDF2GCH": {
+    "price": 70.96,
+    "ts": 1796792775
+  },
+  "PROD_B0BBDF2GCH": {
+    "price": 70.96,
+    "ts": 1796792775
+  },
+  "IMG_31bnuwO4PgL": {
+    "price": 70.96,
+    "ts": 1796792775
+  },
+  "TITLE_luna eau de cologne twist be": {
+    "price": 70.96,
+    "ts": 1796792775
   }
 }
