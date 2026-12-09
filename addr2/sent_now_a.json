@@ -3,9 +3,9 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2004,
-    "sent": 2,
-    "max_disc": 61,
+    "items": 2012,
+    "sent": 4,
+    "max_disc": 82,
     "session_healthy": true,
     "area": "CAIRO_OR_GIZA"
   },
@@ -43,19 +43,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796792693
+    "ts": 1796794505
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796792693
+    "ts": 1796794505
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796792693
+    "ts": 1796794505
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796792693
+    "ts": 1796794505
   },
   "ASIN_B07QZNNQZ2": {
     "price": 18.38,
@@ -267,19 +267,19 @@
   },
   "ASIN_B099BLYWBX": {
     "price": 30.68,
-    "ts": 1796792923
+    "ts": 1796794746
   },
   "PROD_B099BLYWBX": {
     "price": 30.68,
-    "ts": 1796792923
+    "ts": 1796794746
   },
   "IMG_41pGp44PHzL": {
     "price": 30.68,
-    "ts": 1796792923
+    "ts": 1796794746
   },
   "TITLE_prima ballpoint pen 25 blue ": {
     "price": 30.68,
-    "ts": 1796792923
+    "ts": 1796794746
   },
   "ASIN_B0C2KHCNNZ": {
     "price": 217.35,
@@ -312,5 +312,37 @@
   "TITLE_dermacy labs overnight azela": {
     "price": 301.35,
     "ts": 1796790970
+  },
+  "ASIN_B0114E6PQI": {
+    "price": 31.48,
+    "ts": 1796794576
+  },
+  "PROD_B0114E6PQI": {
+    "price": 31.48,
+    "ts": 1796794576
+  },
+  "IMG_41l5ELSIDNL": {
+    "price": 31.48,
+    "ts": 1796794576
+  },
+  "TITLE_bobana vitamin c sheet mask ": {
+    "price": 31.48,
+    "ts": 1796794576
+  },
+  "ASIN_B0BVBQN7WN": {
+    "price": 15.75,
+    "ts": 1796794849
+  },
+  "PROD_B0BVBQN7WN": {
+    "price": 15.75,
+    "ts": 1796794849
+  },
+  "IMG_51kf3JsjO1L": {
+    "price": 15.75,
+    "ts": 1796794849
+  },
+  "TITLE_knorr hawawshi mix": {
+    "price": 15.75,
+    "ts": 1796794849
   }
 }
