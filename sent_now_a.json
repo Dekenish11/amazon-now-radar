@@ -4,14 +4,14 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1868,
+    "items": 1875,
     "sent": 2,
     "max_disc": 77,
     "session_healthy": true,
-    "run_id": "48256796196",
-    "stats_written_at": 1796803814,
+    "run_id": "48263008980",
+    "stats_written_at": 1796806266,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B08X49S1Z6": {
     "price": 28,
