@@ -1,271 +1,240 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2253,
+    "items": 2254,
     "sent": 0,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48324579963",
-    "stats_written_at": 1796827360,
+    "run_id": "48326624168",
+    "stats_written_at": 1796827951,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
-  },
-  "ASIN_B0HMNCDK5Y": {
-    "price": 45,
-    "ts": 1796789564
-  },
-  "PROD_B0HMNCDK5Y": {
-    "price": 45,
-    "ts": 1796789564
-  },
-  "IMG_31GqnaG4hjL": {
-    "price": 45,
-    "ts": 1796789564
-  },
-  "TITLE_valley greens navel orange 1": {
-    "price": 45,
-    "ts": 1796789564
+    "area": "ALEXANDRIA"
   },
   "ASIN_B09H6LZR7Y": {
     "price": 20.85,
-    "ts": 1796789565
+    "ts": 1796788914
   },
   "PROD_B09H6LZR7Y": {
     "price": 20.85,
-    "ts": 1796789565
+    "ts": 1796788914
   },
   "IMG_41RudQSuHFL": {
     "price": 20.85,
-    "ts": 1796789565
+    "ts": 1796788914
   },
   "TITLE_other fresh keeping bags foo": {
     "price": 20.85,
-    "ts": 1796789565
-  },
-  "ASIN_B0FWCY234L": {
-    "price": 21.75,
-    "ts": 1796789840
-  },
-  "PROD_B0FWCY234L": {
-    "price": 21.75,
-    "ts": 1796789840
-  },
-  "IMG_21v4OhS2glL": {
-    "price": 21.75,
-    "ts": 1796789840
-  },
-  "TITLE_agrovate fresh lemons": {
-    "price": 21.75,
-    "ts": 1796789840
-  },
-  "ASIN_B08X65P9S4": {
-    "price": 39.9,
-    "ts": 1796789905
-  },
-  "PROD_B08X65P9S4": {
-    "price": 39.9,
-    "ts": 1796789905
-  },
-  "IMG_31Vn0wepSwL": {
-    "price": 39.9,
-    "ts": 1796789905
-  },
-  "TITLE_maxell luxury air freshener ": {
-    "price": 39.9,
-    "ts": 1796789905
-  },
-  "ASIN_B08WJNNKC5": {
-    "price": 39.9,
-    "ts": 1796789906
-  },
-  "PROD_B08WJNNKC5": {
-    "price": 39.9,
-    "ts": 1796789906
-  },
-  "IMG_31NyW3drEqL": {
-    "price": 39.9,
-    "ts": 1796789906
-  },
-  "TITLE_maxell waves oud air freshen": {
-    "price": 39.9,
-    "ts": 1796789906
-  },
-  "ASIN_B08WJPYF33": {
-    "price": 39.9,
-    "ts": 1796789908
-  },
-  "PROD_B08WJPYF33": {
-    "price": 39.9,
-    "ts": 1796789908
-  },
-  "IMG_31dXJpn6HcL": {
-    "price": 39.9,
-    "ts": 1796789908
-  },
-  "TITLE_maxell magic sprays air fres": {
-    "price": 39.9,
-    "ts": 1796789908
-  },
-  "ASIN_B0FM8C7GXW": {
-    "price": 92.63,
-    "ts": 1796789910
-  },
-  "PROD_B0FM8C7GXW": {
-    "price": 92.63,
-    "ts": 1796789910
-  },
-  "IMG_31fjQuSETXL": {
-    "price": 92.63,
-    "ts": 1796789910
-  },
-  "TITLE_frida air freshner rose gold": {
-    "price": 92.63,
-    "ts": 1796789910
-  },
-  "ASIN_B0CYDWTVN6": {
-    "price": 78.45,
-    "ts": 1796789911
-  },
-  "PROD_B0CYDWTVN6": {
-    "price": 78.45,
-    "ts": 1796789911
-  },
-  "IMG_41UPKmPGb4L": {
-    "price": 78.45,
-    "ts": 1796789911
-  },
-  "TITLE_glade aerosol mighty mango a": {
-    "price": 78.45,
-    "ts": 1796789911
-  },
-  "ASIN_B07QB4FG5M": {
-    "price": 342.33,
-    "ts": 1796790065
-  },
-  "PROD_B07QB4FG5M": {
-    "price": 342.33,
-    "ts": 1796790065
-  },
-  "IMG_21Ca6mN3B4L": {
-    "price": 342.33,
-    "ts": 1796790065
-  },
-  "TITLE_avent philips anti colic red": {
-    "price": 342.33,
-    "ts": 1796790065
-  },
-  "ASIN_B0D429542W": {
-    "price": 26,
-    "ts": 1796790085
-  },
-  "PROD_B0D429542W": {
-    "price": 26,
-    "ts": 1796790085
-  },
-  "IMG_31PwYjbvKwL": {
-    "price": 26,
-    "ts": 1796790085
-  },
-  "TITLE_pepsi fizz soft drink": {
-    "price": 26,
-    "ts": 1796790085
+    "ts": 1796788914
   },
   "ASIN_B0BB7X1XTV": {
     "price": 31,
-    "ts": 1796800107
+    "ts": 1796789173
   },
   "PROD_B0BB7X1XTV": {
     "price": 31,
-    "ts": 1796800107
+    "ts": 1796789173
   },
   "IMG_41BcneErDGL": {
     "price": 31,
-    "ts": 1796800107
+    "ts": 1796789173
   },
-  "TITLE_جزر من مافا، 1 كجم": {
+  "TITLE_mafa carrot 1 kg": {
     "price": 31,
-    "ts": 1796800107
+    "ts": 1796789173
+  },
+  "ASIN_B0FWCY234L": {
+    "price": 21.75,
+    "ts": 1796789175
+  },
+  "PROD_B0FWCY234L": {
+    "price": 21.75,
+    "ts": 1796789175
+  },
+  "IMG_21v4OhS2glL": {
+    "price": 21.75,
+    "ts": 1796789175
+  },
+  "TITLE_agrovate fresh lemons": {
+    "price": 21.75,
+    "ts": 1796789175
+  },
+  "ASIN_B08X65P9S4": {
+    "price": 39.9,
+    "ts": 1796789250
+  },
+  "PROD_B08X65P9S4": {
+    "price": 39.9,
+    "ts": 1796789250
+  },
+  "IMG_31Vn0wepSwL": {
+    "price": 39.9,
+    "ts": 1796789250
+  },
+  "TITLE_maxell luxury air freshener ": {
+    "price": 39.9,
+    "ts": 1796789250
+  },
+  "ASIN_B08WJNNKC5": {
+    "price": 39.9,
+    "ts": 1796789251
+  },
+  "PROD_B08WJNNKC5": {
+    "price": 39.9,
+    "ts": 1796789251
+  },
+  "IMG_31NyW3drEqL": {
+    "price": 39.9,
+    "ts": 1796789251
+  },
+  "TITLE_maxell waves oud air freshen": {
+    "price": 39.9,
+    "ts": 1796789251
   },
   "ASIN_B08WJN65HC": {
     "price": 39.9,
-    "ts": 1796800181
+    "ts": 1796789253
   },
   "PROD_B08WJN65HC": {
     "price": 39.9,
-    "ts": 1796800181
+    "ts": 1796789253
   },
   "IMG_31f3b6xx5GL": {
     "price": 39.9,
-    "ts": 1796800181
+    "ts": 1796789253
   },
-  "TITLE_معطر جو ماجيك سبرايز برائحة ": {
+  "TITLE_maxell magic sprays air fres": {
     "price": 39.9,
-    "ts": 1796800181
+    "ts": 1796789253
   },
   "ASIN_B07G8LX535": {
     "price": 41.75,
-    "ts": 1796800186
+    "ts": 1796789255
   },
   "PROD_B07G8LX535": {
     "price": 41.75,
-    "ts": 1796800186
+    "ts": 1796789255
   },
   "IMG_51wty1M0aTL": {
     "price": 41.75,
-    "ts": 1796800186
+    "ts": 1796789255
   },
-  "TITLE_مناديل مطبخ فاين برو 3 طبقة ": {
+  "TITLE_fine kitchen tissue paper su": {
     "price": 41.75,
-    "ts": 1796800186
+    "ts": 1796789255
+  },
+  "ASIN_B07QB4FG5M": {
+    "price": 342.33,
+    "ts": 1796789411
+  },
+  "PROD_B07QB4FG5M": {
+    "price": 342.33,
+    "ts": 1796789411
+  },
+  "IMG_21Ca6mN3B4L": {
+    "price": 342.33,
+    "ts": 1796789411
+  },
+  "TITLE_avent philips anti colic red": {
+    "price": 342.33,
+    "ts": 1796789411
+  },
+  "ASIN_B0D429542W": {
+    "price": 26,
+    "ts": 1796789432
+  },
+  "PROD_B0D429542W": {
+    "price": 26,
+    "ts": 1796789432
+  },
+  "IMG_31PwYjbvKwL": {
+    "price": 26,
+    "ts": 1796789432
+  },
+  "TITLE_pepsi fizz soft drink": {
+    "price": 26,
+    "ts": 1796789432
   },
   "ASIN_B0HMNLJ54Q": {
     "price": 37,
-    "ts": 1796803573
+    "ts": 1796802379
   },
   "PROD_B0HMNLJ54Q": {
     "price": 37,
-    "ts": 1796803573
+    "ts": 1796802379
   },
   "IMG_31ylnf7lpcL": {
     "price": 37,
-    "ts": 1796803573
+    "ts": 1796802379
   },
   "TITLE_valley greens peeled garlic ": {
     "price": 37,
-    "ts": 1796803573
+    "ts": 1796802379
+  },
+  "ASIN_B0HMNCDK5Y": {
+    "price": 45,
+    "ts": 1796803316
+  },
+  "PROD_B0HMNCDK5Y": {
+    "price": 45,
+    "ts": 1796803316
+  },
+  "IMG_31GqnaG4hjL": {
+    "price": 45,
+    "ts": 1796803316
+  },
+  "TITLE_valley greens navel orange 1": {
+    "price": 45,
+    "ts": 1796803316
+  },
+  "ASIN_B08WJPYF33": {
+    "price": 39.9,
+    "ts": 1796804855
+  },
+  "PROD_B08WJPYF33": {
+    "price": 39.9,
+    "ts": 1796804855
+  },
+  "IMG_31dXJpn6HcL": {
+    "price": 39.9,
+    "ts": 1796804855
+  },
+  "TITLE_معطر جو ماجيك سبرايز برائحة ": {
+    "price": 39.9,
+    "ts": 1796804855
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
-    "ts": 1796828770
+    "ts": 1796828785
   },
   "PROD_B0HMNTG79D": {
     "price": 13.5,
-    "ts": 1796828770
+    "ts": 1796828785
   },
   "IMG_31tSdjfHbuL": {
     "price": 13.5,
-    "ts": 1796828770
+    "ts": 1796828785
   },
   "TITLE_valley greens balady lemon 2": {
     "price": 13.5,
-    "ts": 1796828770
+    "ts": 1796828785
   },
   "ASIN_B0HMNMDJ9S": {
     "price": 25,
-    "ts": 1796828773
+    "ts": 1796828788
   },
   "PROD_B0HMNMDJ9S": {
     "price": 25,
-    "ts": 1796828773
+    "ts": 1796828788
   },
   "IMG_41s3f5qR2cL": {
     "price": 25,
-    "ts": 1796828773
+    "ts": 1796828788
   },
   "TITLE_valley greens iceberg lettuc": {
     "price": 25,
-    "ts": 1796828773
+    "ts": 1796828788
   }
 }
