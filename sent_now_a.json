@@ -1,467 +1,563 @@
 {
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1796792441
+  },
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1796792441
+  },
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1796792441
+  },
+  "TITLE_ويفر مقرمش بحشوة الكاكاو وال": {
+    "price": 28,
+    "ts": 1796792441
+  },
+  "ASIN_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796792498
+  },
+  "PROD_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796792498
+  },
+  "IMG_41buM4EhPnL": {
+    "price": 30.32,
+    "ts": 1796792498
+  },
+  "TITLE_كورونا تشوك شوشكولاتة داكنة ": {
+    "price": 30.32,
+    "ts": 1796792498
+  },
+  "ASIN_B07QZNNQZ2": {
+    "price": 18.38,
+    "ts": 1796792574
+  },
+  "PROD_B07QZNNQZ2": {
+    "price": 18.38,
+    "ts": 1796792574
+  },
+  "IMG_41Ki9JyzHPL": {
+    "price": 18.38,
+    "ts": 1796792574
+  },
+  "TITLE_ملح الطبخ 700 جرام من كوكس": {
+    "price": 18.38,
+    "ts": 1796792574
+  },
+  "ASIN_B07YP1DG5T": {
+    "price": 392.25,
+    "ts": 1796857924
+  },
+  "PROD_B07YP1DG5T": {
+    "price": 392.25,
+    "ts": 1796857924
+  },
+  "IMG_41hz1q1BP7L": {
+    "price": 392.25,
+    "ts": 1796857924
+  },
+  "TITLE_فلاينج جووز سريراتشا شيلى صو": {
+    "price": 392.25,
+    "ts": 1796794422
+  },
+  "ASIN_B08T1MQR5L": {
+    "price": 20.95,
+    "ts": 1796792653
+  },
+  "PROD_B08T1MQR5L": {
+    "price": 20.95,
+    "ts": 1796792653
+  },
+  "IMG_41hk-Y4Rf9L": {
+    "price": 20.95,
+    "ts": 1796792653
+  },
+  "TITLE_مبرد قدم مزدوج الجوانب من تي": {
+    "price": 20.95,
+    "ts": 1796792653
+  },
+  "ASIN_B0114C7JQU": {
+    "price": 127.98,
+    "ts": 1796792655
+  },
+  "PROD_B0114C7JQU": {
+    "price": 127.98,
+    "ts": 1796792655
+  },
+  "IMG_31jk3Bykr0L": {
+    "price": 127.98,
+    "ts": 1796792655
+  },
+  "TITLE_سيروم شعر بزيت الجوجوبا من ب": {
+    "price": 127.98,
+    "ts": 1796792655
+  },
+  "ASIN_B0DY31TBNW": {
+    "price": 15.75,
+    "ts": 1796792657
+  },
+  "PROD_B0DY31TBNW": {
+    "price": 15.75,
+    "ts": 1796792657
+  },
+  "IMG_51IdO11JcoL": {
+    "price": 15.75,
+    "ts": 1796792657
+  },
+  "TITLE_إسفنجة استحمام بشكل مبلل مصن": {
+    "price": 15.75,
+    "ts": 1796792657
+  },
+  "ASIN_B0HH99VFKV": {
+    "price": 23.1,
+    "ts": 1796792660
+  },
+  "PROD_B0HH99VFKV": {
+    "price": 23.1,
+    "ts": 1796792660
+  },
+  "IMG_31cVg7lvwqL": {
+    "price": 23.1,
+    "ts": 1796792660
+  },
+  "TITLE_diva mini foaming hand wash ": {
+    "price": 23.1,
+    "ts": 1796792660
+  },
+  "ASIN_B0DF6GZD8F": {
+    "price": 200.55,
+    "ts": 1796792662
+  },
+  "PROD_B0DF6GZD8F": {
+    "price": 200.55,
+    "ts": 1796792662
+  },
+  "IMG_319avJNHIhL": {
+    "price": 200.55,
+    "ts": 1796792662
+  },
+  "TITLE_تونر ميلكي مرطب من ديرماسي ل": {
+    "price": 200.55,
+    "ts": 1796792662
+  },
+  "ASIN_B08WJMSZYJ": {
+    "price": 50.91,
+    "ts": 1796792664
+  },
+  "PROD_B08WJMSZYJ": {
+    "price": 50.91,
+    "ts": 1796792664
+  },
+  "IMG_3190gFAuqML": {
+    "price": 50.91,
+    "ts": 1796792664
+  },
+  "TITLE_ماسك الطين الطبيعي من بوبانا": {
+    "price": 50.91,
+    "ts": 1796792664
+  },
+  "ASIN_B0114E0CJ4": {
+    "price": 47.24,
+    "ts": 1796792666
+  },
+  "PROD_B0114E0CJ4": {
+    "price": 47.24,
+    "ts": 1796792666
+  },
+  "IMG_31bwfI91BXL": {
+    "price": 47.24,
+    "ts": 1796792666
+  },
+  "TITLE_قناع حليب للتبييض مع المنثول": {
+    "price": 47.24,
+    "ts": 1796792666
+  },
+  "ASIN_B07Y8JTWT3": {
+    "price": 36.21,
+    "ts": 1796792668
+  },
+  "PROD_B07Y8JTWT3": {
+    "price": 36.21,
+    "ts": 1796792668
+  },
+  "IMG_31sFGfIG5WL": {
+    "price": 36.21,
+    "ts": 1796792668
+  },
+  "TITLE_ملح سبا بالزبادي من بوبانا، ": {
+    "price": 36.21,
+    "ts": 1796792668
+  },
+  "ASIN_B0DWLXZZV5": {
+    "price": 31.5,
+    "ts": 1796792670
+  },
+  "PROD_B0DWLXZZV5": {
+    "price": 31.5,
+    "ts": 1796792670
+  },
+  "IMG_31rA1u4M0EL": {
+    "price": 31.5,
+    "ts": 1796792670
+  },
+  "TITLE_ديفا جل استحمام 250 مل برائح": {
+    "price": 31.5,
+    "ts": 1796792670
+  },
+  "ASIN_B0BBDF2GCH": {
+    "price": 70.96,
+    "ts": 1796792672
+  },
+  "PROD_B0BBDF2GCH": {
+    "price": 70.96,
+    "ts": 1796792672
+  },
+  "IMG_31bnuwO4PgL": {
+    "price": 70.96,
+    "ts": 1796792672
+  },
+  "TITLE_او دو كولونيا تويست بيريز من": {
+    "price": 70.96,
+    "ts": 1796792672
+  },
+  "ASIN_B0CKTS4YB1": {
+    "price": 49.08,
+    "ts": 1796792674
+  },
+  "PROD_B0CKTS4YB1": {
+    "price": 49.08,
+    "ts": 1796792674
+  },
+  "IMG_31w1NQSBApL": {
+    "price": 49.08,
+    "ts": 1796792674
+  },
+  "TITLE_صابون لليدين من ايزي كير، بر": {
+    "price": 49.08,
+    "ts": 1796792674
+  },
+  "ASIN_B0D429542W": {
+    "price": 26,
+    "ts": 1796792755
+  },
+  "PROD_B0D429542W": {
+    "price": 26,
+    "ts": 1796792755
+  },
+  "IMG_31PwYjbvKwL": {
+    "price": 26,
+    "ts": 1796792755
+  },
+  "TITLE_مشروب منكه من بيبسي بنكهة ال": {
+    "price": 26,
+    "ts": 1796792755
+  },
+  "ASIN_B0FWCY234L": {
+    "price": 21.75,
+    "ts": 1796792757
+  },
+  "PROD_B0FWCY234L": {
+    "price": 21.75,
+    "ts": 1796792757
+  },
+  "IMG_21v4OhS2glL": {
+    "price": 21.75,
+    "ts": 1796792757
+  },
+  "TITLE_ليمون اجروفيت 250 جرام، مصر": {
+    "price": 21.75,
+    "ts": 1796792757
+  },
+  "ASIN_B007BFB27W": {
+    "price": 47.24,
+    "ts": 1796792800
+  },
+  "PROD_B007BFB27W": {
+    "price": 47.24,
+    "ts": 1796792800
+  },
+  "IMG_51sFl7baSnL": {
+    "price": 47.24,
+    "ts": 1796792800
+  },
+  "TITLE_هاريبو حلوى الجيلاتين بشكل ا": {
+    "price": 47.24,
+    "ts": 1796792800
+  },
+  "ASIN_B0976G6QLP": {
+    "price": 31.32,
+    "ts": 1796792838
+  },
+  "PROD_B0976G6QLP": {
+    "price": 31.32,
+    "ts": 1796792838
+  },
+  "IMG_31NamsCAOQL": {
+    "price": 31.32,
+    "ts": 1796792838
+  },
+  "TITLE_قلم ماركر مزدوج 21372 سي دي ": {
+    "price": 31.32,
+    "ts": 1796792838
+  },
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1835,
-    "sent": 1,
-    "max_disc": 72,
+    "items": 1961,
+    "sent": 3,
+    "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48426047659",
-    "stats_written_at": 1796857836,
+    "run_id": "48427249110",
+    "stats_written_at": 1796858294,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
-  },
-  "ASIN_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1796789602
-  },
-  "PROD_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1796789602
-  },
-  "IMG_4135CE8KF1S": {
-    "price": 28,
-    "ts": 1796789602
-  },
-  "TITLE_loacker crispy wafers": {
-    "price": 28,
-    "ts": 1796789602
-  },
-  "ASIN_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1796789666
-  },
-  "PROD_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1796789666
-  },
-  "IMG_41iSLxMeJGL": {
-    "price": 18.71,
-    "ts": 1796789666
-  },
-  "TITLE_corona dark chocolate bar": {
-    "price": 18.71,
-    "ts": 1796789666
-  },
-  "ASIN_B07YP1DG5T": {
-    "price": 392.25,
-    "ts": 1796859269
-  },
-  "PROD_B07YP1DG5T": {
-    "price": 392.25,
-    "ts": 1796859269
-  },
-  "IMG_41hz1q1BP7L": {
-    "price": 392.25,
-    "ts": 1796859269
-  },
-  "TITLE_flying goose sriracha hot ch": {
-    "price": 392.25,
-    "ts": 1796859269
-  },
-  "ASIN_B07QZNNQZ2": {
-    "price": 18.38,
-    "ts": 1796789730
-  },
-  "PROD_B07QZNNQZ2": {
-    "price": 18.38,
-    "ts": 1796789730
-  },
-  "IMG_41Ki9JyzHPL": {
-    "price": 18.38,
-    "ts": 1796789730
-  },
-  "TITLE_cooks salt 700g": {
-    "price": 18.38,
-    "ts": 1796789730
-  },
-  "ASIN_B08T1MQR5L": {
-    "price": 20.95,
-    "ts": 1796789799
-  },
-  "PROD_B08T1MQR5L": {
-    "price": 20.95,
-    "ts": 1796789799
-  },
-  "IMG_41hk-Y4Rf9L": {
-    "price": 20.95,
-    "ts": 1796789799
-  },
-  "TITLE_temperia double sided foot f": {
-    "price": 20.95,
-    "ts": 1796789799
-  },
-  "ASIN_B07Y8JTWT3": {
-    "price": 36.21,
-    "ts": 1796789801
-  },
-  "PROD_B07Y8JTWT3": {
-    "price": 36.21,
-    "ts": 1796789801
-  },
-  "IMG_31sFGfIG5WL": {
-    "price": 36.21,
-    "ts": 1796789801
-  },
-  "TITLE_bobana yogurt spa salt 300gm": {
-    "price": 36.21,
-    "ts": 1796789801
-  },
-  "ASIN_B0DY31TBNW": {
-    "price": 15.75,
-    "ts": 1796789803
-  },
-  "PROD_B0DY31TBNW": {
-    "price": 15.75,
-    "ts": 1796789803
-  },
-  "IMG_51IdO11JcoL": {
-    "price": 15.75,
-    "ts": 1796789803
-  },
-  "TITLE_exfoliating gloves 1pc skin ": {
-    "price": 15.75,
-    "ts": 1796789803
-  },
-  "ASIN_B0114C7JQU": {
-    "price": 127.98,
-    "ts": 1796789806
-  },
-  "PROD_B0114C7JQU": {
-    "price": 127.98,
-    "ts": 1796789806
-  },
-  "IMG_31jk3Bykr0L": {
-    "price": 127.98,
-    "ts": 1796789806
-  },
-  "TITLE_bobana hair serum jojoba oil": {
-    "price": 127.98,
-    "ts": 1796789806
-  },
-  "ASIN_B0HH99VFKV": {
-    "price": 23.1,
-    "ts": 1796789808
-  },
-  "PROD_B0HH99VFKV": {
-    "price": 23.1,
-    "ts": 1796789808
-  },
-  "IMG_31cVg7lvwqL": {
-    "price": 23.1,
-    "ts": 1796789808
-  },
-  "TITLE_diva mini foaming hand wash ": {
-    "price": 23.1,
-    "ts": 1796789808
-  },
-  "ASIN_B0DF6GZD8F": {
-    "price": 200.55,
-    "ts": 1796789810
-  },
-  "PROD_B0DF6GZD8F": {
-    "price": 200.55,
-    "ts": 1796789810
-  },
-  "IMG_319avJNHIhL": {
-    "price": 200.55,
-    "ts": 1796789810
-  },
-  "TITLE_dermacy labs moisturizing mi": {
-    "price": 200.55,
-    "ts": 1796789810
-  },
-  "ASIN_B0114C3GDA": {
-    "price": 50.91,
-    "ts": 1796789812
-  },
-  "PROD_B0114C3GDA": {
-    "price": 50.91,
-    "ts": 1796789812
-  },
-  "IMG_31PR0CxGe0L": {
-    "price": 50.91,
-    "ts": 1796789812
-  },
-  "TITLE_bobana bobana shea butter mu": {
-    "price": 50.91,
-    "ts": 1796789812
-  },
-  "ASIN_B0H2JC6MK1": {
-    "price": 40,
-    "ts": 1796789889
-  },
-  "PROD_B0H2JC6MK1": {
-    "price": 40,
-    "ts": 1796789889
-  },
-  "IMG_41ejyLfOMEL": {
-    "price": 40,
-    "ts": 1796789889
-  },
-  "TITLE_gorilla ultimate energy drin": {
-    "price": 40,
-    "ts": 1796789889
-  },
-  "ASIN_B0D429542W": {
-    "price": 26,
-    "ts": 1796789891
-  },
-  "PROD_B0D429542W": {
-    "price": 26,
-    "ts": 1796789891
-  },
-  "IMG_31PwYjbvKwL": {
-    "price": 26,
-    "ts": 1796789891
-  },
-  "TITLE_pepsi fizz soft drink": {
-    "price": 26,
-    "ts": 1796789891
-  },
-  "ASIN_B0FWCY234L": {
-    "price": 21.75,
-    "ts": 1796789893
-  },
-  "PROD_B0FWCY234L": {
-    "price": 21.75,
-    "ts": 1796789893
-  },
-  "IMG_21v4OhS2glL": {
-    "price": 21.75,
-    "ts": 1796789893
-  },
-  "TITLE_agrovate fresh lemons": {
-    "price": 21.75,
-    "ts": 1796789893
-  },
-  "ASIN_B093G5FLP8": {
-    "price": 25,
-    "ts": 1796789895
-  },
-  "PROD_B093G5FLP8": {
-    "price": 25,
-    "ts": 1796789895
-  },
-  "IMG_41NmtS2Sl7L": {
-    "price": 25,
-    "ts": 1796789895
-  },
-  "TITLE_dobella basil seed drink": {
-    "price": 25,
-    "ts": 1796789895
-  },
-  "ASIN_B007BFB27W": {
-    "price": 47.24,
-    "ts": 1796789950
-  },
-  "PROD_B007BFB27W": {
-    "price": 47.24,
-    "ts": 1796789950
-  },
-  "IMG_51sFl7baSnL": {
-    "price": 47.24,
-    "ts": 1796789950
-  },
-  "TITLE_كيس حلوى جيلي جولد بير من ها": {
-    "price": 47.24,
-    "ts": 1796789950
-  },
-  "ASIN_B099BLYWBX": {
-    "price": 30.68,
-    "ts": 1796794746
-  },
-  "PROD_B099BLYWBX": {
-    "price": 30.68,
-    "ts": 1796794746
-  },
-  "IMG_41pGp44PHzL": {
-    "price": 30.68,
-    "ts": 1796794746
-  },
-  "TITLE_prima ballpoint pen 25 blue ": {
-    "price": 30.68,
-    "ts": 1796794746
-  },
-  "ASIN_B0C2KHCNNZ": {
-    "price": 217.35,
-    "ts": 1796790062
-  },
-  "PROD_B0C2KHCNNZ": {
-    "price": 217.35,
-    "ts": 1796790062
-  },
-  "IMG_41A6quK7tpL": {
-    "price": 217.35,
-    "ts": 1796790062
-  },
-  "TITLE_dettol original antibacteria": {
-    "price": 217.35,
-    "ts": 1796790062
-  },
-  "ASIN_B0GHZTPDL7": {
-    "price": 301.35,
-    "ts": 1796790970
-  },
-  "PROD_B0GHZTPDL7": {
-    "price": 301.35,
-    "ts": 1796790970
-  },
-  "IMG_31nPEVeapsL": {
-    "price": 301.35,
-    "ts": 1796790970
-  },
-  "TITLE_dermacy labs overnight azela": {
-    "price": 301.35,
-    "ts": 1796790970
+    "area": "الجيزة"
   },
   "ASIN_B0114E6PQI": {
     "price": 31.48,
-    "ts": 1796794576
+    "ts": 1796794497
   },
   "PROD_B0114E6PQI": {
     "price": 31.48,
-    "ts": 1796794576
+    "ts": 1796794497
   },
   "IMG_41l5ELSIDNL": {
     "price": 31.48,
-    "ts": 1796794576
+    "ts": 1796794497
   },
-  "TITLE_bobana vitamin c sheet mask ": {
+  "TITLE_قناع ورقي غني بفيتامين سي من": {
     "price": 31.48,
-    "ts": 1796794576
+    "ts": 1796794497
   },
-  "ASIN_B0BVBQN7WN": {
-    "price": 15.75,
-    "ts": 1796794849
+  "TITLE_flying goose sriracha hot ch": {
+    "price": 392.25,
+    "ts": 1796857924
   },
-  "PROD_B0BVBQN7WN": {
-    "price": 15.75,
-    "ts": 1796794849
+  "ASIN_B0GHZTPDL7": {
+    "price": 301.35,
+    "ts": 1796800375
   },
-  "IMG_51kf3JsjO1L": {
-    "price": 15.75,
-    "ts": 1796794849
+  "PROD_B0GHZTPDL7": {
+    "price": 301.35,
+    "ts": 1796800375
   },
-  "TITLE_knorr hawawshi mix": {
-    "price": 15.75,
-    "ts": 1796794849
+  "IMG_31nPEVeapsL": {
+    "price": 301.35,
+    "ts": 1796800375
   },
-  "ASIN_B0BHZND6JK": {
-    "price": 30.32,
-    "ts": 1796799849
-  },
-  "PROD_B0BHZND6JK": {
-    "price": 30.32,
-    "ts": 1796799849
-  },
-  "IMG_41buM4EhPnL": {
-    "price": 30.32,
-    "ts": 1796799849
-  },
-  "TITLE_corona chocolate dark large ": {
-    "price": 30.32,
-    "ts": 1796799849
-  },
-  "ASIN_B0BHZMYKFY": {
-    "price": 48.3,
-    "ts": 1796808836
-  },
-  "PROD_B0BHZMYKFY": {
-    "price": 48.3,
-    "ts": 1796808836
-  },
-  "IMG_41FibgdcePL": {
-    "price": 48.3,
-    "ts": 1796808836
-  },
-  "TITLE_corona chocolate milk large ": {
-    "price": 48.3,
-    "ts": 1796808836
+  "TITLE_dermacy labs overnight azela": {
+    "price": 301.35,
+    "ts": 1796800375
   },
   "ASIN_B0BB7X1XTV": {
     "price": 31,
-    "ts": 1796799918
+    "ts": 1796824917
   },
   "PROD_B0BB7X1XTV": {
     "price": 31,
-    "ts": 1796799918
+    "ts": 1796824917
   },
   "IMG_41BcneErDGL": {
     "price": 31,
-    "ts": 1796799918
+    "ts": 1796824917
   },
   "TITLE_mafa carrot 1 kg": {
     "price": 31,
-    "ts": 1796799918
+    "ts": 1796824917
   },
-  "ASIN_B08WJMSZYJ": {
+  "ASIN_B0114C3GDA": {
     "price": 50.91,
-    "ts": 1796799997
+    "ts": 1796824996
   },
-  "PROD_B08WJMSZYJ": {
+  "PROD_B0114C3GDA": {
     "price": 50.91,
-    "ts": 1796799997
+    "ts": 1796824996
   },
-  "IMG_3190gFAuqML": {
+  "IMG_31PR0CxGe0L": {
     "price": 50.91,
-    "ts": 1796799997
+    "ts": 1796824996
   },
-  "TITLE_bobana natural mud mask 400 ": {
+  "TITLE_bobana bobana shea butter mu": {
     "price": 50.91,
-    "ts": 1796799997
+    "ts": 1796824996
+  },
+  "ASIN_B0H2JC6MK1": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "PROD_B0H2JC6MK1": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "IMG_41ejyLfOMEL": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "TITLE_gorilla ultimate energy drin": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "ASIN_B093G5FLP8": {
+    "price": 25,
+    "ts": 1796825094
+  },
+  "PROD_B093G5FLP8": {
+    "price": 25,
+    "ts": 1796825094
+  },
+  "IMG_41NmtS2Sl7L": {
+    "price": 25,
+    "ts": 1796825094
+  },
+  "TITLE_dobella basil seed drink": {
+    "price": 25,
+    "ts": 1796825094
+  },
+  "ASIN_B01N6K5YUZ": {
+    "price": 393.7,
+    "ts": 1796829185
+  },
+  "PROD_B01N6K5YUZ": {
+    "price": 393.7,
+    "ts": 1796829185
+  },
+  "IMG_31Ckuh2g0FL": {
+    "price": 393.7,
+    "ts": 1796829185
+  },
+  "TITLE_maybelline new york fit me m": {
+    "price": 393.7,
+    "ts": 1796829185
+  },
+  "ASIN_B0985CT961": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "PROD_B0985CT961": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "IMG_3114A1yMh8L": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "TITLE_wonka stokvis tapes double f": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "ASIN_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "PROD_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "IMG_21uDktqZTTL": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "TITLE_m g 13277 gel white pen 1 co": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "ASIN_B0BVBQN7WN": {
+    "price": 15.75,
+    "ts": 1796858255
+  },
+  "PROD_B0BVBQN7WN": {
+    "price": 15.75,
+    "ts": 1796858255
+  },
+  "IMG_51kf3JsjO1L": {
+    "price": 15.75,
+    "ts": 1796858255
+  },
+  "TITLE_knorr hawawshi mix": {
+    "price": 15.75,
+    "ts": 1796858255
   },
   "ASIN_B0G3VN22VP": {
     "price": 26.5,
-    "ts": 1796835741
+    "ts": 1796836137
   },
   "PROD_B0G3VN22VP": {
     "price": 26.5,
-    "ts": 1796835741
+    "ts": 1796836137
   },
   "IMG_311UlFMEyCL": {
     "price": 26.5,
-    "ts": 1796835741
+    "ts": 1796836137
   },
   "TITLE_fresh pick cucumber": {
     "price": 26.5,
-    "ts": 1796835741
+    "ts": 1796836137
   },
   "ASIN_B0FX2VG6ZN": {
     "price": 88.86,
-    "ts": 1796837501
+    "ts": 1796837953
   },
   "PROD_B0FX2VG6ZN": {
     "price": 88.86,
-    "ts": 1796837501
+    "ts": 1796837953
   },
   "IMG_4174HW-GX-L": {
     "price": 88.86,
-    "ts": 1796837501
+    "ts": 1796837953
   },
   "TITLE_avanti feta cheese": {
     "price": 88.86,
-    "ts": 1796837501
-  },
-  "TITLE_فلاينج جووز سريراتشا شيلى صو": {
-    "price": 392.25,
-    "ts": 1796839478
+    "ts": 1796837953
   },
   "ASIN_B0H2J2G8NF": {
     "price": 42,
-    "ts": 1796839622
+    "ts": 1796847251
   },
   "PROD_B0H2J2G8NF": {
     "price": 42,
-    "ts": 1796839622
+    "ts": 1796847251
   },
   "IMG_41UyNmllbgL": {
     "price": 42,
-    "ts": 1796839622
+    "ts": 1796847251
   },
-  "TITLE_مشروب طاقة التيميت بنكهة الب": {
+  "TITLE_gorilla ultimate watermelon ": {
     "price": 42,
-    "ts": 1796839622
+    "ts": 1796847251
+  },
+  "ASIN_B000KJPEB6": {
+    "price": 39.96,
+    "ts": 1796854547
+  },
+  "PROD_B000KJPEB6": {
+    "price": 39.96,
+    "ts": 1796854547
+  },
+  "IMG_412cxg9svcL": {
+    "price": 39.96,
+    "ts": 1796854547
+  },
+  "TITLE_faber castell textliner high": {
+    "price": 39.96,
+    "ts": 1796854547
+  },
+  "ASIN_B0CM1DHQMY": {
+    "price": 55,
+    "ts": 1796859599
+  },
+  "PROD_B0CM1DHQMY": {
+    "price": 55,
+    "ts": 1796859599
+  },
+  "IMG_41GTn-KuB5L": {
+    "price": 55,
+    "ts": 1796859599
+  },
+  "TITLE_classic cookies": {
+    "price": 55,
+    "ts": 1796859599
   }
 }
