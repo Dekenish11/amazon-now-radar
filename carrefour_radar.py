@@ -799,6 +799,18 @@ def report_main():
         "groups": len(groups),
         "bad_groups": bad,
         "per_area": per_area,
+        # Pages walked and seconds spent, per group. The group json files hold
+        # this too, but they live in a workflow artifact that cannot be read
+        # afterwards, so the numbers that decide whether the clock or the page
+        # cost is the limit go into the committed state as well.
+        "per_group": {str(g.get("group")): {
+            "pages": g.get("pages"),
+            "seconds": g.get("seconds"),
+            "scanned": len(g.get("scanned_ids") or []),
+            "sent": g.get("alerts_sent"),
+            "blocked": bool(g.get("blocked")),
+            "nav_failures": g.get("nav_failures"),
+        } for g in groups},
         "per_label": per_label,
         "deals_by_label": deals_by_label,
         "areas": {n: ((i or {}).get("c") or "") for n, i in area_stats.items()},
