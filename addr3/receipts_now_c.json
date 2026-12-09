@@ -1,37 +1,4 @@
 {
- "ts": 1796833154,
- "receipts": [
-  {
-   "ts": 1796832524,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Cucumber 1kg\n💰 27.25 جنيه بدل 45\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLM8KV",
-   "photo": true,
-   "message_id": 16665
-  },
-  {
-   "ts": 1796832524,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Cucumber 1kg\n💰 27.25 جنيه بدل 45\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLM8KV",
-   "photo": true,
-   "message_id": 16666
-  },
-  {
-   "ts": 1796832525,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Cucumber 1kg\n💰 27.25 جنيه بدل 45\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLM8KV",
-   "photo": true,
-   "message_id": 16667
-  },
-  {
-   "ts": 1796832525,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Cucumber 1kg\n💰 27.25 جنيه بدل 45\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNLM8KV",
-   "photo": true,
-   "message_id": 378
-  }
- ]
+ "ts": 1796834980,
+ "receipts": []
 }
