@@ -177,16 +177,16 @@
   },
   "__LAST_STATS__": {
     "group": "c",
-    "cats_done": 0,
+    "cats_done": 16,
     "cats_total": 16,
-    "items": 0,
-    "sent": 0,
-    "max_disc": 0,
-    "session_healthy": false,
-    "run_id": "48314273546",
-    "stats_written_at": 1796823470,
+    "items": 2261,
+    "sent": 2,
+    "max_disc": 58,
+    "session_healthy": true,
+    "run_id": "48317955204",
+    "stats_written_at": 1796825346,
     "stats_source": "bot",
-    "area": "مدينة نصر"
+    "area": "الجيزة"
   },
   "ASIN_B0HMNLJ54Q": {
     "price": 37,
@@ -236,5 +236,36 @@
     "price": 39.9,
     "ts": 1796800483
   },
-  "__COOKIE_ALERT_TS__": 1796803694
+  "ASIN_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796824975
+  },
+  "PROD_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796824975
+  },
+  "IMG_41BcneErDGL": {
+    "price": 31,
+    "ts": 1796824975
+  },
+  "TITLE_mafa carrot 1 kg": {
+    "price": 31,
+    "ts": 1796824975
+  },
+  "ASIN_B07G8LX535": {
+    "price": 41.75,
+    "ts": 1796825043
+  },
+  "PROD_B07G8LX535": {
+    "price": 41.75,
+    "ts": 1796825043
+  },
+  "IMG_51wty1M0aTL": {
+    "price": 41.75,
+    "ts": 1796825043
+  },
+  "TITLE_fine kitchen tissue paper su": {
+    "price": 41.75,
+    "ts": 1796825043
+  }
 }
