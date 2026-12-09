@@ -412,5 +412,21 @@
   "TITLE_bobana natural mud mask 400 ": {
     "price": 50.91,
     "ts": 1796799997
+  },
+  "ASIN_B0G3VN22VP": {
+    "price": 26.5,
+    "ts": 1796835692
+  },
+  "PROD_B0G3VN22VP": {
+    "price": 26.5,
+    "ts": 1796835692
+  },
+  "IMG_311UlFMEyCL": {
+    "price": 26.5,
+    "ts": 1796835692
+  },
+  "TITLE_fresh pick cucumber": {
+    "price": 26.5,
+    "ts": 1796835692
   }
 }
