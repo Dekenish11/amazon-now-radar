@@ -25,6 +25,11 @@ def run_parallel_groups():
 
 
 def send_combined_summary():
+    # A round's numbers must belong to that round. A state file refreshed only in
+    # its sent-keys keeps the PREVIOUS round's __LAST_STATS__, and printing that
+    # reads exactly like a fresh, confident result. Only a block tagged with this
+    # run id counts.
+    run_id = (os.environ.get("GITHUB_RUN_ID") or "").strip()
     total_items = 0
     total_sent = 0
     max_disc = 0
@@ -40,7 +45,7 @@ def send_combined_summary():
             with open(path, "r", encoding="utf-8") as f:
                 data = json.load(f)
             st = data.get("__LAST_STATS__")
-            if isinstance(st, dict):
+            if isinstance(st, dict) and str(st.get("run_id") or "") == run_id:
                 found_any = True
                 areas.append(str(st.get("area", "NOT_CHECKED")))
                 total_items += int(st.get("items", 0) or 0)
@@ -52,6 +57,21 @@ def send_combined_summary():
                     all_healthy = False
         except Exception:
             pass
+
+    if TOKEN and CHAT_ID and not found_any:
+        for cid in [c.strip() for c in CHAT_ID.split(",") if c.strip()]:
+            try:
+                requests.post(
+                    f"https://api.telegram.org/bot{TOKEN}/sendMessage",
+                    json={"chat_id": cid,
+                          "text": "⚠️ جولة Amazon Now:\n"
+                                  "• أرقام هذه الجولة لم تُكتب، فلا تُعرض أرقام أي جولة سابقة.\n"
+                                  "• العروض التي أُرسلت هذه الجولة محفوظة في الحالة ولا تُعاد.",
+                          "disable_web_page_preview": True},
+                    timeout=15,
+                )
+            except Exception:
+                pass
 
     if TOKEN and CHAT_ID and found_any:
         status_text = "سليمة ✅" if all_healthy else "تحذير ⚠️"

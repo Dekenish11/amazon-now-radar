@@ -112,14 +112,18 @@ jobs:
         env:
           NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
           NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+          RUN_ID: ${{ github.run_id }}
         run: |
           python - <<'PY'
           import json, os, glob, requests
           token = (os.environ.get("NOW_TELEGRAM_TOKEN") or "").strip()
           chats = [c.strip() for c in (os.environ.get("NOW_CHAT_ID") or "").split(",") if c.strip()]
+          run_id = (os.environ.get("RUN_ID") or "").strip()
           items = sent = top = 0
           areas = []
           healthy = True
+          fresh = 0
+          runner_counts = False
           for f in sorted(glob.glob("addr2/sent_now_*.json")):
               try:
                   st = (json.load(open(f, encoding="utf-8")) or {}).get("__LAST_STATS__") or {}
@@ -127,14 +131,30 @@ jobs:
                   continue
               if not st:
                   continue
-              items += int(st.get("items", 0) or 0)
+              # Only this run's own block may be reported. A block without this
+              # run's id is the previous round's numbers.
+              if str(st.get("run_id") or "") != run_id:
+                  continue
+              fresh += 1
+              if str(st.get("stats_source") or "bot") != "bot":
+                  runner_counts = True
               sent += int(st.get("sent", 0) or 0)
-              top = max(top, int(st.get("max_disc", 0) or 0))
+              if st.get("items") is not None:
+                  items += int(st.get("items") or 0)
+              if st.get("max_disc") is not None:
+                  top = max(top, int(st.get("max_disc") or 0))
               areas.append(str(st.get("area", "NOT_CHECKED")))
               if not bool(st.get("session_healthy", True)):
                   healthy = False
-          if not areas:
-              raise SystemExit("no Cairo state yet")
+          if not fresh:
+              text = ("⚠️ جولة Amazon Now (القاهرة):\n"
+                      "• أرقام هذه الجولة لم تُكتب، فلا تُعرض أرقام أي جولة سابقة.\n"
+                      "• العروض التي أُرسلت هذه الجولة محفوظة في الحالة ولا تُعاد.")
+              for cid in chats:
+                  requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                                json={"chat_id": cid, "text": text}, timeout=20)
+              print(text)
+              raise SystemExit(0)
           ok = all(a == "CAIRO_OR_GIZA" for a in areas)
           area_line = "📍 المنطقة: القاهرة ✅" if ok else f"📍 المنطقة: ⚠️ مش القاهرة ({', '.join(sorted(set(areas)))})"
           text = ("🏁 انتهت جولة Amazon Now (القاهرة):\n"
@@ -143,6 +163,8 @@ jobs:
                   f"• أعلى خصم: {top}%\n"
                   f"• {area_line}\n"
                   f"• حالة الجلسة: {'سليمة ✅' if healthy else 'تحذير ⚠️'}")
+          if runner_counts:
+              text += "\n• أرقام الفحص لم تُكتب هذه الجولة؛ عدد العروض من عدّاد التشغيل نفسه."
           for cid in chats:
               requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
                             json={"chat_id": cid, "text": text}, timeout=20)

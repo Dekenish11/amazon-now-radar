@@ -855,6 +855,10 @@ def report_main():
             discount_bands["30-39"] += 1
     state["__last_stats__"] = {
         "ts": int(time.time()),
+        # Which run wrote these numbers. The report job prints a round's stats
+        # only when they carry its own run id, so a round that never reached this
+        # line cannot leave the previous round's numbers looking like its own.
+        "run_id": (os.environ.get("GITHUB_RUN_ID") or "").strip(),
         "scanned": scanned,
         "deals_30plus": len(deals),
         "alerts_sent": alerts,
