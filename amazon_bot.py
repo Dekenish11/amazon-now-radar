@@ -328,7 +328,9 @@ def send_telegram_summary(text: str, buttons=None):
         return
     msg_api = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
     reply_markup = {"inline_keyboard": buttons} if buttons else None
-    for cid in [c.strip() for c in ADMIN_CHAT_ID.split(",") if c.strip()]:
+    # The round summary goes to the owner chats only; the channel gets the offers.
+    for cid in [c.strip() for c in ADMIN_CHAT_ID.split(",")
+                if c.strip() and not c.strip().startswith("-100")]:
         try:
             payload = {
                 "chat_id": cid,
