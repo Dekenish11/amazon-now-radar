@@ -49,15 +49,15 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796857924
+    "ts": 1796859728
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796857924
+    "ts": 1796859728
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796857924
+    "ts": 1796859728
   },
   "TITLE_فلاينج جووز سريراتشا شيلى صو": {
     "price": 392.25,
@@ -311,8 +311,8 @@
     "sent": 3,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48427249110",
-    "stats_written_at": 1796858294,
+    "run_id": "48432156627",
+    "stats_written_at": 1796860098,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -334,7 +334,7 @@
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796857924
+    "ts": 1796859728
   },
   "ASIN_B0GHZTPDL7": {
     "price": 301.35,
@@ -466,19 +466,19 @@
   },
   "ASIN_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796858255
+    "ts": 1796860059
   },
   "PROD_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796858255
+    "ts": 1796860059
   },
   "IMG_51kf3JsjO1L": {
     "price": 15.75,
-    "ts": 1796858255
+    "ts": 1796860059
   },
   "TITLE_knorr hawawshi mix": {
     "price": 15.75,
-    "ts": 1796858255
+    "ts": 1796860059
   },
   "ASIN_B0G3VN22VP": {
     "price": 26.5,
@@ -546,18 +546,18 @@
   },
   "ASIN_B0CM1DHQMY": {
     "price": 55,
-    "ts": 1796857800
+    "ts": 1796859599
   },
   "PROD_B0CM1DHQMY": {
     "price": 55,
-    "ts": 1796857800
+    "ts": 1796859599
   },
   "IMG_41GTn-KuB5L": {
     "price": 55,
-    "ts": 1796857800
+    "ts": 1796859599
   },
   "TITLE_classic cookies": {
     "price": 55,
-    "ts": 1796857800
+    "ts": 1796859599
   }
 }
