@@ -58,6 +58,9 @@ jobs:
         group: [1, 2, 3, 4]
     env:
       GROUP: ${{ matrix.group }}
+      JUMIA_TELEGRAM_TOKEN: ${{ secrets.JUMIA_TELEGRAM_TOKEN }}
+      NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+      SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

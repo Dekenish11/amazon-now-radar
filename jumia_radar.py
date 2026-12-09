@@ -36,6 +36,8 @@ import sys
 import time
 import urllib.parse
 
+import tg_subs
+
 BASE = "https://www.jumia.com.eg"
 STATE_FILE = "sent_jumia.json"
 OUT_DIR = "out"
@@ -359,6 +361,51 @@ def deal_from_product(p, family):
     return None
 
 
+def alert_worthy(prev, discount, price):
+    """Same rule the round used before: new, a bigger discount, or a real drop."""
+    if not prev:
+        return True
+    if discount >= prev.get("discount", 0) + REPEAT_DISCOUNT_JUMP:
+        return True
+    return bool(price and prev.get("price") and price <= prev["price"] * (1 - PRICE_DROP_ALERT))
+
+
+def send_found(deals, state):
+    """Post every alert-worthy deal now, from the group that found it.
+
+    The claim in the private store is what stops two groups posting the same
+    product in one round, and it is scoped to the round so the product can
+    alert again in a later round. A failed send never fails the scan: it is
+    recorded and the summary reports it.
+    """
+    alerts, n80, fails, sent = 0, 0, [], []
+    if not TOKEN or not CHAT_ID:
+        print("send-as-found: no token or chat ids, nothing sent from this group")
+        return alerts, n80, fails, sent
+    round_id = (os.environ.get("GITHUB_RUN_ID") or "").strip() or str(int(START_TS))
+    for d in sorted(deals.values(), key=lambda x: -x["discount"]):
+        if not alert_worthy(state.get(d["sku"]), d["discount"], d.get("price")):
+            continue
+        if not tg_subs.claim_item("jumia", round_id, d["sku"]):
+            continue
+        try:
+            ok = tg_send(alert_text(d))
+        except Exception as e:
+            ok = False
+            fails.append(f"{d['sku']}=exc {type(e).__name__}")
+        if ok:
+            alerts += 1
+            if d["discount"] >= 80:
+                n80 += 1
+            sent.append({"sku": d["sku"], "discount": d["discount"], "price": d.get("price")})
+            time.sleep(1)
+        else:
+            fails.append(f"{d['sku']}=send failed")
+    if alerts or fails:
+        print(f"send-as-found: sent {alerts}, failed {len(fails)}")
+    return alerts, n80, fails, sent
+
+
 def scan_main():
     state = load_state()
     scanned_ids = set()
@@ -486,9 +533,13 @@ def scan_main():
             except Exception:
                 pass
 
+    alerts_sent, n80_sent, send_failures, sent_deals = send_found(deals, state)
+
     os.makedirs(OUT_DIR, exist_ok=True)
     res = {
         "group": GROUP, "scanned_ids": sorted(scanned_ids), "per_target": per_target,
+        "alerts_sent": alerts_sent, "n80_sent": n80_sent,
+        "send_failures": send_failures, "sent_deals": sent_deals,
         "deals": list(deals.values()), "blocked": stats["blocked"],
         "nav_failures": stats["nav_failures"], "pages": stats["pages"],
         "backend": stats["backend"], "channel": stats.get("channel"),
@@ -577,25 +628,21 @@ def report_main():
         save_state(state)
         return
 
+    # Each scan group already posted its offers the moment it found them. This
+    # job only adds up what they sent, records it in the state, and summarizes.
     alerts, top, n80 = 0, 0, 0
-    for d in sorted(deals.values(), key=lambda x: -x["discount"]):
-        top = max(top, d["discount"])
-        prev = state.get(d["sku"])
-        send = (not prev
-                or d["discount"] >= prev.get("discount", 0) + REPEAT_DISCOUNT_JUMP
-                or (d.get("price") and prev.get("price")
-                    and d["price"] <= prev["price"] * (1 - PRICE_DROP_ALERT)))
-        if not send:
-            continue
+    send_fails = []
+    for g in groups:
+        alerts += int(g.get("alerts_sent") or 0)
+        n80 += int(g.get("n80_sent") or 0)
+        send_fails.extend(str(x) for x in (g.get("send_failures") or []))
         # only remember a deal once the alert actually reached Telegram, so a
         # failed send (e.g. bot not started yet) is retried next round
-        if tg_send(alert_text(d)):
-            alerts += 1
-            if d["discount"] >= 80:
-                n80 += 1
+        for d in g.get("sent_deals") or []:
             state[d["sku"]] = {"discount": d["discount"], "price": d.get("price"),
                                "ts": time.time()}
-            time.sleep(1)
+    for d in deals.values():
+        top = max(top, d["discount"])
     save_state(state)
 
     brands = "، ".join(b for b, _ in BRANDS)
@@ -604,6 +651,8 @@ def report_main():
         worst.append("مجموعات اتمنعت ⚠️: " + "، ".join(blocked_groups))
     if failed_groups:
         worst.append("مجموعات فيها أخطاء: " + "، ".join(failed_groups))
+    if send_fails:
+        worst.append(f"⚠️ فشل إرسال {len(send_fails)}: " + "، ".join(send_fails[:3]))
     status = "سليمة ✅" if not worst else " | ".join(worst)
     summary = (
         f"🏁 انتهت جولة جوميا:\n"

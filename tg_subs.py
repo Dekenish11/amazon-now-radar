@@ -203,6 +203,48 @@ def target_ids(store, bot):
     return [str(t.get("id")) for t in bot_bucket(store, bot)["targets"] if t.get("id") is not None]
 
 
+def claim_item(bot, round_id, item_key, ttl_hours=6):
+    """Claim one product for this round; True only for the first caller.
+
+    The parallel scan jobs of one round post their own offers as they find
+    them, so two groups can meet the same product. The claim lives in this
+    private store, which is the only thing all the jobs share, and a claim is
+    scoped to its round: once that round is older than ttl_hours it is dropped,
+    so a real price drop can still alert in a later round.
+    """
+    key = str(item_key)
+    rid = str(round_id)
+    now = time.time()
+    won = {"ok": False}
+
+    def mutator(store):
+        bucket = bot_bucket(store, bot)
+        claims = bucket.get("claims") or {}
+        keep = {}
+        for r, v in claims.items():
+            if r == rid or (now - float((v or {}).get("ts") or 0)) < ttl_hours * 3600:
+                keep[r] = v
+        cur = keep.get(rid) or {"ts": now, "items": {}}
+        items = cur.get("items") or {}
+        if key in items:
+            won["ok"] = False
+            return False
+        items[key] = now
+        cur["items"] = items
+        cur["ts"] = now
+        keep[rid] = cur
+        bucket["claims"] = keep
+        won["ok"] = True
+        return True
+
+    try:
+        update_store(mutator)
+    except Exception as e:
+        warn(f"{bot}: could not claim {key} ({type(e).__name__}); not sending it")
+        return False
+    return won["ok"]
+
+
 # ------------------------------------------------------------------ telegram
 def tg(token, method, **params):
     url = f"https://api.telegram.org/bot{token}/{method}"
