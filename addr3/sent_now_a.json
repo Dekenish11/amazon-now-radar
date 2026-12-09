@@ -49,19 +49,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796792576
+    "ts": 1796794422
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796792576
+    "ts": 1796794422
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796792576
+    "ts": 1796794422
   },
   "TITLE_فلاينج جووز سريراتشا شيلى صو": {
     "price": 392.25,
-    "ts": 1796792576
+    "ts": 1796794422
   },
   "ASIN_B08T1MQR5L": {
     "price": 20.95,
@@ -307,10 +307,26 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1918,
-    "sent": 19,
+    "items": 1913,
+    "sent": 2,
     "max_disc": 72,
     "session_healthy": true,
-    "area": "OTHER"
+    "area": "مدينة نصر"
+  },
+  "ASIN_B0114E6PQI": {
+    "price": 31.48,
+    "ts": 1796794497
+  },
+  "PROD_B0114E6PQI": {
+    "price": 31.48,
+    "ts": 1796794497
+  },
+  "IMG_41l5ELSIDNL": {
+    "price": 31.48,
+    "ts": 1796794497
+  },
+  "TITLE_قناع ورقي غني بفيتامين سي من": {
+    "price": 31.48,
+    "ts": 1796794497
   }
 }
