@@ -123,7 +123,21 @@ jobs:
             git commit -qm "state nasr ${SCAN_GROUP}"
             pushed=0
             for i in 1 2 3 4 5 6; do
-              if git pull -q --rebase origin main && git push -q origin HEAD:main; then pushed=1; break; fi
+              # A failed rebase leaves a rebase-merge directory behind, and every
+              # later attempt then fails for that reason alone. Clear it first.
+              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                git rebase --abort 2>/dev/null || rm -rf .git/rebase-merge .git/rebase-apply
+              fi
+              if git pull -q --rebase origin main; then
+                git push -q origin HEAD:main && pushed=1 && break
+              else
+                # Only this run's own state files can conflict; keep the copy this
+                # run just wrote and finish the rebase instead of losing the round.
+                git checkout --theirs -- . 2>/dev/null || true
+                git add -A 2>/dev/null || true
+                GIT_EDITOR=true git rebase --continue 2>/dev/null || git rebase --abort 2>/dev/null || true
+                git push -q origin HEAD:main && pushed=1 && break
+              fi
               sleep $((RANDOM % 8 + 2))
             done
             # A state commit that never reached origin is a lost round: say so
@@ -148,11 +162,28 @@ jobs:
         env:
           NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
           NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+          SCAN_RESULT: ${{ needs.scan.result }}
         run: |
           python - <<'PY'
           import json, os, glob, requests
           token = (os.environ.get("NOW_TELEGRAM_TOKEN") or "").strip()
           chats = [c.strip() for c in (os.environ.get("NOW_CHAT_ID") or "").split(",") if c.strip()]
+
+          # A round whose state never reached origin must not report numbers at
+          # all: the files on main would be the PREVIOUS round's, and printing
+          # them looks exactly like a fresh, confident result. Say the round was
+          # not saved instead.
+          scan_result = (os.environ.get("SCAN_RESULT") or "").strip()
+          if scan_result and scan_result != "success":
+              text = ("⚠️ جولة Amazon Now (مدينة نصر) لم تُحفظ:\n"
+                      "• حالة هذه الجولة لم تصل إلى المستودع، فلا أرقام لها.\n"
+                      "• الأرقام السابقة لا تُعرض حتى لا تُقرأ كأنها هذه الجولة.\n"
+                      f"• نتيجة الفحص: {scan_result}")
+              for cid in chats:
+                  requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                                json={"chat_id": cid, "text": text}, timeout=20)
+              print(text)
+              raise SystemExit(0)
           items = sent = top = 0
           areas = []
           healthy = True

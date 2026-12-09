@@ -72,7 +72,24 @@ jobs:
           git add -f "addr2/sent_now_${SCAN_GROUP}.json" "addr2/receipts_now_${SCAN_GROUP}.json" 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -qm "state cairo ${SCAN_GROUP}"
-            for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((RANDOM % 8 + 2)); done
+            for i in 1 2 3 4 5 6; do
+              # A failed rebase leaves a rebase-merge directory behind, and every
+              # later attempt then fails for that reason alone. Clear it first.
+              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                git rebase --abort 2>/dev/null || rm -rf .git/rebase-merge .git/rebase-apply
+              fi
+              if git pull -q --rebase origin main; then
+                git push -q origin HEAD:main && break
+              else
+                # Only this run's own state files can conflict; keep the copy this
+                # run just wrote and finish the rebase instead of losing the round.
+                git checkout --theirs -- . 2>/dev/null || true
+                git add -A 2>/dev/null || true
+                GIT_EDITOR=true git rebase --continue 2>/dev/null || git rebase --abort 2>/dev/null || true
+                git push -q origin HEAD:main && break
+              fi
+              sleep $((RANDOM % 8 + 2))
+            done
           fi
 
   summary:
