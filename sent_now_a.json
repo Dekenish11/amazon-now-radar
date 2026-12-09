@@ -466,19 +466,19 @@
   },
   "ASIN_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796852829
+    "ts": 1796854646
   },
   "PROD_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796852829
+    "ts": 1796854646
   },
   "IMG_51kf3JsjO1L": {
     "price": 15.75,
-    "ts": 1796852829
+    "ts": 1796854646
   },
   "TITLE_knorr hawawshi mix": {
     "price": 15.75,
-    "ts": 1796852829
+    "ts": 1796854646
   },
   "ASIN_B0G3VN22VP": {
     "price": 26.5,
@@ -527,5 +527,21 @@
   "TITLE_gorilla ultimate watermelon ": {
     "price": 42,
     "ts": 1796847251
+  },
+  "ASIN_B000KJPEB6": {
+    "price": 39.96,
+    "ts": 1796854547
+  },
+  "PROD_B000KJPEB6": {
+    "price": 39.96,
+    "ts": 1796854547
+  },
+  "IMG_412cxg9svcL": {
+    "price": 39.96,
+    "ts": 1796854547
+  },
+  "TITLE_faber castell textliner high": {
+    "price": 39.96,
+    "ts": 1796854547
   }
 }
