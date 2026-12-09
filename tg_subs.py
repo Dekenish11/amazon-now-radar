@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Subscriber hub for the deal radar Telegram bots.
+"""Channel hub for the deal radar Telegram bots.
 
-Anyone who opens a bot's t.me link and presses Start is added here and from
-then on receives that bot's alerts. The chat ids live in a **private** GitHub
-repo (SUBS_REPO), never in this public repo, its commits or its logs.
+Deals go to the owner chats and to the group or channel the bot was added to.
+There is no public subscriber list any more: a stranger pressing Start is not
+registered and gets nothing. The chat ids live in a **private** GitHub repo
+(SUBS_REPO), never in this public repo, its commits or its logs.
 SUBS_TOKEN is a repo Secret holding a token that can read and write that one
 private repo.
 
 Modes
   botinfo                  each bot's @username, t.me link and webhook state
-  poll --bot BOT           clear any webhook, read getUpdates, add /start,
-                           drop /stop, answer both
-  export-env --bot BOT     append "<CHAT_ENV>=<owners>,<subscribers>" to
-                           $GITHUB_ENV so the radar scripts reach everyone
-  healthcheck --bot BOT    drop chats Telegram says are blocked or deleted
+  poll --bot BOT           clear any webhook and read getUpdates, recording a
+                           group or channel the bot was added to
+  export-env --bot BOT     append "<CHAT_ENV>=<owners>,<targets>" to
+                           $GITHUB_ENV so the radar scripts reach the owners
+                           and the channel
+  healthcheck --bot BOT    drop a group or channel Telegram says is gone
   list                     masked summary of the store
 
 Bots
@@ -39,8 +41,6 @@ SUBS_REPO = (os.environ.get("SUBS_REPO") or "Dekenish11/radar-subscribers").stri
 SUBS_PATH = (os.environ.get("SUBS_PATH") or "subscribers.json").strip()
 STORE_FILE = (os.environ.get("SUBS_STORE_FILE") or "").strip()  # local tests only
 
-MAX_SUBS = 1000
-
 BOTS = {
     "now": {
         "token_env": "NOW_TELEGRAM_TOKEN",
@@ -59,27 +59,6 @@ BOTS = {
     },
 }
 
-WELCOME = {
-    "now": (
-        "تم الاشتراك ✅\n"
-        "هتوصلك عروض أمازون ناو هنا أول ما تنزل.\n"
-        "لو عايز توقف في أي وقت ابعت /stop."
-    ),
-    "carrefour": (
-        "تم الاشتراك ✅\n"
-        "هتوصلك عروض كارفور هنا أول ما تنزل.\n"
-        "لو عايز توقف في أي وقت ابعت /stop."
-    ),
-    "jumia": (
-        "تم الاشتراك ✅\n"
-        "هتوصلك عروض جوميا هنا أول ما تنزل.\n"
-        "لو عايز توقف في أي وقت ابعت /stop."
-    ),
-}
-ALREADY = "انت مشترك بالفعل ✅ العروض هتوصلك هنا."
-BYE = "تم الإلغاء ✅ مش هتوصلك عروض تاني.\nلو غيرت رأيك ابعت /start."
-HELP = "ابعت /stop لو عايز توقف العروض، و /start لو عايز ترجع تاني."
-FULL = "معلش، عدد المشتركين وصل الحد الأقصى دلوقتي."
 
 
 # ---------------------------------------------------------------- small utils
@@ -154,7 +133,7 @@ def save_store(store):
             f.write(text)
         return
     url = f"{GITHUB_API}/repos/{SUBS_REPO}/contents/{SUBS_PATH}"
-    body = {"message": "subscribers update",
+    body = {"message": "channel targets update",
             "content": base64.b64encode(text.encode("utf-8")).decode()}
     if sha:
         body["sha"] = sha
@@ -172,7 +151,7 @@ def update_store(mutator, tries=6):
 
     Two bots, the listener and the scheduled rounds all write the same small
     document, so saving the copy we loaded would silently drop whatever the
-    other writer just added: a channel target, a subscriber, an offset. Every
+    other writer just added: a channel target, an offset. Every
     change therefore goes through a mutator, and on a conflict the document is
     reloaded and the same mutation is applied again to the fresh contents.
     """
@@ -269,18 +248,14 @@ def tg(token, method, **params):
     return {"ok": False, "description": "gave up after retries"}
 
 
-def reply(token, cid, text):
-    res = tg(token, "sendMessage", chat_id=cid, text=text, disable_web_page_preview=True)
-    if res.get("ok"):
-        print(f"reply to {mask(cid)}: sent")
-    else:
-        print(f"reply to {mask(cid)}: FAILED {str(res.get('description'))[:90]}")
-    time.sleep(0.1)  # a stranger pressing Start is one message; keep it paced
-
-
 # ------------------------------------------------------------------ commands
 def handle_update(bot, update, store, token):
-    """Handle one update. Returns True when it was a command we own."""
+    """Handle one update. Returns True when it was an update we own.
+
+    Only posting targets are recorded now: a group or channel the bot was
+    added to. Private chats are ignored, so pressing Start no longer registers
+    anyone and /stop no longer has anything to remove.
+    """
     msg = (update.get("message") or update.get("edited_message")
            or update.get("channel_post") or update.get("edited_channel_post") or {})
     chat = (msg.get("chat")
@@ -289,7 +264,7 @@ def handle_update(bot, update, store, token):
     chat_type = chat.get("type")
     if chat_type in ("group", "supergroup", "channel"):
         return handle_target(bot, update, store, chat)
-    if chat_type != "private":  # anything else is never a subscriber
+    if chat_type != "private":
         return False
 
     # A channel post forwarded into a private chat carries the channel id.
@@ -297,70 +272,6 @@ def handle_update(bot, update, store, token):
     if fwd.get("type") in ("channel", "group", "supergroup") and fwd.get("id") is not None:
         return handle_target(bot, {"my_chat_member": {"chat": fwd,
                               "new_chat_member": {"status": "administrator"}}}, store, fwd)
-    cid = chat.get("id")
-    if cid is None:
-        return False
-    text = (msg.get("text") or "").strip()
-    if not text.startswith("/"):
-        return False
-    cmd = text.split()[0].lower().split("@")[0]
-
-    bucket = bot_bucket(store, bot)
-    chats = bucket["chats"]
-    known = {str(c.get("id")) for c in chats}
-    key = str(cid)
-
-    if cmd == "/start":
-        if key in known:
-            reply(token, cid, ALREADY)
-            return True
-        entry = {
-            "id": cid,
-            "username": chat.get("username") or "",
-            "name": " ".join(x for x in [chat.get("first_name"), chat.get("last_name")] if x)[:60],
-            "added": int(time.time()),
-        }
-
-        def add_sub(st):
-            b = bot_bucket(st, bot)
-            if str(cid) in {str(c.get("id")) for c in b["chats"]}:
-                return False
-            if len(b["chats"]) >= MAX_SUBS:
-                return False
-            b["chats"].append(entry)
-            return True
-
-        saved = update_store(add_sub)
-        now_chats = bot_bucket(saved, bot)["chats"]
-        bucket["chats"] = now_chats
-        if key not in {str(c.get("id")) for c in now_chats}:
-            reply(token, cid, FULL)
-            warn(f"{bot}: subscriber cap reached, one /start ignored")
-            return True
-        reply(token, cid, WELCOME[bot])
-        print(f"{bot}: new subscriber {mask(cid)} (total {len(now_chats)})")
-        return True
-
-    if cmd == "/stop":
-        if key in known:
-            def drop_sub(st):
-                b = bot_bucket(st, bot)
-                kept = [c for c in b["chats"] if str(c.get("id")) != key]
-                if len(kept) == len(b["chats"]):
-                    return False
-                b["chats"] = kept
-                return True
-
-            saved = update_store(drop_sub)
-            bucket["chats"] = bot_bucket(saved, bot)["chats"]
-            print(f"{bot}: subscriber {mask(cid)} removed (total {len(bucket['chats'])})")
-        reply(token, cid, BYE)
-        return True
-
-    if cmd in ("/help", "/start@", "/settings"):
-        reply(token, cid, HELP)
-        return True
-
     return False
 
 
@@ -425,7 +336,7 @@ def poll(bot):
     try:
         store = load_store()
     except Exception as e:
-        warn(f"{bot}: subscriber store unavailable ({type(e).__name__}: {e}); nothing polled")
+        warn(f"{bot}: channel store unavailable ({type(e).__name__}: {e}); nothing polled")
         return 0
 
     # A webhook makes getUpdates return 409, so clear it first (no-op if unset).
@@ -463,7 +374,7 @@ def poll(bot):
             break
 
     bucket = bot_bucket(store, bot)
-    print(f"{bot}: {len(bucket['chats'])} subscriber(s), {handled} command(s) handled")
+    print(f"{bot}: {len(bucket['targets'])} posting target(s), {handled} update(s) handled")
     return 0
 
 
@@ -476,37 +387,9 @@ def healthcheck(bot):
     try:
         store = load_store()
     except Exception as e:
-        warn(f"{bot}: subscriber store unavailable ({type(e).__name__}); healthcheck skipped")
+        warn(f"{bot}: channel store unavailable ({type(e).__name__}); healthcheck skipped")
         return 0
     bucket = bot_bucket(store, bot)
-    kept, dropped = [], []
-    for c in bucket["chats"]:
-        res = tg(token, "getChat", chat_id=c.get("id"))
-        if res.get("ok"):
-            kept.append(c)
-        else:
-            desc = str(res.get("description") or "").lower()
-            if any(w in desc for w in ("blocked", "not found", "deactivated",
-                                       "chat_id is empty", "kicked", "forbidden")):
-                dropped.append(c)
-            else:
-                kept.append(c)  # a transient error is not a dead chat
-    if dropped:
-        dead = {str(c.get("id")) for c in dropped}
-
-        def drop_dead_chats(st):
-            b = bot_bucket(st, bot)
-            alive = [c for c in b["chats"] if str(c.get("id")) not in dead]
-            if len(alive) == len(b["chats"]):
-                return False
-            b["chats"] = alive
-            return True
-
-        saved = update_store(drop_dead_chats)
-        bucket["chats"] = bot_bucket(saved, bot)["chats"]
-        for c in dropped:
-            print(f"{bot}: dropped unreachable chat {mask(c.get('id'))}")
-
     live_targets, dead_targets = [], []
     for t in bucket["targets"]:
         res = tg(token, "getChat", chat_id=t.get("id"))
@@ -534,8 +417,8 @@ def healthcheck(bot):
         for t in dead_targets:
             print(f"{bot}: dropped unreachable group/channel {mask(t.get('id'))}")
 
-    print(f"{bot}: {len(kept)} reachable chat(s), {len(dropped)} dropped, "
-          f"{len(live_targets)} group/channel target(s), {len(dead_targets)} dropped")
+    print(f"{bot}: {len(live_targets)} reachable group/channel target(s), "
+          f"{len(dead_targets)} dropped")
     return 0
 
 
@@ -543,17 +426,15 @@ def export_env(bot):
     cfg = BOTS[bot]
     chat_env = cfg["chat_env"]
     owners = owner_ids(bot)
-    subs = []
     groups = []
     try:
         store = load_store()
-        subs = [str(c.get("id")) for c in bot_bucket(store, bot)["chats"] if c.get("id") is not None]
         groups = target_ids(store, bot)
     except Exception as e:
-        warn(f"{bot}: subscriber store unreadable ({type(e).__name__}); sending to the owner chats only")
+        warn(f"{bot}: channel store unreadable ({type(e).__name__}); sending to the owner chats only")
 
     ids = []
-    for cid in owners + groups + subs:
+    for cid in owners + groups:
         if cid not in ids:
             ids.append(cid)
     for cid in ids:
@@ -565,8 +446,7 @@ def export_env(bot):
             f.write(f"{chat_env}={','.join(ids)}\n")
             if bot == "now":
                 f.write(f"NOW_OWNER_CHAT_ID={','.join(owners)}\n")
-    print(f"{bot}: {len(owners)} owner chat(s) + {len(groups)} group/channel(s) "
-          f"+ {len(ids) - len(owners) - len(groups)} subscriber(s)")
+    print(f"{bot}: {len(owners)} owner chat(s) + {len(groups)} group/channel(s)")
     return 0
 
 
@@ -625,7 +505,7 @@ def targets(bot, add=None, remove=None, title=""):
     try:
         store = load_store()
     except Exception as e:
-        warn(f"{bot}: subscriber store unavailable ({type(e).__name__})")
+        warn(f"{bot}: channel store unavailable ({type(e).__name__})")
         return 1
     bucket = bot_bucket(store, bot)
     if add:
@@ -695,14 +575,13 @@ def show():
     try:
         store = load_store()
     except Exception as e:
-        warn(f"subscriber store unavailable ({type(e).__name__})")
+        warn(f"channel store unavailable ({type(e).__name__})")
         return 1
     for bot in BOTS:
         bucket = bot_bucket(store, bot)
-        ids = [mask(c.get("id")) for c in bucket["chats"]]
         tgts = [f"{mask(t.get('id'))}({t.get('type')})" for t in bucket["targets"]]
-        print(f"{bot}: {len(bucket['chats'])} subscriber(s) offset={bucket.get('offset')} "
-              f"owners={len(owner_ids(bot))} sample={ids[:5]} targets={tgts}")
+        print(f"{bot}: {len(owner_ids(bot))} owner chat(s) offset={bucket.get('offset')} "
+              f"targets={tgts}")
     return 0
 
 
@@ -711,7 +590,7 @@ def target_env(bot):
     try:
         store = load_store()
     except Exception as e:
-        warn(f"{bot}: subscriber store unavailable ({type(e).__name__})")
+        warn(f"{bot}: channel store unavailable ({type(e).__name__})")
         return 1
     ids = target_ids(store, bot)
     for cid in ids:

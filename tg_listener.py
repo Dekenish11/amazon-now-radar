@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 try:
-    import tg_subs as subs  # public /start and /stop for the radar bots
+    import tg_subs as subs  # records the group/channel the bot is added to
 except Exception as _e:  # the listener must keep working without it
     subs = None
     print("subscriber module unavailable:", _e)
@@ -19,7 +19,7 @@ _SUBS_STORE = None
 
 
 def subs_store():
-    """The private subscriber store, loaded once per run."""
+    """The private channel store, loaded once per run."""
     global _SUBS_STORE
     if subs is None:
         return None
@@ -27,7 +27,7 @@ def subs_store():
         try:
             _SUBS_STORE = subs.load_store()
         except Exception as e:
-            print("subscriber store unavailable:", type(e).__name__, e)
+            print("channel store unavailable:", type(e).__name__, e)
             return None
     return _SUBS_STORE
 
@@ -172,8 +172,9 @@ def handle_public(up):
     """Anything the Amazon Now bot receives that is not from an owner chat.
 
     The listener is this bot's only getUpdates consumer, so it is also where a
-    new private subscriber's /start and a group or channel the owner added the
-    bot to are picked up. Returns True when the update was ours.
+    group or channel the owner added the bot to is picked up. Private chats are
+    ignored: there are no subscribers any more. Returns True when the update
+    was ours.
     """
     if subs is None:
         return False
@@ -183,7 +184,7 @@ def handle_public(up):
     try:
         return subs.handle_update("now", up, store, TOKEN)
     except Exception as e:
-        print("subscriber update failed:", type(e).__name__, e)
+        print("channel update failed:", type(e).__name__, e)
         return False
 
 
