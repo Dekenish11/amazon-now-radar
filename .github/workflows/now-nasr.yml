@@ -148,6 +148,20 @@ jobs:
           # of finishing green with the work sitting in the runner.
           [ "$pushed" = 1 ] || { echo "state commit could not be pushed after 6 tries"; exit 1; }
 
+      # A round whose push fails still has its state here, so the offers it sent
+      # are not lost and the next round does not repeat them.
+      - name: Keep the state as an artifact
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: state-nasr-${{ matrix.group }}-${{ github.run_id }}
+          path: |
+            addr3/sent_now_${{ matrix.group }}.json
+            addr3/receipts_now_${{ matrix.group }}.json
+            addr3/cookie_shape.txt
+          if-no-files-found: ignore
+          retention-days: 14
+
   summary:
     needs: scan
     if: ${{ !cancelled() }}
