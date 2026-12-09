@@ -25,6 +25,8 @@ import time
 import urllib.parse
 import requests
 
+import tg_subs
+
 TELEGRAM_TOKEN = (os.environ.get("CARREFOUR_TELEGRAM_TOKEN") or "").strip()
 CHAT_ID = (
     os.environ.get("CARREFOUR_CHAT_ID")
@@ -332,6 +334,74 @@ def scan(page, url):
     return page.evaluate(CARD_JS)
 
 
+def alert_worthy(prev, discount, price):
+    """Same rule the round used before: new, a bigger discount, or a real drop."""
+    if not prev:
+        return True
+    if discount >= prev.get("discount", 0) + REPEAT_DISCOUNT_JUMP:
+        return True
+    return bool(price and prev.get("price") and price <= prev["price"] * (1 - PRICE_DROP_ALERT))
+
+
+def alert_message(it):
+    """The offer message, identical to the one the round used to send."""
+    d = it["discount"]
+    label = it["label"]
+    prio = label in PRIORITY_LABELS
+    area_txt = " / ".join(x for x in (it.get("areas") or [it.get("area")]) if x)
+    link = urllib.parse.urljoin(BASE, it["href"].split("?")[0])
+    return (
+        f"{'⭐ ' if prio else ''}🛒 <b>خصم {d}% في كارفور</b>\n"
+        f"{esc(it['name'])}\n"
+        f"💰 <b>{fmt(it['price'])} جنيه</b>"
+        + (f" بدل <s>{fmt(it['old'])}</s>" if it["old"] else "")
+        + f"\n🏷 القسم: <b>{esc(label)}</b>"
+        + (f"\n📍 المنطقة: <b>{esc(area_txt)}</b>" if area_txt else "")
+        + f"\n🔗 {link}"
+    )
+
+
+def send_found(deals, state):
+    """Post every alert-worthy deal now, from the group that found it.
+
+    The claim in the private store is what stops two groups posting the same
+    product in one round, and it is scoped to the round so the product can
+    alert again in a later round. A failed send never fails the scan: it is
+    recorded in the group artifact and the summary counts it.
+    """
+    alerts, prio_alerts, fails, sent = 0, 0, [], []
+    if not TELEGRAM_TOKEN or not CHAT_ID:
+        print("send-as-found: no token or chat ids, nothing sent from this group")
+        return alerts, prio_alerts, fails, sent
+    round_id = (os.environ.get("GITHUB_RUN_ID") or "").strip() or str(int(START_TS))
+    ordered = sorted(deals.values(), key=lambda x: (x["label"] not in PRIORITY_LABELS, -x["discount"]))
+    for it in ordered:
+        if not alert_worthy(state.get(it["id"]), it["discount"], it["price"]):
+            continue
+        if not tg_subs.claim_item("carrefour", round_id, it["id"]):
+            continue
+        msg = alert_message(it)
+        ok, why = False, ""
+        try:
+            if it.get("img"):
+                ok = tg_send_photo(it["img"], msg)
+            if not ok:
+                ok = tg_send(msg)
+        except Exception as e:
+            ok, why = False, f"exc {type(e).__name__}"
+        if ok:
+            alerts += 1
+            if it["label"] in PRIORITY_LABELS:
+                prio_alerts += 1
+            sent.append({"id": it["id"], "discount": it["discount"], "price": it["price"]})
+            time.sleep(1)
+        else:
+            fails.append(f"{it['id']}={why or 'send failed'}")
+    if alerts or fails:
+        print(f"send-as-found: sent {alerts} (prio {prio_alerts}), failed {len(fails)}")
+    return alerts, prio_alerts, fails, sent
+
+
 def scan_main():
     from playwright.sync_api import sync_playwright
     state = load_state()
@@ -492,9 +562,15 @@ def scan_main():
             state[f"__cat_rotate_g{GROUP}__"] = (rotate + 1) % len(GROUP_AREAS)
         browser.close()
 
+    alerts_sent, prio_sent, send_failures, sent_deals = send_found(deals, state)
+
     os.makedirs(OUT_DIR, exist_ok=True)
     res = {
         "group": GROUP,
+        "alerts_sent": alerts_sent,
+        "prio_alerts": prio_sent,
+        "send_failures": send_failures,
+        "sent_deals": sent_deals,
         "scanned_ids": sorted(scanned_ids),
         "per_label": per_label,
         "per_area": per_area,
@@ -551,48 +627,15 @@ def report_main():
         save_state(state)
         return
 
-    alerts = 0
-    prio_alerts = 0
+    # The scan groups already posted each offer the moment they found it. This
+    # job records the round in the state and summarizes it.
+    alerts = sum(int(g.get("alerts_sent") or 0) for g in groups)
+    prio_alerts = sum(int(g.get("prio_alerts") or 0) for g in groups)
+    send_fail = [str(x) for g in groups for x in (g.get("send_failures") or [])]
     top = 0
-    ordered = sorted(deals.values(), key=lambda x: (x["label"] not in PRIORITY_LABELS, -x["discount"]))
-    for it in ordered:
-        d = it["discount"]
-        top = max(top, d)
-        pid = it["id"]
-        prev = state.get(pid)
-        alert = False
-        if not prev:
-            alert = True
-        elif d >= prev.get("discount", 0) + REPEAT_DISCOUNT_JUMP:
-            alert = True
-        elif it["price"] <= prev.get("price", 0) * (1 - PRICE_DROP_ALERT):
-            alert = True
-        state[pid] = {"discount": d, "price": it["price"], "ts": time.time()}
-        if not alert:
-            continue
-        label = it["label"]
-        prio = label in PRIORITY_LABELS
-        area_txt = " / ".join(x for x in (it.get("areas") or [it.get("area")]) if x)
-        link = urllib.parse.urljoin(BASE, it["href"].split("?")[0])
-        msg = (
-            f"{'⭐ ' if prio else ''}🛒 <b>خصم {d}% في كارفور</b>\n"
-            f"{esc(it['name'])}\n"
-            f"💰 <b>{fmt(it['price'])} جنيه</b>"
-            + (f" بدل <s>{fmt(it['old'])}</s>" if it["old"] else "")
-            + f"\n🏷 القسم: <b>{esc(label)}</b>"
-            + (f"\n📍 المنطقة: <b>{esc(area_txt)}</b>" if area_txt else "")
-            + f"\n🔗 {link}"
-        )
-        sent_ok = False
-        if it.get("img"):
-            sent_ok = tg_send_photo(it["img"], msg)
-        if not sent_ok:
-            sent_ok = tg_send(msg)
-        if sent_ok:
-            alerts += 1
-            if prio:
-                prio_alerts += 1
-            time.sleep(1)
+    for it in deals.values():
+        top = max(top, it["discount"])
+        state[it["id"]] = {"discount": it["discount"], "price": it["price"], "ts": time.time()}
     save_state(state)
 
     prio_counts = [f"{esc(l)} {per_label.get(l, 0)}" for l, _ in PRIORITY_TARGETS]
@@ -625,11 +668,14 @@ def report_main():
             (f"{esc(n)} ✅" if n in good_areas else f"{esc(n)} ⚠️") for n in area_stats)
     else:
         area_line = "📍 المناطق: ⚠️ مش متأكد"
+    reported = {str(g.get("group")) for g in groups}
+    expected = int((os.environ.get("NUM_GROUPS") or "8").strip())
+    missing = [str(n) for n in range(1, expected + 1) if str(n) not in reported]
+    if missing:
+        bad.append("ما وصلش تقريرها: " + "، ".join(missing))
     status = "سليمة ✅" if not bad else f"مجموعات فيها مشاكل ⚠️: {', '.join(bad)}"
-    send_fail = [r for r in SEND_RECEIPTS if r.get("error")]
     send_line = ("الإرسال سليم ✅" if not send_fail
-                 else f"⚠️ فشل إرسال {len(send_fail)}: " + ", ".join(
-                     f"{r['chat']}={r['error']}" for r in send_fail[:3]))
+                 else f"⚠️ فشل إرسال {len(send_fail)}: " + ", ".join(send_fail[:3]))
     area_counts = [f"{esc(k)} {v}" for k, v in sorted(per_area.items(), key=lambda x: -x[1])]
     summary = (
         f"🏁 انتهت جولة كارفور:\n"
