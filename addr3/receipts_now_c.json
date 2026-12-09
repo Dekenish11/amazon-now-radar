@@ -1,37 +1,101 @@
 {
- "ts": 1796836781,
+ "ts": 1796838602,
  "receipts": [
   {
-   "ts": 1796836407,
+   "ts": 1796838098,
    "status": 200,
    "chat": "387",
-   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 26.5 جنيه بدل 44.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Mafaza Argentinain Chicken Strips\n💰 214.9 جنيه بدل 335.75\n🏷 القسم: الإلكترونيات والموبايلات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H7STPCH8",
    "photo": true,
-   "message_id": 16743
+   "message_id": 16782
   },
   {
-   "ts": 1796836407,
+   "ts": 1796838098,
    "status": 200,
    "chat": "762",
-   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 26.5 جنيه بدل 44.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Mafaza Argentinain Chicken Strips\n💰 214.9 جنيه بدل 335.75\n🏷 القسم: الإلكترونيات والموبايلات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H7STPCH8",
    "photo": true,
-   "message_id": 16744
+   "message_id": 16783
   },
   {
-   "ts": 1796836408,
+   "ts": 1796838100,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 26.5 جنيه بدل 44.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Mafaza Argentinain Chicken Strips\n💰 214.9 جنيه بدل 335.75\n🏷 القسم: الإلكترونيات والموبايلات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H7STPCH8",
    "photo": true,
-   "message_id": 16745
+   "message_id": 16784
   },
   {
-   "ts": 1796836411,
+   "ts": 1796838100,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 26.5 جنيه بدل 44.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP",
-   "photo": false,
-   "message_id": 395
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Mafaza Argentinain Chicken Strips\n💰 214.9 جنيه بدل 335.75\n🏷 القسم: الإلكترونيات والموبايلات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0H7STPCH8",
+   "photo": true,
+   "message_id": 406
+  },
+  {
+   "ts": 1796838230,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Source Red Apple\n💰 45.5 جنيه بدل 70\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G644KLD3",
+   "photo": true,
+   "message_id": 16791
+  },
+  {
+   "ts": 1796838230,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Source Red Apple\n💰 45.5 جنيه بدل 70\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G644KLD3",
+   "photo": true,
+   "message_id": 16792
+  },
+  {
+   "ts": 1796838231,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Source Red Apple\n💰 45.5 جنيه بدل 70\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G644KLD3",
+   "photo": true,
+   "message_id": 16793
+  },
+  {
+   "ts": 1796838231,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Source Red Apple\n💰 45.5 جنيه بدل 70\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G644KLD3",
+   "photo": true,
+   "message_id": 408
+  },
+  {
+   "ts": 1796838375,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Mafaza Chicken Shish\n💰 209.3 جنيه بدل 325.5\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWC9LTW3",
+   "photo": true,
+   "message_id": 16797
+  },
+  {
+   "ts": 1796838376,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Mafaza Chicken Shish\n💰 209.3 جنيه بدل 325.5\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWC9LTW3",
+   "photo": true,
+   "message_id": 16798
+  },
+  {
+   "ts": 1796838376,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Mafaza Chicken Shish\n💰 209.3 جنيه بدل 325.5\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWC9LTW3",
+   "photo": true,
+   "message_id": 16799
+  },
+  {
+   "ts": 1796838379,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Mafaza Chicken Shish\n💰 209.3 جنيه بدل 325.5\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWC9LTW3",
+   "photo": true,
+   "message_id": 410
   }
  ]
 }

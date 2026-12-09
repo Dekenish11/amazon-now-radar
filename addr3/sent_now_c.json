@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2341,
-    "sent": 1,
+    "items": 2339,
+    "sent": 3,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "48357596845",
-    "stats_written_at": 1796836781,
+    "run_id": "48363807536",
+    "stats_written_at": 1796838602,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -363,5 +363,53 @@
   "TITLE_fresh pick cucumber": {
     "price": 26.5,
     "ts": 1796836411
+  },
+  "ASIN_B0H7STPCH8": {
+    "price": 214.9,
+    "ts": 1796838100
+  },
+  "PROD_B0H7STPCH8": {
+    "price": 214.9,
+    "ts": 1796838100
+  },
+  "IMG_41F9Y3hKqTL": {
+    "price": 214.9,
+    "ts": 1796838100
+  },
+  "TITLE_mafaza argentinain chicken s": {
+    "price": 214.9,
+    "ts": 1796838100
+  },
+  "ASIN_B0G644KLD3": {
+    "price": 45.5,
+    "ts": 1796838231
+  },
+  "PROD_B0G644KLD3": {
+    "price": 45.5,
+    "ts": 1796838231
+  },
+  "IMG_31jF4UvvNBL": {
+    "price": 45.5,
+    "ts": 1796838231
+  },
+  "TITLE_fresh source red apple": {
+    "price": 45.5,
+    "ts": 1796838231
+  },
+  "ASIN_B0FWC9LTW3": {
+    "price": 209.3,
+    "ts": 1796838379
+  },
+  "PROD_B0FWC9LTW3": {
+    "price": 209.3,
+    "ts": 1796838379
+  },
+  "IMG_41EYef3XTJL": {
+    "price": 209.3,
+    "ts": 1796838379
+  },
+  "TITLE_mafaza chicken shish": {
+    "price": 209.3,
+    "ts": 1796838379
   }
 }
