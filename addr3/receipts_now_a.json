@@ -1,165 +1,69 @@
 {
- "ts": 1796829496,
+ "ts": 1796831270,
  "receipts": [
   {
-   "ts": 1796829112,
+   "ts": 1796830912,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 16597
+   "message_id": 16641
   },
   {
-   "ts": 1796829112,
+   "ts": 1796830913,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 16598
+   "message_id": 16642
   },
   {
-   "ts": 1796829112,
+   "ts": 1796830913,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 16599
+   "message_id": 16643
   },
   {
-   "ts": 1796829113,
+   "ts": 1796830914,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 362
+   "message_id": 373
   },
   {
-   "ts": 1796829184,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Maybelline New York Fit Me Matte + Poreless - 104 Soft Ivory\n💰 393.7 جنيه بدل 606\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B01N6K5YUZ",
-   "photo": true,
-   "message_id": 16605
-  },
-  {
-   "ts": 1796829185,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Maybelline New York Fit Me Matte + Poreless - 104 Soft Ivory\n💰 393.7 جنيه بدل 606\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B01N6K5YUZ",
-   "photo": true,
-   "message_id": 16606
-  },
-  {
-   "ts": 1796829185,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Maybelline New York Fit Me Matte + Poreless - 104 Soft Ivory\n💰 393.7 جنيه بدل 606\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B01N6K5YUZ",
-   "photo": true,
-   "message_id": 16607
-  },
-  {
-   "ts": 1796829185,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Maybelline New York Fit Me Matte + Poreless - 104 Soft Ivory\n💰 393.7 جنيه بدل 606\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B01N6K5YUZ",
-   "photo": true,
-   "message_id": 363
-  },
-  {
-   "ts": 1796829352,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 59% في أمازون ناو\n📦 Wonka Stokvis Tapes Double Face Transparent Adhesive, 2.5 m - 12 mm\n💰 20.52 جنيه بدل 50\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0985CT961",
-   "photo": true,
-   "message_id": 16617
-  },
-  {
-   "ts": 1796829352,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 59% في أمازون ناو\n📦 Wonka Stokvis Tapes Double Face Transparent Adhesive, 2.5 m - 12 mm\n💰 20.52 جنيه بدل 50\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0985CT961",
-   "photo": true,
-   "message_id": 16618
-  },
-  {
-   "ts": 1796829352,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 59% في أمازون ناو\n📦 Wonka Stokvis Tapes Double Face Transparent Adhesive, 2.5 m - 12 mm\n💰 20.52 جنيه بدل 50\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0985CT961",
-   "photo": true,
-   "message_id": 16619
-  },
-  {
-   "ts": 1796829353,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 59% في أمازون ناو\n📦 Wonka Stokvis Tapes Double Face Transparent Adhesive, 2.5 m - 12 mm\n💰 20.52 جنيه بدل 50\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0985CT961",
-   "photo": true,
-   "message_id": 367
-  },
-  {
-   "ts": 1796829354,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 M&G 13277 Gel white Pen-1 Count (Pack of 1)\n💰 28.08 جنيه بدل 44\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09QJ7PTJG",
-   "photo": true,
-   "message_id": 16620
-  },
-  {
-   "ts": 1796829354,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 M&G 13277 Gel white Pen-1 Count (Pack of 1)\n💰 28.08 جنيه بدل 44\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09QJ7PTJG",
-   "photo": true,
-   "message_id": 16621
-  },
-  {
-   "ts": 1796829357,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 M&G 13277 Gel white Pen-1 Count (Pack of 1)\n💰 28.08 جنيه بدل 44\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09QJ7PTJG",
-   "photo": true,
-   "message_id": 16622
-  },
-  {
-   "ts": 1796829357,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 M&G 13277 Gel white Pen-1 Count (Pack of 1)\n💰 28.08 جنيه بدل 44\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09QJ7PTJG",
-   "photo": true,
-   "message_id": 368
-  },
-  {
-   "ts": 1796829455,
+   "ts": 1796831232,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 16623
+   "message_id": 16650
   },
   {
-   "ts": 1796829455,
+   "ts": 1796831233,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 16624
+   "message_id": 16651
   },
   {
-   "ts": 1796829456,
+   "ts": 1796831233,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 16625
+   "message_id": 16652
   },
   {
-   "ts": 1796829456,
+   "ts": 1796831233,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 369
+   "message_id": 375
   }
  ]
 }
