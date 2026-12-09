@@ -1,133 +1,37 @@
 {
- "ts": 1796800199,
+ "ts": 1796802048,
  "receipts": [
   {
-   "ts": 1796799802,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Fuchs فرشاة فوكس انتردنت ( Toothbrush Interdent ) , assorted color\n💰 28.5 جنيه بدل 66.26\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJM7NZQ",
-   "photo": true,
-   "message_id": 16141
-  },
-  {
-   "ts": 1796799803,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Fuchs فرشاة فوكس انتردنت ( Toothbrush Interdent ) , assorted color\n💰 28.5 جنيه بدل 66.26\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJM7NZQ",
-   "photo": true,
-   "message_id": 16142
-  },
-  {
-   "ts": 1796799803,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Fuchs فرشاة فوكس انتردنت ( Toothbrush Interdent ) , assorted color\n💰 28.5 جنيه بدل 66.26\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJM7NZQ",
-   "photo": true,
-   "message_id": 16143
-  },
-  {
-   "ts": 1796799804,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Fuchs فرشاة فوكس انتردنت ( Toothbrush Interdent ) , assorted color\n💰 28.5 جنيه بدل 66.26\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJM7NZQ",
-   "photo": true,
-   "message_id": 256
-  },
-  {
-   "ts": 1796799805,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Fuchs فرشاة فوكس بي ليفل ( Toothbrush Bi-Level ) , assorted color\n💰 28.5 جنيه بدل 61.24\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B085D3QHQX",
-   "photo": true,
-   "message_id": 16144
-  },
-  {
-   "ts": 1796799805,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Fuchs فرشاة فوكس بي ليفل ( Toothbrush Bi-Level ) , assorted color\n💰 28.5 جنيه بدل 61.24\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B085D3QHQX",
-   "photo": true,
-   "message_id": 16145
-  },
-  {
-   "ts": 1796799806,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Fuchs فرشاة فوكس بي ليفل ( Toothbrush Bi-Level ) , assorted color\n💰 28.5 جنيه بدل 61.24\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B085D3QHQX",
-   "photo": true,
-   "message_id": 16146
-  },
-  {
-   "ts": 1796799806,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Fuchs فرشاة فوكس بي ليفل ( Toothbrush Bi-Level ) , assorted color\n💰 28.5 جنيه بدل 61.24\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B085D3QHQX",
-   "photo": true,
-   "message_id": 257
-  },
-  {
-   "ts": 1796799867,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 72% في أمازون ناو\n📦 corona Chocolate Dark Large 45gm\n💰 30.32 جنيه بدل 108\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZND6JK",
-   "photo": true,
-   "message_id": 16156
-  },
-  {
-   "ts": 1796799867,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 72% في أمازون ناو\n📦 corona Chocolate Dark Large 45gm\n💰 30.32 جنيه بدل 108\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZND6JK",
-   "photo": true,
-   "message_id": 16157
-  },
-  {
-   "ts": 1796799869,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 72% في أمازون ناو\n📦 corona Chocolate Dark Large 45gm\n💰 30.32 جنيه بدل 108\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZND6JK",
-   "photo": true,
-   "message_id": 16160
-  },
-  {
-   "ts": 1796799870,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 72% في أمازون ناو\n📦 corona Chocolate Dark Large 45gm\n💰 30.32 جنيه بدل 108\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZND6JK",
-   "photo": true,
-   "message_id": 262
-  },
-  {
-   "ts": 1796799871,
+   "ts": 1796801685,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 77% في أمازون ناو 🔁\n📦 corona Chocolate Milk Large 45gm\n💰 48.3 جنيه بدل 211\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMYKFY",
    "photo": true,
-   "message_id": 16162
+   "message_id": 16220
   },
   {
-   "ts": 1796799872,
+   "ts": 1796801686,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 77% في أمازون ناو 🔁\n📦 corona Chocolate Milk Large 45gm\n💰 48.3 جنيه بدل 211\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMYKFY",
    "photo": true,
-   "message_id": 16163
+   "message_id": 16222
   },
   {
-   "ts": 1796799872,
+   "ts": 1796801686,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 77% في أمازون ناو 🔁\n📦 corona Chocolate Milk Large 45gm\n💰 48.3 جنيه بدل 211\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMYKFY",
    "photo": true,
-   "message_id": 16164
+   "message_id": 16224
   },
   {
-   "ts": 1796799873,
+   "ts": 1796801688,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 77% في أمازون ناو 🔁\n📦 corona Chocolate Milk Large 45gm\n💰 48.3 جنيه بدل 211\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMYKFY",
    "photo": true,
-   "message_id": 263
+   "message_id": 279
   }
  ]
 }
