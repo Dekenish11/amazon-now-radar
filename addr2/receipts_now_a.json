@@ -1,581 +1,101 @@
 {
- "ts": 1796790132,
+ "ts": 1796791280,
  "receipts": [
   {
-   "ts": 1796789601,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Loacker Crispy Wafers\n💰 28 جنيه بدل 48.8\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08X49S1Z6",
-   "photo": true,
-   "message_id": 15520
-  },
-  {
-   "ts": 1796789601,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Loacker Crispy Wafers\n💰 28 جنيه بدل 48.8\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08X49S1Z6",
-   "photo": true,
-   "message_id": 15521
-  },
-  {
-   "ts": 1796789602,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Loacker Crispy Wafers\n💰 28 جنيه بدل 48.8\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08X49S1Z6",
-   "photo": true,
-   "message_id": 15522
-  },
-  {
-   "ts": 1796789602,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Loacker Crispy Wafers\n💰 28 جنيه بدل 48.8\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08X49S1Z6",
-   "photo": true,
-   "message_id": 74
-  },
-  {
-   "ts": 1796789665,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 15523
-  },
-  {
-   "ts": 1796789665,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 15524
-  },
-  {
-   "ts": 1796789666,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 15525
-  },
-  {
-   "ts": 1796789666,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 75
-  },
-  {
-   "ts": 1796789727,
+   "ts": 1796790899,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 15526
+   "message_id": 15613
   },
   {
-   "ts": 1796789727,
+   "ts": 1796790900,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 15527
+   "message_id": 15614
   },
   {
-   "ts": 1796789728,
+   "ts": 1796790900,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 15528
+   "message_id": 15615
   },
   {
-   "ts": 1796789728,
+   "ts": 1796790901,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 76
+   "message_id": 103
   },
   {
-   "ts": 1796789729,
+   "ts": 1796790969,
    "status": 200,
    "chat": "387",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cooks Salt 700g\n💰 18.38 جنيه بدل 37\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07QZNNQZ2",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Dermacy Labs Overnight Azelaic Acid Solution, Acne-Prone Skin, Reduces Blemishes, Controls Sebum (30ml)\n💰 301.35 جنيه بدل 585\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GHZTPDL7",
    "photo": true,
-   "message_id": 15529
+   "message_id": 15619
   },
   {
-   "ts": 1796789729,
+   "ts": 1796790969,
    "status": 200,
    "chat": "762",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cooks Salt 700g\n💰 18.38 جنيه بدل 37\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07QZNNQZ2",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Dermacy Labs Overnight Azelaic Acid Solution, Acne-Prone Skin, Reduces Blemishes, Controls Sebum (30ml)\n💰 301.35 جنيه بدل 585\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GHZTPDL7",
    "photo": true,
-   "message_id": 15530
+   "message_id": 15620
   },
   {
-   "ts": 1796789730,
+   "ts": 1796790970,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cooks Salt 700g\n💰 18.38 جنيه بدل 37\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07QZNNQZ2",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Dermacy Labs Overnight Azelaic Acid Solution, Acne-Prone Skin, Reduces Blemishes, Controls Sebum (30ml)\n💰 301.35 جنيه بدل 585\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GHZTPDL7",
    "photo": true,
-   "message_id": 15531
+   "message_id": 15621
   },
   {
-   "ts": 1796789730,
+   "ts": 1796790970,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cooks Salt 700g\n💰 18.38 جنيه بدل 37\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07QZNNQZ2",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Dermacy Labs Overnight Azelaic Acid Solution, Acne-Prone Skin, Reduces Blemishes, Controls Sebum (30ml)\n💰 301.35 جنيه بدل 585\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GHZTPDL7",
    "photo": true,
-   "message_id": 77
+   "message_id": 105
   },
   {
-   "ts": 1796789798,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Temperia Double Sided Foot File Scrubber | Dead Skin & Callus Remover | Feet Scraper | Pedicure Tool with Wooden Handle\n💰 20.95 جنيه بدل 32.48\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08T1MQR5L",
-   "photo": true,
-   "message_id": 15532
-  },
-  {
-   "ts": 1796789799,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Temperia Double Sided Foot File Scrubber | Dead Skin & Callus Remover | Feet Scraper | Pedicure Tool with Wooden Handle\n💰 20.95 جنيه بدل 32.48\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08T1MQR5L",
-   "photo": true,
-   "message_id": 15533
-  },
-  {
-   "ts": 1796789799,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Temperia Double Sided Foot File Scrubber | Dead Skin & Callus Remover | Feet Scraper | Pedicure Tool with Wooden Handle\n💰 20.95 جنيه بدل 32.48\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08T1MQR5L",
-   "photo": true,
-   "message_id": 15534
-  },
-  {
-   "ts": 1796789799,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Temperia Double Sided Foot File Scrubber | Dead Skin & Callus Remover | Feet Scraper | Pedicure Tool with Wooden Handle\n💰 20.95 جنيه بدل 32.48\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08T1MQR5L",
-   "photo": true,
-   "message_id": 78
-  },
-  {
-   "ts": 1796789800,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Bobana yogurt spa salt, 300gm\n💰 36.21 جنيه بدل 55.58\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07Y8JTWT3",
-   "photo": true,
-   "message_id": 15535
-  },
-  {
-   "ts": 1796789801,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Bobana yogurt spa salt, 300gm\n💰 36.21 جنيه بدل 55.58\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07Y8JTWT3",
-   "photo": true,
-   "message_id": 15536
-  },
-  {
-   "ts": 1796789801,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Bobana yogurt spa salt, 300gm\n💰 36.21 جنيه بدل 55.58\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07Y8JTWT3",
-   "photo": true,
-   "message_id": 15537
-  },
-  {
-   "ts": 1796789801,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Bobana yogurt spa salt, 300gm\n💰 36.21 جنيه بدل 55.58\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07Y8JTWT3",
-   "photo": true,
-   "message_id": 79
-  },
-  {
-   "ts": 1796789802,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 49% في أمازون ناو\n📦 Exfoliating Gloves, 1Pc, Skin Exfoliator for Body, Shower, Scrub Exfoliating, Loofah Glove, Exfoliation Mitt, Bath Gloves- multicolor\n💰 15.75 جنيه بدل 30.75\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DY31TBNW",
-   "photo": true,
-   "message_id": 15538
-  },
-  {
-   "ts": 1796789802,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 49% في أمازون ناو\n📦 Exfoliating Gloves, 1Pc, Skin Exfoliator for Body, Shower, Scrub Exfoliating, Loofah Glove, Exfoliation Mitt, Bath Gloves- multicolor\n💰 15.75 جنيه بدل 30.75\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DY31TBNW",
-   "photo": true,
-   "message_id": 15539
-  },
-  {
-   "ts": 1796789803,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 49% في أمازون ناو\n📦 Exfoliating Gloves, 1Pc, Skin Exfoliator for Body, Shower, Scrub Exfoliating, Loofah Glove, Exfoliation Mitt, Bath Gloves- multicolor\n💰 15.75 جنيه بدل 30.75\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DY31TBNW",
-   "photo": true,
-   "message_id": 15540
-  },
-  {
-   "ts": 1796789803,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 49% في أمازون ناو\n📦 Exfoliating Gloves, 1Pc, Skin Exfoliator for Body, Shower, Scrub Exfoliating, Loofah Glove, Exfoliation Mitt, Bath Gloves- multicolor\n💰 15.75 جنيه بدل 30.75\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DY31TBNW",
-   "photo": true,
-   "message_id": 80
-  },
-  {
-   "ts": 1796789804,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana hair serum jojoba oil 100 ml 00\n💰 127.98 جنيه بدل 234.65\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C7JQU",
-   "photo": true,
-   "message_id": 15541
-  },
-  {
-   "ts": 1796789805,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana hair serum jojoba oil 100 ml 00\n💰 127.98 جنيه بدل 234.65\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C7JQU",
-   "photo": true,
-   "message_id": 15542
-  },
-  {
-   "ts": 1796789805,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana hair serum jojoba oil 100 ml 00\n💰 127.98 جنيه بدل 234.65\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C7JQU",
-   "photo": true,
-   "message_id": 15543
-  },
-  {
-   "ts": 1796789806,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana hair serum jojoba oil 100 ml 00\n💰 127.98 جنيه بدل 234.65\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C7JQU",
-   "photo": true,
-   "message_id": 81
-  },
-  {
-   "ts": 1796789806,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Diva Mini Foaming Hand Wash, Candy Scent, 125 ml\n💰 23.1 جنيه بدل 35.71\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HH99VFKV",
-   "photo": true,
-   "message_id": 15544
-  },
-  {
-   "ts": 1796789807,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Diva Mini Foaming Hand Wash, Candy Scent, 125 ml\n💰 23.1 جنيه بدل 35.71\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HH99VFKV",
-   "photo": true,
-   "message_id": 15545
-  },
-  {
-   "ts": 1796789807,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Diva Mini Foaming Hand Wash, Candy Scent, 125 ml\n💰 23.1 جنيه بدل 35.71\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HH99VFKV",
-   "photo": true,
-   "message_id": 15546
-  },
-  {
-   "ts": 1796789808,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Diva Mini Foaming Hand Wash, Candy Scent, 125 ml\n💰 23.1 جنيه بدل 35.71\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HH99VFKV",
-   "photo": true,
-   "message_id": 82
-  },
-  {
-   "ts": 1796789808,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Dermacy Labs Moisturizing Milky Toner 150 mL | Hydrating & Firming | Collagen + Hyaluronic Acid | Vegan, Cruelty-Free, Dermatologist Tested | Pore-Refining Facial Toner\n💰 200.55 جنيه بدل 355\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DF6GZD8F",
-   "photo": true,
-   "message_id": 15547
-  },
-  {
-   "ts": 1796789809,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Dermacy Labs Moisturizing Milky Toner 150 mL | Hydrating & Firming | Collagen + Hyaluronic Acid | Vegan, Cruelty-Free, Dermatologist Tested | Pore-Refining Facial Toner\n💰 200.55 جنيه بدل 355\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DF6GZD8F",
-   "photo": true,
-   "message_id": 15548
-  },
-  {
-   "ts": 1796789809,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Dermacy Labs Moisturizing Milky Toner 150 mL | Hydrating & Firming | Collagen + Hyaluronic Acid | Vegan, Cruelty-Free, Dermatologist Tested | Pore-Refining Facial Toner\n💰 200.55 جنيه بدل 355\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DF6GZD8F",
-   "photo": true,
-   "message_id": 15549
-  },
-  {
-   "ts": 1796789810,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Dermacy Labs Moisturizing Milky Toner 150 mL | Hydrating & Firming | Collagen + Hyaluronic Acid | Vegan, Cruelty-Free, Dermatologist Tested | Pore-Refining Facial Toner\n💰 200.55 جنيه بدل 355\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DF6GZD8F",
-   "photo": true,
-   "message_id": 83
-  },
-  {
-   "ts": 1796789810,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Bobana- shea butter mud mask, 400 gm | Shea Butter Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C3GDA",
-   "photo": true,
-   "message_id": 15550
-  },
-  {
-   "ts": 1796789811,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Bobana- shea butter mud mask, 400 gm | Shea Butter Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C3GDA",
-   "photo": true,
-   "message_id": 15551
-  },
-  {
-   "ts": 1796789811,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Bobana- shea butter mud mask, 400 gm | Shea Butter Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C3GDA",
-   "photo": true,
-   "message_id": 15552
-  },
-  {
-   "ts": 1796789812,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Bobana Bobana- shea butter mud mask, 400 gm | Shea Butter Mud Mask\n💰 50.91 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C3GDA",
-   "photo": true,
-   "message_id": 84
-  },
-  {
-   "ts": 1796789888,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Gorilla Ultimate Energy Drink 500 ml\n💰 40 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0H2JC6MK1",
-   "photo": true,
-   "message_id": 15556
-  },
-  {
-   "ts": 1796789888,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Gorilla Ultimate Energy Drink 500 ml\n💰 40 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0H2JC6MK1",
-   "photo": true,
-   "message_id": 15557
-  },
-  {
-   "ts": 1796789889,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Gorilla Ultimate Energy Drink 500 ml\n💰 40 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0H2JC6MK1",
-   "photo": true,
-   "message_id": 15558
-  },
-  {
-   "ts": 1796789889,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Gorilla Ultimate Energy Drink 500 ml\n💰 40 جنيه بدل 65\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0H2JC6MK1",
-   "photo": true,
-   "message_id": 86
-  },
-  {
-   "ts": 1796789890,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pepsi Fizz Soft Drink\n💰 26 جنيه بدل 41.99\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0D429542W",
-   "photo": true,
-   "message_id": 15559
-  },
-  {
-   "ts": 1796789890,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pepsi Fizz Soft Drink\n💰 26 جنيه بدل 41.99\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0D429542W",
-   "photo": true,
-   "message_id": 15560
-  },
-  {
-   "ts": 1796789891,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pepsi Fizz Soft Drink\n💰 26 جنيه بدل 41.99\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0D429542W",
-   "photo": true,
-   "message_id": 15561
-  },
-  {
-   "ts": 1796789891,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pepsi Fizz Soft Drink\n💰 26 جنيه بدل 41.99\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0D429542W",
-   "photo": true,
-   "message_id": 87
-  },
-  {
-   "ts": 1796789892,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Agrovate Fresh Lemons\n💰 21.75 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
-   "photo": true,
-   "message_id": 15562
-  },
-  {
-   "ts": 1796789892,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Agrovate Fresh Lemons\n💰 21.75 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
-   "photo": true,
-   "message_id": 15563
-  },
-  {
-   "ts": 1796789893,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Agrovate Fresh Lemons\n💰 21.75 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
-   "photo": true,
-   "message_id": 15564
-  },
-  {
-   "ts": 1796789893,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Agrovate Fresh Lemons\n💰 21.75 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
-   "photo": true,
-   "message_id": 88
-  },
-  {
-   "ts": 1796789894,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Dobella Basil Seed Drink\n💰 25 جنيه بدل 46\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B093G5FLP8",
-   "photo": true,
-   "message_id": 15565
-  },
-  {
-   "ts": 1796789894,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Dobella Basil Seed Drink\n💰 25 جنيه بدل 46\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B093G5FLP8",
-   "photo": true,
-   "message_id": 15566
-  },
-  {
-   "ts": 1796789895,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Dobella Basil Seed Drink\n💰 25 جنيه بدل 46\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B093G5FLP8",
-   "photo": true,
-   "message_id": 15567
-  },
-  {
-   "ts": 1796789895,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Dobella Basil Seed Drink\n💰 25 جنيه بدل 46\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B093G5FLP8",
-   "photo": true,
-   "message_id": 89
-  },
-  {
-   "ts": 1796789949,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 44% في أمازون ناو\n📦 كيس حلوى جيلي جولد بير من هاريبو، 65جرام\n💰 47.24 جنيه بدل 85\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B007BFB27W",
-   "photo": true,
-   "message_id": 15583
-  },
-  {
-   "ts": 1796789949,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 44% في أمازون ناو\n📦 كيس حلوى جيلي جولد بير من هاريبو، 65جرام\n💰 47.24 جنيه بدل 85\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B007BFB27W",
-   "photo": true,
-   "message_id": 15584
-  },
-  {
-   "ts": 1796789950,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 44% في أمازون ناو\n📦 كيس حلوى جيلي جولد بير من هاريبو، 65جرام\n💰 47.24 جنيه بدل 85\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B007BFB27W",
-   "photo": true,
-   "message_id": 15585
-  },
-  {
-   "ts": 1796789950,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 44% في أمازون ناو\n📦 كيس حلوى جيلي جولد بير من هاريبو، 65جرام\n💰 47.24 جنيه بدل 85\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B007BFB27W",
-   "photo": true,
-   "message_id": 95
-  },
-  {
-   "ts": 1796789992,
+   "ts": 1796791141,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 61% في أمازون ناو 🔁\n📦 Prima ballpoint pen 25 blue 10 pens\n💰 30.68 جنيه بدل 79\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B099BLYWBX",
    "photo": true,
-   "message_id": 15586
+   "message_id": 15622
   },
   {
-   "ts": 1796789992,
+   "ts": 1796791142,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 61% في أمازون ناو 🔁\n📦 Prima ballpoint pen 25 blue 10 pens\n💰 30.68 جنيه بدل 79\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B099BLYWBX",
    "photo": true,
-   "message_id": 15587
+   "message_id": 15623
   },
   {
-   "ts": 1796789993,
+   "ts": 1796791142,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 61% في أمازون ناو 🔁\n📦 Prima ballpoint pen 25 blue 10 pens\n💰 30.68 جنيه بدل 79\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B099BLYWBX",
    "photo": true,
-   "message_id": 15588
+   "message_id": 15624
   },
   {
-   "ts": 1796789993,
+   "ts": 1796791142,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 61% في أمازون ناو 🔁\n📦 Prima ballpoint pen 25 blue 10 pens\n💰 30.68 جنيه بدل 79\n🏷 القسم: قسم ناو (215021827031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B099BLYWBX",
    "photo": true,
-   "message_id": 96
-  },
-  {
-   "ts": 1796790061,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Dettol Original Antibacterial Skin Wipes - Pack of 10 Wipes| 2+1\n💰 217.35 جنيه بدل 359\n🏷 القسم: بحث ناو: Dettol\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0C2KHCNNZ",
-   "photo": true,
-   "message_id": 15589
-  },
-  {
-   "ts": 1796790061,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Dettol Original Antibacterial Skin Wipes - Pack of 10 Wipes| 2+1\n💰 217.35 جنيه بدل 359\n🏷 القسم: بحث ناو: Dettol\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0C2KHCNNZ",
-   "photo": true,
-   "message_id": 15590
-  },
-  {
-   "ts": 1796790061,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Dettol Original Antibacterial Skin Wipes - Pack of 10 Wipes| 2+1\n💰 217.35 جنيه بدل 359\n🏷 القسم: بحث ناو: Dettol\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0C2KHCNNZ",
-   "photo": true,
-   "message_id": 15591
-  },
-  {
-   "ts": 1796790062,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Dettol Original Antibacterial Skin Wipes - Pack of 10 Wipes| 2+1\n💰 217.35 جنيه بدل 359\n🏷 القسم: بحث ناو: Dettol\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0C2KHCNNZ",
-   "photo": true,
-   "message_id": 97
+   "message_id": 106
   }
  ]
 }
