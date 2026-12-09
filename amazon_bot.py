@@ -47,7 +47,7 @@ CUSTOM_USER_URLS = [
     {"name": "لاب توب", "url": "https://link.amazon/B0hKILTov", "min_discount": 30},
     {"name": "تابلت", "url": "https://link.amazon/B06lO68Dp", "min_discount": 25},
     {"name": "تكييفات", "url": "https://link.amazon/B0ht3imid", "min_discount": 20},
-    {"name": "كوتشيات", "url": "https://link.amazon/B0crYoRKw", "min_discount": 35},
+    {"name": "كوتشيات", "url": "https://link.amazon/B0crYoRKw", "min_discount": 60},
     {"name": "طاسات", "url": "https://link.amazon/B01zTOYQz", "min_discount": 35},
     {"name": "عطور", "url": "https://link.amazon/B0gjqDl6V", "min_discount": 50},
 ]
