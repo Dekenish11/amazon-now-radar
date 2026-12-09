@@ -180,11 +180,11 @@
     "cats_done": 16,
     "cats_total": 16,
     "items": 2342,
-    "sent": 2,
-    "max_disc": 62,
+    "sent": 1,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "48422118843",
-    "stats_written_at": 1796856591,
+    "run_id": "48427249110",
+    "stats_written_at": 1796858388,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -507,5 +507,21 @@
   "TITLE_portal elegant glass cup for": {
     "price": 55.51,
     "ts": 1796855928
+  },
+  "ASIN_B0BBW3MNH2": {
+    "price": 119.69,
+    "ts": 1796858347
+  },
+  "PROD_B0BBW3MNH2": {
+    "price": 119.69,
+    "ts": 1796858347
+  },
+  "IMG_51mNeq0gVqL": {
+    "price": 119.69,
+    "ts": 1796858347
+  },
+  "TITLE_nestle sweetened condensed m": {
+    "price": 119.69,
+    "ts": 1796858347
   }
 }
