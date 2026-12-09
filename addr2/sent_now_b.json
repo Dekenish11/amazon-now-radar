@@ -3,9 +3,9 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1814,
-    "sent": 0,
-    "max_disc": 55,
+    "items": 1780,
+    "sent": 4,
+    "max_disc": 77,
     "session_healthy": true,
     "area": "CAIRO_OR_GIZA"
   },
@@ -104,5 +104,69 @@
   "TITLE_luna eau de cologne twist be": {
     "price": 70.96,
     "ts": 1796792775
+  },
+  "ASIN_B08WJM7NZQ": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "PROD_B08WJM7NZQ": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "IMG_31Vd-62MwXL": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "TITLE_fuchs فرشاة فوكس انتردنت too": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "ASIN_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "PROD_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "IMG_31qJjFJ8BrL": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "TITLE_fuchs فرشاة فوكس بي ليفل too": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "ASIN_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "PROD_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "IMG_41buM4EhPnL": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "TITLE_corona chocolate dark large ": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "ASIN_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796799873
+  },
+  "PROD_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796799873
+  },
+  "IMG_41FibgdcePL": {
+    "price": 48.3,
+    "ts": 1796799873
+  },
+  "TITLE_corona chocolate milk large ": {
+    "price": 48.3,
+    "ts": 1796799873
   }
 }
