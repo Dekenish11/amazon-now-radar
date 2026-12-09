@@ -40,7 +40,7 @@ DEFAULT_MIN_DISCOUNT = 25
 
 CUSTOM_USER_URLS = [
     {"name": "شاشات", "url": "https://link.amazon/B0c1BR1wO", "min_discount": 25},
-    {"name": "ثلاجات", "url": "https://link.amazon/B0fxlImv0", "min_discount": 30},
+    {"name": "ثلاجات", "url": "https://link.amazon/B0fxlImv0", "min_discount": 20},
     {"name": "غسالات", "url": "https://link.amazon/B0hXSBX0G", "min_discount": 20},
     {"name": "مكبرات صوت", "url": "https://link.amazon/B03CdZCDW", "min_discount": 25},
     {"name": "موبايلات", "url": "https://link.amazon/B05uFAzc6", "min_discount": 20},
