@@ -66,19 +66,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796779487
+    "ts": 1796785869
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796779487
+    "ts": 1796785869
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796779487
+    "ts": 1796785869
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796779487
+    "ts": 1796785869
   },
   "ASIN_B08WJKLXG7": {
     "price": 40,
@@ -372,11 +372,11 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1924,
-    "sent": 2,
+    "items": 1991,
+    "sent": 7,
     "max_disc": 77,
     "session_healthy": true,
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B01M9C0P9Z": {
     "price": 120,
@@ -612,19 +612,19 @@
   },
   "ASIN_B0BHZMYKFY": {
     "price": 48.3,
-    "ts": 1796779413
+    "ts": 1796785791
   },
   "PROD_B0BHZMYKFY": {
     "price": 48.3,
-    "ts": 1796779413
+    "ts": 1796785791
   },
   "IMG_41FibgdcePL": {
     "price": 48.3,
-    "ts": 1796779413
+    "ts": 1796785791
   },
   "TITLE_corona chocolate milk large ": {
     "price": 48.3,
-    "ts": 1796779413
+    "ts": 1796785791
   },
   "TITLE_أشوكلاتة بالحليب من كورونا 5": {
     "price": 48.3,
@@ -693,5 +693,85 @@
   "TITLE_illuva skin and eyebrow peel": {
     "price": 46.7,
     "ts": 1796777180
+  },
+  "ASIN_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1796785871
+  },
+  "PROD_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1796785871
+  },
+  "IMG_41bod31xTzL": {
+    "price": 28.2,
+    "ts": 1796785871
+  },
+  "TITLE_norica ground cumin powder": {
+    "price": 28.2,
+    "ts": 1796785871
+  },
+  "ASIN_B0114E0CJ4": {
+    "price": 47.24,
+    "ts": 1796785954
+  },
+  "PROD_B0114E0CJ4": {
+    "price": 47.24,
+    "ts": 1796785954
+  },
+  "IMG_31bwfI91BXL": {
+    "price": 47.24,
+    "ts": 1796785954
+  },
+  "TITLE_bobana whitening milk mask w": {
+    "price": 47.24,
+    "ts": 1796785954
+  },
+  "ASIN_B0D873C5HR": {
+    "price": 182.7,
+    "ts": 1796785955
+  },
+  "PROD_B0D873C5HR": {
+    "price": 182.7,
+    "ts": 1796785955
+  },
+  "IMG_317oGJie8ML": {
+    "price": 182.7,
+    "ts": 1796785955
+  },
+  "TITLE_dermacy labs hydrating foami": {
+    "price": 182.7,
+    "ts": 1796785955
+  },
+  "ASIN_B0CKTS4YB1": {
+    "price": 49.08,
+    "ts": 1796785957
+  },
+  "PROD_B0CKTS4YB1": {
+    "price": 49.08,
+    "ts": 1796785957
+  },
+  "IMG_31w1NQSBApL": {
+    "price": 49.08,
+    "ts": 1796785957
+  },
+  "TITLE_easy care hand soap tropical": {
+    "price": 49.08,
+    "ts": 1796785957
+  },
+  "ASIN_B007BFB27W": {
+    "price": 47.24,
+    "ts": 1796786084
+  },
+  "PROD_B007BFB27W": {
+    "price": 47.24,
+    "ts": 1796786084
+  },
+  "IMG_51sFl7baSnL": {
+    "price": 47.24,
+    "ts": 1796786084
+  },
+  "TITLE_كيس حلوى جيلي جولد بير من ها": {
+    "price": 47.24,
+    "ts": 1796786084
   }
 }
