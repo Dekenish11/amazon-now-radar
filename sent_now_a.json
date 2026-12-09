@@ -383,5 +383,37 @@
   "TITLE_bobana bobana shea butter mu": {
     "price": 50.91,
     "ts": 1796824996
+  },
+  "ASIN_B0H2JC6MK1": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "PROD_B0H2JC6MK1": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "IMG_41ejyLfOMEL": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "TITLE_gorilla ultimate energy drin": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "ASIN_B093G5FLP8": {
+    "price": 25,
+    "ts": 1796825094
+  },
+  "PROD_B093G5FLP8": {
+    "price": 25,
+    "ts": 1796825094
+  },
+  "IMG_41NmtS2Sl7L": {
+    "price": 25,
+    "ts": 1796825094
+  },
+  "TITLE_dobella basil seed drink": {
+    "price": 25,
+    "ts": 1796825094
   }
 }
