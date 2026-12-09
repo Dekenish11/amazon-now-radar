@@ -49,15 +49,15 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796794422
+    "ts": 1796824926
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796794422
+    "ts": 1796824926
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796794422
+    "ts": 1796824926
   },
   "TITLE_فلاينج جووز سريراتشا شيلى صو": {
     "price": 392.25,
@@ -305,16 +305,16 @@
   },
   "__LAST_STATS__": {
     "group": "a",
-    "cats_done": 0,
+    "cats_done": 17,
     "cats_total": 17,
-    "items": 0,
-    "sent": 0,
-    "max_disc": 0,
-    "session_healthy": false,
-    "run_id": "48314273546",
-    "stats_written_at": 1796823481,
+    "items": 1866,
+    "sent": 5,
+    "max_disc": 72,
+    "session_healthy": true,
+    "run_id": "48317955204",
+    "stats_written_at": 1796825294,
     "stats_source": "bot",
-    "area": "مدينة نصر"
+    "area": "الجيزة"
   },
   "ASIN_B0114E6PQI": {
     "price": 31.48,
@@ -332,10 +332,9 @@
     "price": 31.48,
     "ts": 1796794497
   },
-  "__COOKIE_ALERT_TS__": 1796803694,
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796800311
+    "ts": 1796824926
   },
   "ASIN_B0GHZTPDL7": {
     "price": 301.35,
@@ -352,5 +351,69 @@
   "TITLE_dermacy labs overnight azela": {
     "price": 301.35,
     "ts": 1796800375
+  },
+  "ASIN_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796824917
+  },
+  "PROD_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1796824917
+  },
+  "IMG_41BcneErDGL": {
+    "price": 31,
+    "ts": 1796824917
+  },
+  "TITLE_mafa carrot 1 kg": {
+    "price": 31,
+    "ts": 1796824917
+  },
+  "ASIN_B0114C3GDA": {
+    "price": 50.91,
+    "ts": 1796824996
+  },
+  "PROD_B0114C3GDA": {
+    "price": 50.91,
+    "ts": 1796824996
+  },
+  "IMG_31PR0CxGe0L": {
+    "price": 50.91,
+    "ts": 1796824996
+  },
+  "TITLE_bobana bobana shea butter mu": {
+    "price": 50.91,
+    "ts": 1796824996
+  },
+  "ASIN_B0H2JC6MK1": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "PROD_B0H2JC6MK1": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "IMG_41ejyLfOMEL": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "TITLE_gorilla ultimate energy drin": {
+    "price": 40,
+    "ts": 1796825088
+  },
+  "ASIN_B093G5FLP8": {
+    "price": 25,
+    "ts": 1796825094
+  },
+  "PROD_B093G5FLP8": {
+    "price": 25,
+    "ts": 1796825094
+  },
+  "IMG_41NmtS2Sl7L": {
+    "price": 25,
+    "ts": 1796825094
+  },
+  "TITLE_dobella basil seed drink": {
+    "price": 25,
+    "ts": 1796825094
   }
 }
