@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "ASIN_B09H6LZR7Y": {
     "price": 20.85,
     "ts": 1796792408
@@ -414,19 +415,19 @@
   },
   "ASIN_B0HMNTB4PS": {
     "price": 35.5,
-    "ts": 1796850793
+    "ts": 1796851571
   },
   "PROD_B0HMNTB4PS": {
     "price": 35.5,
-    "ts": 1796850793
+    "ts": 1796851571
   },
   "IMG_3194pb6HWNL": {
     "price": 35.5,
-    "ts": 1796850793
+    "ts": 1796851571
   },
   "TITLE_valley greens cherry tomato ": {
     "price": 35.5,
-    "ts": 1796850793
+    "ts": 1796851571
   },
   "ASIN_B0G64H131Y": {
     "price": 20.95,
@@ -475,5 +476,21 @@
   "TITLE_maxell magic tablets for dis": {
     "price": 168,
     "ts": 1796850860
+  },
+  "ASIN_B0G3TVP9DK": {
+    "price": 60.2,
+    "ts": 1796851573
+  },
+  "PROD_B0G3TVP9DK": {
+    "price": 60.2,
+    "ts": 1796851573
+  },
+  "IMG_31MXcU8l01L": {
+    "price": 60.2,
+    "ts": 1796851573
+  },
+  "TITLE_fresh pick cantalope": {
+    "price": 60.2,
+    "ts": 1796851573
   }
 }
