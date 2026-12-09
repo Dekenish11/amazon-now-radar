@@ -431,5 +431,37 @@
   "TITLE_maybelline new york fit me m": {
     "price": 393.7,
     "ts": 1796829185
+  },
+  "ASIN_B0985CT961": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "PROD_B0985CT961": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "IMG_3114A1yMh8L": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "TITLE_wonka stokvis tapes double f": {
+    "price": 20.52,
+    "ts": 1796829353
+  },
+  "ASIN_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "PROD_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "IMG_21uDktqZTTL": {
+    "price": 28.08,
+    "ts": 1796829357
+  },
+  "TITLE_m g 13277 gel white pen 1 co": {
+    "price": 28.08,
+    "ts": 1796829357
   }
 }
