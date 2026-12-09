@@ -116,6 +116,10 @@ jobs:
       - run: pip install -q requests
       - name: Cairo round summary
         env:
+          # Loads sitecustomize so this step's Telegram sends print a
+          # flushed tg-send line; without it the summary sends are
+          # invisible in the log.
+          PYTHONPATH: ${{ github.workspace }}
           NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
           NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
           RUN_ID: ${{ github.run_id }}
