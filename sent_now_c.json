@@ -379,5 +379,21 @@
   "TITLE_mafaza argentinain chicken s": {
     "price": 214.9,
     "ts": 1796838100
+  },
+  "ASIN_B0G644KLD3": {
+    "price": 45.5,
+    "ts": 1796838231
+  },
+  "PROD_B0G644KLD3": {
+    "price": 45.5,
+    "ts": 1796838231
+  },
+  "IMG_31jF4UvvNBL": {
+    "price": 45.5,
+    "ts": 1796838231
+  },
+  "TITLE_fresh source red apple": {
+    "price": 45.5,
+    "ts": 1796838231
   }
 }
