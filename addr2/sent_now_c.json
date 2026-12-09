@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2220,
-    "sent": 2,
+    "items": 2237,
+    "sent": 1,
     "max_disc": 62,
     "session_healthy": true,
-    "run_id": "48415365602",
-    "stats_written_at": 1796854360,
+    "run_id": "48420865836",
+    "stats_written_at": 1796856102,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -398,19 +398,19 @@
   },
   "ASIN_B0HMNTB4PS": {
     "price": 35.5,
-    "ts": 1796854001
+    "ts": 1796855751
   },
   "PROD_B0HMNTB4PS": {
     "price": 35.5,
-    "ts": 1796854001
+    "ts": 1796855751
   },
   "IMG_3194pb6HWNL": {
     "price": 35.5,
-    "ts": 1796854001
+    "ts": 1796855751
   },
   "TITLE_valley greens cherry tomato ": {
     "price": 35.5,
-    "ts": 1796854001
+    "ts": 1796855751
   },
   "ASIN_B0FWCVGVCP": {
     "price": 75.95,

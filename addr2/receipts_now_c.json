@@ -1,69 +1,37 @@
 {
- "ts": 1796854360,
+ "ts": 1796856102,
  "receipts": [
   {
-   "ts": 1796853820,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: المربى والعسل والسبريد (Jams, Honey & Spreads)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
-   "photo": true,
-   "message_id": 17070
-  },
-  {
-   "ts": 1796853821,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: المربى والعسل والسبريد (Jams, Honey & Spreads)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
-   "photo": true,
-   "message_id": 17072
-  },
-  {
-   "ts": 1796853821,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: المربى والعسل والسبريد (Jams, Honey & Spreads)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
-   "photo": true,
-   "message_id": 17074
-  },
-  {
-   "ts": 1796853822,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: المربى والعسل والسبريد (Jams, Honey & Spreads)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
-   "photo": true,
-   "message_id": 471
-  },
-  {
-   "ts": 1796853999,
+   "ts": 1796855750,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Cherry Tomato 250g\n💰 35.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
    "photo": true,
-   "message_id": 17082
+   "message_id": 17124
   },
   {
-   "ts": 1796854000,
+   "ts": 1796855750,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Cherry Tomato 250g\n💰 35.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
    "photo": true,
-   "message_id": 17084
+   "message_id": 17125
   },
   {
-   "ts": 1796854000,
+   "ts": 1796855751,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Cherry Tomato 250g\n💰 35.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
    "photo": true,
-   "message_id": 17086
+   "message_id": 17126
   },
   {
-   "ts": 1796854001,
+   "ts": 1796855751,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Cherry Tomato 250g\n💰 35.5 جنيه بدل 94\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTB4PS",
    "photo": true,
-   "message_id": 475
+   "message_id": 485
   }
  ]
 }
