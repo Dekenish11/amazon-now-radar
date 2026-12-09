@@ -8,6 +8,9 @@ name: amazon-now-giza-radar
 # His script is untouched: it runs from addr3/ so its "already sent" state
 # lives in addr3/sent_now_<group>.json and never mixes with the other runs.
 #
+# GIZA JAR SECRET: AMAZON_COOKIES_GIZA. The Nasr jar stays in
+# AMAZON_COOKIES_NASR, untouched, as the fallback if this session dies.
+#
 # DISPATCHED BY CRON-JOB.ORG, LIKE THE OTHER FOUR. This workflow ran on
 # GitHub's own scheduler for a while only because the cron-job.org job needs a
 # GitHub token in a request header and there was none yet. There is one now, so
@@ -32,7 +35,7 @@ concurrency:
 env:
   NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
   NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
-  AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES_NASR }}
+  AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES_GIZA }}
   MIN_DISCOUNT_PERCENT: "35"
   REPEAT_HIGH_DISCOUNT_MIN: "60"
   MAX_RUN_SECONDS: "1140"
@@ -87,7 +90,7 @@ jobs:
           [ "$ok" = 1 ] || exit 1
       - name: Cookie shape (counts and domains only, never values)
         env:
-          AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES_NASR }}
+          AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES_GIZA }}
         run: |
           python - <<'PY'
           import json, os
