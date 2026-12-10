@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "ASIN_B08X49S1Z6": {
     "price": 28,
     "ts": 1796792441
@@ -595,5 +596,21 @@
   "TITLE_مزيج حواوشي كنور عبوة واحدة": {
     "price": 15.75,
     "ts": 1796917648
+  },
+  "ASIN_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796927176
+  },
+  "PROD_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796927176
+  },
+  "IMG_41iSLxMeJGL": {
+    "price": 18.71,
+    "ts": 1796927176
+  },
+  "TITLE_corona dark chocolate bar": {
+    "price": 18.71,
+    "ts": 1796927176
   }
 }
