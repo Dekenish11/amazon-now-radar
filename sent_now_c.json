@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "ASIN_B09H6LZR7Y": {
     "price": 20.85,
     "ts": 1796792408
@@ -179,14 +180,14 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2351,
+    "items": 2267,
     "sent": 0,
-    "max_disc": 57,
+    "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48588644912",
-    "stats_written_at": 1796919552,
+    "run_id": "48591396804",
+    "stats_written_at": 1796920361,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNLJ54Q": {
     "price": 37,
@@ -542,18 +543,18 @@
   },
   "ASIN_B0B42NRDM2": {
     "price": 299.05,
-    "ts": 1796921269
+    "ts": 1796921404
   },
   "PROD_B0B42NRDM2": {
     "price": 299.05,
-    "ts": 1796921269
+    "ts": 1796921404
   },
   "IMG_41Q57pYxdmL": {
     "price": 299.05,
-    "ts": 1796921269
+    "ts": 1796921404
   },
   "TITLE_hero baby 2 nutradefense plu": {
     "price": 299.05,
-    "ts": 1796921269
+    "ts": 1796921404
   }
 }
