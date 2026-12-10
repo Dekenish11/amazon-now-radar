@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2288,
+    "items": 2287,
     "sent": 0,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48661221517",
-    "stats_written_at": 1796941959,
+    "run_id": "48657576420",
+    "stats_written_at": 1796940756,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNCDK5Y": {
     "price": 45,
@@ -588,5 +587,21 @@
   "TITLE_valley greens yellow bell pe": {
     "price": 30.25,
     "ts": 1796938587
+  },
+  "ASIN_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796942360
+  },
+  "PROD_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796942360
+  },
+  "IMG_41YCpVjmXwL": {
+    "price": 155,
+    "ts": 1796942360
+  },
+  "TITLE_mafaza beef frankfurters": {
+    "price": 155,
+    "ts": 1796942360
   }
 }
