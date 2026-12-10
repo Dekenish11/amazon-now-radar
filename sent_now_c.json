@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2306,
+    "items": 2308,
     "sent": 0,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48650136416",
-    "stats_written_at": 1796938360,
+    "run_id": "48646319001",
+    "stats_written_at": 1796937225,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNCDK5Y": {
     "price": 45,
@@ -559,18 +558,34 @@
   },
   "ASIN_B08WJJNGWH": {
     "price": 92.57,
-    "ts": 1796932178
+    "ts": 1796933417
   },
   "PROD_B08WJJNGWH": {
     "price": 92.57,
-    "ts": 1796932178
+    "ts": 1796933417
   },
   "IMG_31crP8RQYrL": {
     "price": 92.57,
-    "ts": 1796932178
+    "ts": 1796933417
   },
   "TITLE_johnson s baby bath sleep ti": {
     "price": 92.57,
-    "ts": 1796932178
+    "ts": 1796933417
+  },
+  "ASIN_B0HMNR1HNS": {
+    "price": 30.25,
+    "ts": 1796938587
+  },
+  "PROD_B0HMNR1HNS": {
+    "price": 30.25,
+    "ts": 1796938587
+  },
+  "IMG_31eJSoiBdcL": {
+    "price": 30.25,
+    "ts": 1796938587
+  },
+  "TITLE_valley greens yellow bell pe": {
+    "price": 30.25,
+    "ts": 1796938587
   }
 }
