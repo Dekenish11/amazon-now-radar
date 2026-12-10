@@ -1,5 +1,4 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "ASIN_B08X49S1Z6": {
     "price": 28,
     "ts": 1796792441
@@ -50,15 +49,15 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796875488
+    "ts": 1796875863
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796875488
+    "ts": 1796875863
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796875488
+    "ts": 1796875863
   },
   "TITLE_فلاينج جووز سريراتشا شيلى صو": {
     "price": 392.25,
@@ -308,14 +307,14 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1858,
-    "sent": 1,
-    "max_disc": 72,
+    "items": 1718,
+    "sent": 3,
+    "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48468594878",
-    "stats_written_at": 1796875829,
+    "run_id": "48465723456",
+    "stats_written_at": 1796874438,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0114E6PQI": {
     "price": 31.48,
@@ -335,7 +334,7 @@
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796875488
+    "ts": 1796875863
   },
   "ASIN_B0GHZTPDL7": {
     "price": 301.35,
@@ -467,19 +466,19 @@
   },
   "ASIN_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796872572
+    "ts": 1796874399
   },
   "PROD_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796872572
+    "ts": 1796874399
   },
   "IMG_51kf3JsjO1L": {
     "price": 15.75,
-    "ts": 1796872572
+    "ts": 1796874399
   },
   "TITLE_knorr hawawshi mix": {
     "price": 15.75,
-    "ts": 1796872572
+    "ts": 1796874399
   },
   "ASIN_B0G3VN22VP": {
     "price": 26.5,
@@ -547,19 +546,19 @@
   },
   "ASIN_B0CM1DHQMY": {
     "price": 55,
-    "ts": 1796873955
+    "ts": 1796875751
   },
   "PROD_B0CM1DHQMY": {
     "price": 55,
-    "ts": 1796873955
+    "ts": 1796875751
   },
   "IMG_41GTn-KuB5L": {
     "price": 55,
-    "ts": 1796873955
+    "ts": 1796875751
   },
   "TITLE_classic cookies": {
     "price": 55,
-    "ts": 1796873955
+    "ts": 1796875751
   },
   "ASIN_B00GVKGBLU": {
     "price": 39.38,
