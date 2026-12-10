@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1798,
-    "sent": 0,
+    "items": 1790,
+    "sent": 1,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48622884259",
-    "stats_written_at": 1796929828,
+    "run_id": "48628845960",
+    "stats_written_at": 1796931614,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -203,5 +203,21 @@
   "TITLE_armaf club de nuit intense m": {
     "price": 1432.8,
     "ts": 1796907965
+  },
+  "ASIN_B0976Z2D1G": {
+    "price": 345.45,
+    "ts": 1796931121
+  },
+  "PROD_B0976Z2D1G": {
+    "price": 345.45,
+    "ts": 1796931121
+  },
+  "IMG_51F9AUOrXIL": {
+    "price": 345.45,
+    "ts": 1796931121
+  },
+  "TITLE_pampers premium extra care t": {
+    "price": 345.45,
+    "ts": 1796931121
   }
 }
