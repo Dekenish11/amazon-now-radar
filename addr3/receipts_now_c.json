@@ -1,37 +1,37 @@
 {
- "ts": 1796923221,
+ "ts": 1796925129,
  "receipts": [
   {
-   "ts": 1796922837,
+   "ts": 1796924750,
    "status": 200,
    "chat": "387",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Agrovate Cherry Tomatoes\n💰 66.25 جنيه بدل 104.95\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
    "photo": true,
-   "message_id": 18140
+   "message_id": 18167
   },
   {
-   "ts": 1796922838,
+   "ts": 1796924750,
    "status": 200,
    "chat": "762",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Agrovate Cherry Tomatoes\n💰 66.25 جنيه بدل 104.95\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
    "photo": true,
-   "message_id": 18141
+   "message_id": 18168
   },
   {
-   "ts": 1796922843,
+   "ts": 1796924751,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
-   "photo": false,
-   "message_id": 18142
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Agrovate Cherry Tomatoes\n💰 66.25 جنيه بدل 104.95\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
+   "photo": true,
+   "message_id": 18169
   },
   {
-   "ts": 1796922844,
+   "ts": 1796924751,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Agrovate Cherry Tomatoes\n💰 66.25 جنيه بدل 104.95\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
    "photo": true,
-   "message_id": 693
+   "message_id": 699
   }
  ]
 }

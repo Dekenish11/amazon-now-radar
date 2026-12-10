@@ -183,8 +183,8 @@
     "sent": 1,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "48600913826",
-    "stats_written_at": 1796923221,
+    "run_id": "48606339014",
+    "stats_written_at": 1796925129,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -571,5 +571,21 @@
   "TITLE_fresh pick iceberg lettuce": {
     "price": 15,
     "ts": 1796922844
+  },
+  "ASIN_B0FWCTW563": {
+    "price": 66.25,
+    "ts": 1796924751
+  },
+  "PROD_B0FWCTW563": {
+    "price": 66.25,
+    "ts": 1796924751
+  },
+  "IMG_21jzAN5EBLL": {
+    "price": 66.25,
+    "ts": 1796924751
+  },
+  "TITLE_agrovate cherry tomatoes": {
+    "price": 66.25,
+    "ts": 1796924751
   }
 }
