@@ -1,4 +1,37 @@
 {
- "ts": 1796881328,
- "receipts": []
+ "ts": 1796883178,
+ "receipts": [
+  {
+   "ts": 1796882522,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Portal Elegant Glass Cup for Serving Juices and Iced Coffee Made of Premium Thermal Glass Material\n💰 55.51 جنيه بدل 121.42\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DKD7LK7S",
+   "photo": true,
+   "message_id": 17549
+  },
+  {
+   "ts": 1796882523,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Portal Elegant Glass Cup for Serving Juices and Iced Coffee Made of Premium Thermal Glass Material\n💰 55.51 جنيه بدل 121.42\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DKD7LK7S",
+   "photo": true,
+   "message_id": 17550
+  },
+  {
+   "ts": 1796882523,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Portal Elegant Glass Cup for Serving Juices and Iced Coffee Made of Premium Thermal Glass Material\n💰 55.51 جنيه بدل 121.42\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DKD7LK7S",
+   "photo": true,
+   "message_id": 17551
+  },
+  {
+   "ts": 1796882523,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Portal Elegant Glass Cup for Serving Juices and Iced Coffee Made of Premium Thermal Glass Material\n💰 55.51 جنيه بدل 121.42\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DKD7LK7S",
+   "photo": true,
+   "message_id": 575
+  }
+ ]
 }
