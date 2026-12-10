@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2319,
-    "sent": 1,
+    "items": 2313,
+    "sent": 0,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48626849507",
-    "stats_written_at": 1796931150,
+    "run_id": "48622884259",
+    "stats_written_at": 1796929975,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNCDK5Y": {
     "price": 45,
@@ -527,34 +526,34 @@
   },
   "ASIN_B0FWCTW563": {
     "price": 66.25,
-    "ts": 1796925993
+    "ts": 1796925984
   },
   "PROD_B0FWCTW563": {
     "price": 66.25,
-    "ts": 1796925993
+    "ts": 1796925984
   },
   "IMG_21jzAN5EBLL": {
     "price": 66.25,
-    "ts": 1796925993
+    "ts": 1796925984
   },
   "TITLE_agrovate cherry tomatoes": {
     "price": 66.25,
-    "ts": 1796925993
+    "ts": 1796925984
   },
-  "ASIN_B0BF5DWYFD": {
-    "price": 329.7,
-    "ts": 1796930511
+  "ASIN_B0976Z2D1G": {
+    "price": 345.45,
+    "ts": 1796931137
   },
-  "PROD_B0BF5DWYFD": {
-    "price": 329.7,
-    "ts": 1796930511
+  "PROD_B0976Z2D1G": {
+    "price": 345.45,
+    "ts": 1796931137
   },
-  "IMG_51F843xjGYL": {
-    "price": 329.7,
-    "ts": 1796930511
+  "IMG_51F9AUOrXIL": {
+    "price": 345.45,
+    "ts": 1796931137
   },
   "TITLE_pampers premium extra care t": {
-    "price": 329.7,
-    "ts": 1796930511
+    "price": 345.45,
+    "ts": 1796931137
   }
 }
