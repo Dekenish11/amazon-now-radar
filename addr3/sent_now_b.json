@@ -147,12 +147,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1596,
-    "sent": 0,
+    "items": 1694,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48441306196",
-    "stats_written_at": 1796863612,
+    "run_id": "48445666817",
+    "stats_written_at": 1796865423,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -187,5 +187,21 @@
   "TITLE_nestle sweetened condensed m": {
     "price": 119.69,
     "ts": 1796858171
+  },
+  "ASIN_B0G1ZGGVNW": {
+    "price": 82.5,
+    "ts": 1796864950
+  },
+  "PROD_B0G1ZGGVNW": {
+    "price": 82.5,
+    "ts": 1796864950
+  },
+  "IMG_31euPQrgKcL": {
+    "price": 82.5,
+    "ts": 1796864950
+  },
+  "TITLE_pico black seed honey": {
+    "price": 82.5,
+    "ts": 1796864950
   }
 }

@@ -1,4 +1,37 @@
 {
- "ts": 1796863612,
- "receipts": []
+ "ts": 1796865423,
+ "receipts": [
+  {
+   "ts": 1796864949,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
+   "photo": true,
+   "message_id": 17277
+  },
+  {
+   "ts": 1796864949,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
+   "photo": true,
+   "message_id": 17278
+  },
+  {
+   "ts": 1796864950,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
+   "photo": true,
+   "message_id": 17279
+  },
+  {
+   "ts": 1796864950,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
+   "photo": true,
+   "message_id": 519
+  }
+ ]
 }
