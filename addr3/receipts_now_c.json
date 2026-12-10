@@ -1,37 +1,37 @@
 {
- "ts": 1796921421,
+ "ts": 1796923221,
  "receipts": [
   {
-   "ts": 1796921267,
+   "ts": 1796922837,
    "status": 200,
    "chat": "387",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Hero Baby 2 Nutradefense Plus\n💰 299.05 جنيه بدل 473\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0B42NRDM2",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
    "photo": true,
-   "message_id": 18113
+   "message_id": 18140
   },
   {
-   "ts": 1796921268,
+   "ts": 1796922838,
    "status": 200,
    "chat": "762",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Hero Baby 2 Nutradefense Plus\n💰 299.05 جنيه بدل 473\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0B42NRDM2",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
    "photo": true,
-   "message_id": 18114
+   "message_id": 18141
   },
   {
-   "ts": 1796921269,
+   "ts": 1796922843,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Hero Baby 2 Nutradefense Plus\n💰 299.05 جنيه بدل 473\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0B42NRDM2",
-   "photo": true,
-   "message_id": 18115
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "photo": false,
+   "message_id": 18142
   },
   {
-   "ts": 1796921269,
+   "ts": 1796922844,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Hero Baby 2 Nutradefense Plus\n💰 299.05 جنيه بدل 473\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0B42NRDM2",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
    "photo": true,
-   "message_id": 688
+   "message_id": 693
   }
  ]
 }
