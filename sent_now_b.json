@@ -236,5 +236,21 @@
   "TITLE_armaf club de nuit intense m": {
     "price": 1432.8,
     "ts": 1796908385
+  },
+  "ASIN_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796927095
+  },
+  "PROD_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796927095
+  },
+  "IMG_41iSLxMeJGL": {
+    "price": 18.71,
+    "ts": 1796927095
+  },
+  "TITLE_corona dark chocolate bar": {
+    "price": 18.71,
+    "ts": 1796927095
   }
 }
