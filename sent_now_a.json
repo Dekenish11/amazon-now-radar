@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1870,
-    "sent": 1,
+    "items": 1866,
+    "sent": 2,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48487841444",
-    "stats_written_at": 1796884856,
+    "run_id": "48489191875",
+    "stats_written_at": 1796885441,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B08X49S1Z6": {
     "price": 28,
@@ -46,19 +47,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796884500
+    "ts": 1796886280
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796884500
+    "ts": 1796886280
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796884500
+    "ts": 1796886280
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796884500
+    "ts": 1796886280
   },
   "ASIN_B07QZNNQZ2": {
     "price": 18.38,
@@ -466,18 +467,18 @@
   },
   "ASIN_B0CM1DHQMY": {
     "price": 55,
-    "ts": 1796886171
+    "ts": 1796886163
   },
   "PROD_B0CM1DHQMY": {
     "price": 55,
-    "ts": 1796886171
+    "ts": 1796886163
   },
   "IMG_41GTn-KuB5L": {
     "price": 55,
-    "ts": 1796886171
+    "ts": 1796886163
   },
   "TITLE_classic cookies": {
     "price": 55,
-    "ts": 1796886171
+    "ts": 1796886163
   }
 }
