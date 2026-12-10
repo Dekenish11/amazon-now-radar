@@ -1,69 +1,101 @@
 {
- "ts": 1796926653,
+ "ts": 1796928498,
  "receipts": [
   {
-   "ts": 1796926297,
+   "ts": 1796928048,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
+   "photo": true,
+   "message_id": 18224
+  },
+  {
+   "ts": 1796928049,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
+   "photo": true,
+   "message_id": 18225
+  },
+  {
+   "ts": 1796928049,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
+   "photo": true,
+   "message_id": 18226
+  },
+  {
+   "ts": 1796928050,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
+   "photo": true,
+   "message_id": 712
+  },
+  {
+   "ts": 1796928120,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18194
+   "message_id": 18230
   },
   {
-   "ts": 1796926298,
+   "ts": 1796928120,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18195
+   "message_id": 18231
   },
   {
-   "ts": 1796926298,
+   "ts": 1796928121,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18196
+   "message_id": 18232
   },
   {
-   "ts": 1796926299,
+   "ts": 1796928121,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 706
+   "message_id": 714
   },
   {
-   "ts": 1796926611,
+   "ts": 1796928455,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 18203
+   "message_id": 18239
   },
   {
-   "ts": 1796926611,
+   "ts": 1796928455,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 18204
+   "message_id": 18240
   },
   {
-   "ts": 1796926612,
+   "ts": 1796928456,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 18205
+   "message_id": 18241
   },
   {
-   "ts": 1796926612,
+   "ts": 1796928456,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 707
+   "message_id": 716
   }
  ]
 }
