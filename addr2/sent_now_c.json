@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2282,
-    "sent": 0,
+    "items": 2293,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48448890472",
-    "stats_written_at": 1796866954,
+    "run_id": "48452934205",
+    "stats_written_at": 1796868725,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -443,5 +443,21 @@
   "TITLE_pico black seed honey": {
     "price": 82.5,
     "ts": 1796853822
+  },
+  "ASIN_B08WJJFYT6": {
+    "price": 168,
+    "ts": 1796868438
+  },
+  "PROD_B08WJJFYT6": {
+    "price": 168,
+    "ts": 1796868438
+  },
+  "IMG_41SEowUuWHL": {
+    "price": 168,
+    "ts": 1796868438
+  },
+  "TITLE_maxell magic tablets for dis": {
+    "price": 168,
+    "ts": 1796868438
   }
 }

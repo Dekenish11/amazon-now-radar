@@ -1,4 +1,37 @@
 {
- "ts": 1796866954,
- "receipts": []
+ "ts": 1796868725,
+ "receipts": [
+  {
+   "ts": 1796868437,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maxell Magic Tablets For Dishwasher Cleaners - 15 Tabs\n💰 168 جنيه بدل 268\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJJFYT6",
+   "photo": true,
+   "message_id": 17336
+  },
+  {
+   "ts": 1796868437,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maxell Magic Tablets For Dishwasher Cleaners - 15 Tabs\n💰 168 جنيه بدل 268\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJJFYT6",
+   "photo": true,
+   "message_id": 17337
+  },
+  {
+   "ts": 1796868438,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maxell Magic Tablets For Dishwasher Cleaners - 15 Tabs\n💰 168 جنيه بدل 268\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJJFYT6",
+   "photo": true,
+   "message_id": 17338
+  },
+  {
+   "ts": 1796868438,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maxell Magic Tablets For Dishwasher Cleaners - 15 Tabs\n💰 168 جنيه بدل 268\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJJFYT6",
+   "photo": true,
+   "message_id": 532
+  }
+ ]
 }
