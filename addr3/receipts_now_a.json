@@ -1,101 +1,133 @@
 {
- "ts": 1796863608,
+ "ts": 1796865437,
  "receipts": [
   {
-   "ts": 1796863157,
+   "ts": 1796864952,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Classic Cookies\n💰 55 جنيه بدل 150\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CM1DHQMY",
    "photo": true,
-   "message_id": 17250
+   "message_id": 17280
   },
   {
-   "ts": 1796863157,
+   "ts": 1796864952,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Classic Cookies\n💰 55 جنيه بدل 150\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CM1DHQMY",
    "photo": true,
-   "message_id": 17251
+   "message_id": 17281
   },
   {
-   "ts": 1796863158,
+   "ts": 1796864953,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Classic Cookies\n💰 55 جنيه بدل 150\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CM1DHQMY",
    "photo": true,
-   "message_id": 17252
+   "message_id": 17282
   },
   {
-   "ts": 1796863158,
+   "ts": 1796864953,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Classic Cookies\n💰 55 جنيه بدل 150\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CM1DHQMY",
    "photo": true,
-   "message_id": 513
+   "message_id": 520
   },
   {
-   "ts": 1796863262,
+   "ts": 1796865065,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17253
+   "message_id": 17283
   },
   {
-   "ts": 1796863262,
+   "ts": 1796865065,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17254
+   "message_id": 17284
   },
   {
-   "ts": 1796863263,
+   "ts": 1796865066,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17255
+   "message_id": 17285
   },
   {
-   "ts": 1796863263,
+   "ts": 1796865066,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 514
+   "message_id": 521
   },
   {
-   "ts": 1796863567,
+   "ts": 1796865139,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Eva Foot Powder Deodorant With Aloe Vera 50 Gm\n💰 39.38 جنيه بدل 67.45\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B00GVKGBLU",
+   "photo": true,
+   "message_id": 17286
+  },
+  {
+   "ts": 1796865139,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Eva Foot Powder Deodorant With Aloe Vera 50 Gm\n💰 39.38 جنيه بدل 67.45\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B00GVKGBLU",
+   "photo": true,
+   "message_id": 17287
+  },
+  {
+   "ts": 1796865139,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Eva Foot Powder Deodorant With Aloe Vera 50 Gm\n💰 39.38 جنيه بدل 67.45\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B00GVKGBLU",
+   "photo": true,
+   "message_id": 17288
+  },
+  {
+   "ts": 1796865140,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Eva Foot Powder Deodorant With Aloe Vera 50 Gm\n💰 39.38 جنيه بدل 67.45\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B00GVKGBLU",
+   "photo": true,
+   "message_id": 522
+  },
+  {
+   "ts": 1796865395,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17262
+   "message_id": 17294
   },
   {
-   "ts": 1796863568,
+   "ts": 1796865396,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17263
+   "message_id": 17295
   },
   {
-   "ts": 1796863568,
+   "ts": 1796865396,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17264
+   "message_id": 17296
   },
   {
-   "ts": 1796863569,
+   "ts": 1796865396,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 516
+   "message_id": 523
   }
  ]
 }
