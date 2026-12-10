@@ -1,69 +1,101 @@
 {
- "ts": 1796897908,
+ "ts": 1796899681,
  "receipts": [
   {
-   "ts": 1796897534,
+   "ts": 1796899314,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17759
+   "message_id": 17786
   },
   {
-   "ts": 1796897534,
+   "ts": 1796899314,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17760
+   "message_id": 17787
   },
   {
-   "ts": 1796897535,
+   "ts": 1796899315,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17761
+   "message_id": 17788
   },
   {
-   "ts": 1796897535,
+   "ts": 1796899315,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 617
+   "message_id": 622
   },
   {
-   "ts": 1796897866,
+   "ts": 1796899383,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maybelline New York Fit Me Concealer - Light 10\n💰 315 جنيه بدل 500\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0046VJTX8",
+   "photo": true,
+   "message_id": 17789
+  },
+  {
+   "ts": 1796899384,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maybelline New York Fit Me Concealer - Light 10\n💰 315 جنيه بدل 500\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0046VJTX8",
+   "photo": true,
+   "message_id": 17790
+  },
+  {
+   "ts": 1796899384,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maybelline New York Fit Me Concealer - Light 10\n💰 315 جنيه بدل 500\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0046VJTX8",
+   "photo": true,
+   "message_id": 17791
+  },
+  {
+   "ts": 1796899385,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maybelline New York Fit Me Concealer - Light 10\n💰 315 جنيه بدل 500\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0046VJTX8",
+   "photo": true,
+   "message_id": 623
+  },
+  {
+   "ts": 1796899640,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17768
+   "message_id": 17798
   },
   {
-   "ts": 1796897867,
+   "ts": 1796899641,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17769
+   "message_id": 17799
   },
   {
-   "ts": 1796897867,
+   "ts": 1796899641,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 17770
+   "message_id": 17800
   },
   {
-   "ts": 1796897868,
+   "ts": 1796899642,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 618
+   "message_id": 625
   }
  ]
 }
