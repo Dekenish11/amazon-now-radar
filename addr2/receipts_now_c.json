@@ -1,4 +1,37 @@
 {
- "ts": 1796919174,
- "receipts": []
+ "ts": 1796920933,
+ "receipts": [
+  {
+   "ts": 1796920780,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Hero Baby 2 Nutradefense Plus\n💰 299.05 جنيه بدل 473\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0B42NRDM2",
+   "photo": true,
+   "message_id": 18098
+  },
+  {
+   "ts": 1796920781,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Hero Baby 2 Nutradefense Plus\n💰 299.05 جنيه بدل 473\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0B42NRDM2",
+   "photo": true,
+   "message_id": 18099
+  },
+  {
+   "ts": 1796920781,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Hero Baby 2 Nutradefense Plus\n💰 299.05 جنيه بدل 473\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0B42NRDM2",
+   "photo": true,
+   "message_id": 18100
+  },
+  {
+   "ts": 1796920781,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Hero Baby 2 Nutradefense Plus\n💰 299.05 جنيه بدل 473\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0B42NRDM2",
+   "photo": true,
+   "message_id": 684
+  }
+ ]
 }
