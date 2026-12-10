@@ -1,4 +1,37 @@
 {
- "ts": 1796902967,
- "receipts": []
+ "ts": 1796904733,
+ "receipts": [
+  {
+   "ts": 1796904579,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Digest Formula Milk - From Birth to 12 Months, 400 gm\n💰 325.28 جنيه بدل 535\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08DM72D3B",
+   "photo": true,
+   "message_id": 17861
+  },
+  {
+   "ts": 1796904580,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Digest Formula Milk - From Birth to 12 Months, 400 gm\n💰 325.28 جنيه بدل 535\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08DM72D3B",
+   "photo": true,
+   "message_id": 17862
+  },
+  {
+   "ts": 1796904580,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Digest Formula Milk - From Birth to 12 Months, 400 gm\n💰 325.28 جنيه بدل 535\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08DM72D3B",
+   "photo": true,
+   "message_id": 17863
+  },
+  {
+   "ts": 1796904581,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Digest Formula Milk - From Birth to 12 Months, 400 gm\n💰 325.28 جنيه بدل 535\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08DM72D3B",
+   "photo": true,
+   "message_id": 637
+  }
+ ]
 }

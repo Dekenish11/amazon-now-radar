@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2289,
-    "sent": 0,
+    "items": 2281,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48535995951",
-    "stats_written_at": 1796902967,
+    "run_id": "48541022636",
+    "stats_written_at": 1796904733,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -475,5 +475,21 @@
   "TITLE_portal elegant glass cup for": {
     "price": 55.51,
     "ts": 1796882523
+  },
+  "ASIN_B08DM72D3B": {
+    "price": 325.28,
+    "ts": 1796904581
+  },
+  "PROD_B08DM72D3B": {
+    "price": 325.28,
+    "ts": 1796904581
+  },
+  "IMG_41U05KvOUuL": {
+    "price": 325.28,
+    "ts": 1796904581
+  },
+  "TITLE_hero baby digest formula mil": {
+    "price": 325.28,
+    "ts": 1796904581
   }
 }
