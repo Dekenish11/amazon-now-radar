@@ -1,69 +1,69 @@
 {
- "ts": 1796919490,
+ "ts": 1796921251,
  "receipts": [
   {
-   "ts": 1796919120,
+   "ts": 1796920899,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
-   "photo": false,
-   "message_id": 18074
+   "photo": true,
+   "message_id": 18101
   },
   {
-   "ts": 1796919121,
+   "ts": 1796920900,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18075
+   "message_id": 18102
   },
   {
-   "ts": 1796919121,
+   "ts": 1796920900,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18076
+   "message_id": 18103
   },
   {
-   "ts": 1796919122,
+   "ts": 1796920900,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 680
+   "message_id": 685
   },
   {
-   "ts": 1796919449,
+   "ts": 1796921211,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 18083
+   "message_id": 18110
   },
   {
-   "ts": 1796919450,
+   "ts": 1796921212,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 18084
+   "message_id": 18111
   },
   {
-   "ts": 1796919450,
+   "ts": 1796921212,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 18085
+   "message_id": 18112
   },
   {
-   "ts": 1796919451,
+   "ts": 1796921213,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Hawawshi Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBQN7WN",
    "photo": true,
-   "message_id": 681
+   "message_id": 687
   }
  ]
 }
