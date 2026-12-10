@@ -1,4 +1,37 @@
 {
- "ts": 1796906425,
- "receipts": []
+ "ts": 1796908232,
+ "receipts": [
+  {
+   "ts": 1796907963,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 ARMAF CLUB DE NUIT INTENSE (M) EDT 105ML\n💰 1432.8 جنيه بدل 2240\n🏷 القسم: الصحة والعافية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00M3IFUMK",
+   "photo": true,
+   "message_id": 17921
+  },
+  {
+   "ts": 1796907964,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 ARMAF CLUB DE NUIT INTENSE (M) EDT 105ML\n💰 1432.8 جنيه بدل 2240\n🏷 القسم: الصحة والعافية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00M3IFUMK",
+   "photo": true,
+   "message_id": 17922
+  },
+  {
+   "ts": 1796907964,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 ARMAF CLUB DE NUIT INTENSE (M) EDT 105ML\n💰 1432.8 جنيه بدل 2240\n🏷 القسم: الصحة والعافية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00M3IFUMK",
+   "photo": true,
+   "message_id": 17923
+  },
+  {
+   "ts": 1796907965,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 ARMAF CLUB DE NUIT INTENSE (M) EDT 105ML\n💰 1432.8 جنيه بدل 2240\n🏷 القسم: الصحة والعافية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00M3IFUMK",
+   "photo": true,
+   "message_id": 650
+  }
+ ]
 }
