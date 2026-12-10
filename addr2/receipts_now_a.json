@@ -1,69 +1,37 @@
 {
- "ts": 1796899239,
+ "ts": 1796901052,
  "receipts": [
   {
-   "ts": 1796898884,
+   "ts": 1796900693,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17780
+   "message_id": 17807
   },
   {
-   "ts": 1796898885,
+   "ts": 1796900693,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17781
+   "message_id": 17808
   },
   {
-   "ts": 1796898885,
+   "ts": 1796900694,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 17782
+   "message_id": 17809
   },
   {
-   "ts": 1796898886,
+   "ts": 1796900695,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 620
-  },
-  {
-   "ts": 1796898952,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maybelline New York Fit Me Concealer - Light 10\n💰 315 جنيه بدل 500\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0046VJTX8",
-   "photo": true,
-   "message_id": 17783
-  },
-  {
-   "ts": 1796898953,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maybelline New York Fit Me Concealer - Light 10\n💰 315 جنيه بدل 500\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0046VJTX8",
-   "photo": true,
-   "message_id": 17784
-  },
-  {
-   "ts": 1796898953,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maybelline New York Fit Me Concealer - Light 10\n💰 315 جنيه بدل 500\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0046VJTX8",
-   "photo": true,
-   "message_id": 17785
-  },
-  {
-   "ts": 1796898954,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Maybelline New York Fit Me Concealer - Light 10\n💰 315 جنيه بدل 500\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0046VJTX8",
-   "photo": true,
-   "message_id": 621
+   "message_id": 626
   }
  ]
 }
