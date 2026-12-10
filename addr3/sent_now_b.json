@@ -147,12 +147,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1776,
-    "sent": 0,
+    "items": 1772,
+    "sent": 1,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48547431950",
-    "stats_written_at": 1796906822,
+    "run_id": "48552722179",
+    "stats_written_at": 1796908652,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -219,5 +219,21 @@
   "TITLE_waterkind electrolyte sparkl": {
     "price": 25.2,
     "ts": 1796868859
+  },
+  "ASIN_B00M3IFUMK": {
+    "price": 1432.8,
+    "ts": 1796908385
+  },
+  "PROD_B00M3IFUMK": {
+    "price": 1432.8,
+    "ts": 1796908385
+  },
+  "IMG_41pRN8Xr6GL": {
+    "price": 1432.8,
+    "ts": 1796908385
+  },
+  "TITLE_armaf club de nuit intense m": {
+    "price": 1432.8,
+    "ts": 1796908385
   }
 }
