@@ -1,37 +1,4 @@
 {
- "ts": 1796928442,
- "receipts": [
-  {
-   "ts": 1796928085,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 18227
-  },
-  {
-   "ts": 1796928086,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 18228
-  },
-  {
-   "ts": 1796928086,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 18229
-  },
-  {
-   "ts": 1796928089,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 713
-  }
- ]
+ "ts": 1796930202,
+ "receipts": []
 }
