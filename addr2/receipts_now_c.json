@@ -1,4 +1,37 @@
 {
- "ts": 1796929975,
- "receipts": []
+ "ts": 1796931777,
+ "receipts": [
+  {
+   "ts": 1796931136,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pampers premium EXTRA care Taped diapers, size 6, with Lotion with Aloe Vera, 48 baby diapers\n💰 345.45 جنيه بدل 555\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0976Z2D1G",
+   "photo": true,
+   "message_id": 18281
+  },
+  {
+   "ts": 1796931137,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pampers premium EXTRA care Taped diapers, size 6, with Lotion with Aloe Vera, 48 baby diapers\n💰 345.45 جنيه بدل 555\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0976Z2D1G",
+   "photo": true,
+   "message_id": 18282
+  },
+  {
+   "ts": 1796931137,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pampers premium EXTRA care Taped diapers, size 6, with Lotion with Aloe Vera, 48 baby diapers\n💰 345.45 جنيه بدل 555\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0976Z2D1G",
+   "photo": true,
+   "message_id": 18283
+  },
+  {
+   "ts": 1796931137,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pampers premium EXTRA care Taped diapers, size 6, with Lotion with Aloe Vera, 48 baby diapers\n💰 345.45 جنيه بدل 555\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0976Z2D1G",
+   "photo": true,
+   "message_id": 725
+  }
+ ]
 }
