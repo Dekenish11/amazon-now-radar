@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2319,
-    "sent": 1,
+    "items": 2315,
+    "sent": 0,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48628845960",
-    "stats_written_at": 1796931777,
+    "run_id": "48634731192",
+    "stats_written_at": 1796933564,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNCDK5Y": {
     "price": 45,
@@ -558,18 +559,18 @@
   },
   "ASIN_B08WJJNGWH": {
     "price": 92.57,
-    "ts": 1796933417
+    "ts": 1796932178
   },
   "PROD_B08WJJNGWH": {
     "price": 92.57,
-    "ts": 1796933417
+    "ts": 1796932178
   },
   "IMG_31crP8RQYrL": {
     "price": 92.57,
-    "ts": 1796933417
+    "ts": 1796932178
   },
   "TITLE_johnson s baby bath sleep ti": {
     "price": 92.57,
-    "ts": 1796933417
+    "ts": 1796932178
   }
 }
