@@ -540,5 +540,21 @@
   "TITLE_agrovate cherry tomatoes": {
     "price": 66.25,
     "ts": 1796925993
+  },
+  "ASIN_B0BF5DWYFD": {
+    "price": 329.7,
+    "ts": 1796930511
+  },
+  "PROD_B0BF5DWYFD": {
+    "price": 329.7,
+    "ts": 1796930511
+  },
+  "IMG_51F843xjGYL": {
+    "price": 329.7,
+    "ts": 1796930511
+  },
+  "TITLE_pampers premium extra care t": {
+    "price": 329.7,
+    "ts": 1796930511
   }
 }
