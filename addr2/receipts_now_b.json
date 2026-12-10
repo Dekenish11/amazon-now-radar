@@ -1,4 +1,37 @@
 {
- "ts": 1796866813,
- "receipts": []
+ "ts": 1796868619,
+ "receipts": [
+  {
+   "ts": 1796868458,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Waterkind Electrolyte Sparkling Drink\n💰 25.2 جنيه بدل 40\n🏷 القسم: قسم ناو (223612209031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FXH2PZ4Q",
+   "photo": true,
+   "message_id": 17339
+  },
+  {
+   "ts": 1796868459,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Waterkind Electrolyte Sparkling Drink\n💰 25.2 جنيه بدل 40\n🏷 القسم: قسم ناو (223612209031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FXH2PZ4Q",
+   "photo": true,
+   "message_id": 17340
+  },
+  {
+   "ts": 1796868459,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Waterkind Electrolyte Sparkling Drink\n💰 25.2 جنيه بدل 40\n🏷 القسم: قسم ناو (223612209031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FXH2PZ4Q",
+   "photo": true,
+   "message_id": 17341
+  },
+  {
+   "ts": 1796868459,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Waterkind Electrolyte Sparkling Drink\n💰 25.2 جنيه بدل 40\n🏷 القسم: قسم ناو (223612209031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FXH2PZ4Q",
+   "photo": true,
+   "message_id": 533
+  }
+ ]
 }

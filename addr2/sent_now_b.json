@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1797,
-    "sent": 0,
+    "items": 1812,
+    "sent": 1,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48448890472",
-    "stats_written_at": 1796866813,
+    "run_id": "48452934205",
+    "stats_written_at": 1796868619,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -171,5 +171,21 @@
   "TITLE_corona chocolate milk large ": {
     "price": 48.3,
     "ts": 1796808874
+  },
+  "ASIN_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1796868459
+  },
+  "PROD_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1796868459
+  },
+  "IMG_216OADOxwEL": {
+    "price": 25.2,
+    "ts": 1796868459
+  },
+  "TITLE_waterkind electrolyte sparkl": {
+    "price": 25.2,
+    "ts": 1796868459
   }
 }
