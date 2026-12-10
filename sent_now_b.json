@@ -252,5 +252,21 @@
   "TITLE_corona dark chocolate bar": {
     "price": 18.71,
     "ts": 1796927095
+  },
+  "ASIN_B0BF5DWYFD": {
+    "price": 329.7,
+    "ts": 1796930536
+  },
+  "PROD_B0BF5DWYFD": {
+    "price": 329.7,
+    "ts": 1796930536
+  },
+  "IMG_51F843xjGYL": {
+    "price": 329.7,
+    "ts": 1796930536
+  },
+  "TITLE_pampers premium extra care t": {
+    "price": 329.7,
+    "ts": 1796930536
   }
 }
