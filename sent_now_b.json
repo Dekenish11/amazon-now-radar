@@ -1,272 +1,223 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
-  "ASIN_B08WJJHJQH": {
-    "price": 42,
-    "ts": 1796792505
-  },
-  "PROD_B08WJJHJQH": {
-    "price": 42,
-    "ts": 1796792505
-  },
-  "IMG_31kv8qxnibL": {
-    "price": 42,
-    "ts": 1796792505
-  },
-  "TITLE_برايفت فوط قطنية طبيعية بملم": {
-    "price": 42,
-    "ts": 1796792505
-  },
-  "ASIN_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1796792507
-  },
-  "PROD_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1796792507
-  },
-  "IMG_318B51FokDL": {
-    "price": 28.5,
-    "ts": 1796792507
-  },
-  "TITLE_فرشاة اسنان للكبار انتردنت م": {
-    "price": 28.5,
-    "ts": 1796792507
-  },
-  "ASIN_B085D3QHQX": {
-    "price": 28.5,
-    "ts": 1796792510
-  },
-  "PROD_B085D3QHQX": {
-    "price": 28.5,
-    "ts": 1796792510
-  },
-  "IMG_31qJjFJ8BrL": {
-    "price": 28.5,
-    "ts": 1796792510
-  },
-  "TITLE_فرشاة فوكس بي ليفل اسنان ثنا": {
-    "price": 28.5,
-    "ts": 1796792510
-  },
-  "ASIN_B0BHZND6JK": {
-    "price": 30.32,
-    "ts": 1796792587
-  },
-  "PROD_B0BHZND6JK": {
-    "price": 30.32,
-    "ts": 1796792587
-  },
-  "IMG_41buM4EhPnL": {
-    "price": 30.32,
-    "ts": 1796792587
-  },
-  "TITLE_كورونا تشوك شوشكولاتة داكنة ": {
-    "price": 30.32,
-    "ts": 1796792587
-  },
-  "ASIN_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1796792589
-  },
-  "PROD_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1796792589
-  },
-  "IMG_4135CE8KF1S": {
-    "price": 28,
-    "ts": 1796792589
-  },
-  "TITLE_ويفر مقرمش بحشوة الكاكاو وال": {
-    "price": 28,
-    "ts": 1796792589
-  },
-  "ASIN_B08WJLGH2H": {
-    "price": 130.19,
-    "ts": 1796792592
-  },
-  "PROD_B08WJLGH2H": {
-    "price": 130.19,
-    "ts": 1796792592
-  },
-  "IMG_41cgPf827ML": {
-    "price": 130.19,
-    "ts": 1796792592
-  },
-  "TITLE_مكسرات مشكلة من ابو عوف، 90 ": {
-    "price": 130.19,
-    "ts": 1796792592
-  },
-  "ASIN_B0BBDF2GCH": {
-    "price": 70.96,
-    "ts": 1796792688
-  },
-  "PROD_B0BBDF2GCH": {
-    "price": 70.96,
-    "ts": 1796792688
-  },
-  "IMG_31bnuwO4PgL": {
-    "price": 70.96,
-    "ts": 1796792688
-  },
-  "TITLE_او دو كولونيا تويست بيريز من": {
-    "price": 70.96,
-    "ts": 1796792688
-  },
-  "ASIN_B07NDN8TWW": {
-    "price": 267.75,
-    "ts": 1796792691
-  },
-  "PROD_B07NDN8TWW": {
-    "price": 267.75,
-    "ts": 1796792691
-  },
-  "IMG_51LB5fVY8wL": {
-    "price": 267.75,
-    "ts": 1796792691
-  },
-  "TITLE_عطر فوج سينت انتنس ماني فلاو": {
-    "price": 267.75,
-    "ts": 1796792691
-  },
-  "ASIN_B08WJN74WN": {
-    "price": 47.25,
-    "ts": 1796792871
-  },
-  "PROD_B08WJN74WN": {
-    "price": 47.25,
-    "ts": 1796792871
-  },
-  "IMG_413iNVxeiOL": {
-    "price": 47.25,
-    "ts": 1796792871
-  },
-  "TITLE_سائل فيبا بلسم بلس الحساس لغ": {
-    "price": 47.25,
-    "ts": 1796792871
-  },
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1792,
-    "sent": 1,
+    "items": 1798,
+    "sent": 0,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48626849507",
-    "stats_written_at": 1796931025,
+    "run_id": "48622884259",
+    "stats_written_at": 1796929828,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
-  "ASIN_B08WJM7NZQ": {
-    "price": 28.5,
-    "ts": 1796824802
+  "ASIN_B08WJJHJQH": {
+    "price": 42,
+    "ts": 1796789037
   },
-  "PROD_B08WJM7NZQ": {
-    "price": 28.5,
-    "ts": 1796824802
+  "PROD_B08WJJHJQH": {
+    "price": 42,
+    "ts": 1796789037
   },
-  "IMG_31Vd-62MwXL": {
-    "price": 28.5,
-    "ts": 1796824802
+  "IMG_31kv8qxnibL": {
+    "price": 42,
+    "ts": 1796789037
   },
-  "TITLE_fuchs فرشاة فوكس انتردنت too": {
-    "price": 28.5,
-    "ts": 1796824802
-  },
-  "ASIN_B0BBW3MNH2": {
-    "price": 119.69,
-    "ts": 1796858171
-  },
-  "PROD_B0BBW3MNH2": {
-    "price": 119.69,
-    "ts": 1796858171
-  },
-  "IMG_51mNeq0gVqL": {
-    "price": 119.69,
-    "ts": 1796858171
-  },
-  "TITLE_nestle sweetened condensed m": {
-    "price": 119.69,
-    "ts": 1796858171
-  },
-  "ASIN_B0G1ZGGVNW": {
-    "price": 82.5,
-    "ts": 1796864950
-  },
-  "PROD_B0G1ZGGVNW": {
-    "price": 82.5,
-    "ts": 1796864950
-  },
-  "IMG_31euPQrgKcL": {
-    "price": 82.5,
-    "ts": 1796864950
-  },
-  "TITLE_pico black seed honey": {
-    "price": 82.5,
-    "ts": 1796864950
-  },
-  "ASIN_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1796868859
-  },
-  "PROD_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1796868859
-  },
-  "IMG_216OADOxwEL": {
-    "price": 25.2,
-    "ts": 1796868859
-  },
-  "TITLE_waterkind electrolyte sparkl": {
-    "price": 25.2,
-    "ts": 1796868859
-  },
-  "ASIN_B00M3IFUMK": {
-    "price": 1432.8,
-    "ts": 1796908385
-  },
-  "PROD_B00M3IFUMK": {
-    "price": 1432.8,
-    "ts": 1796908385
-  },
-  "IMG_41pRN8Xr6GL": {
-    "price": 1432.8,
-    "ts": 1796908385
-  },
-  "TITLE_armaf club de nuit intense m": {
-    "price": 1432.8,
-    "ts": 1796908385
+  "TITLE_private miss teen natural co": {
+    "price": 42,
+    "ts": 1796789037
   },
   "ASIN_B0BHZPTPY2": {
     "price": 18.71,
-    "ts": 1796927095
+    "ts": 1796789104
   },
   "PROD_B0BHZPTPY2": {
     "price": 18.71,
-    "ts": 1796927095
+    "ts": 1796789104
   },
   "IMG_41iSLxMeJGL": {
     "price": 18.71,
-    "ts": 1796927095
+    "ts": 1796789104
   },
   "TITLE_corona dark chocolate bar": {
     "price": 18.71,
-    "ts": 1796927095
+    "ts": 1796789104
   },
-  "ASIN_B0BF5DWYFD": {
-    "price": 329.7,
-    "ts": 1796930536
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1796789107
   },
-  "PROD_B0BF5DWYFD": {
-    "price": 329.7,
-    "ts": 1796930536
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1796789107
   },
-  "IMG_51F843xjGYL": {
-    "price": 329.7,
-    "ts": 1796930536
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1796789107
+  },
+  "TITLE_loacker crispy wafers": {
+    "price": 28,
+    "ts": 1796789107
+  },
+  "ASIN_B08WJN74WN": {
+    "price": 47.25,
+    "ts": 1796789438
+  },
+  "PROD_B08WJN74WN": {
+    "price": 47.25,
+    "ts": 1796789438
+  },
+  "IMG_413iNVxeiOL": {
+    "price": 47.25,
+    "ts": 1796789438
+  },
+  "TITLE_feba balsam plus sensitive d": {
+    "price": 47.25,
+    "ts": 1796789438
+  },
+  "ASIN_B0DDY896Z5": {
+    "price": 57.75,
+    "ts": 1796790953
+  },
+  "PROD_B0DDY896Z5": {
+    "price": 57.75,
+    "ts": 1796790953
+  },
+  "IMG_31xU-fau6aL": {
+    "price": 57.75,
+    "ts": 1796790953
+  },
+  "TITLE_eva man look expert masculin": {
+    "price": 57.75,
+    "ts": 1796790953
+  },
+  "ASIN_B0BBDF2GCH": {
+    "price": 70.96,
+    "ts": 1796792775
+  },
+  "PROD_B0BBDF2GCH": {
+    "price": 70.96,
+    "ts": 1796792775
+  },
+  "IMG_31bnuwO4PgL": {
+    "price": 70.96,
+    "ts": 1796792775
+  },
+  "TITLE_luna eau de cologne twist be": {
+    "price": 70.96,
+    "ts": 1796792775
+  },
+  "ASIN_B08WJM7NZQ": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "PROD_B08WJM7NZQ": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "IMG_31Vd-62MwXL": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "TITLE_fuchs فرشاة فوكس انتردنت too": {
+    "price": 28.5,
+    "ts": 1796799804
+  },
+  "ASIN_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "PROD_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "IMG_31qJjFJ8BrL": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "TITLE_fuchs فرشاة فوكس بي ليفل too": {
+    "price": 28.5,
+    "ts": 1796799806
+  },
+  "ASIN_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "PROD_B0BHZND6JK": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "IMG_41buM4EhPnL": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "TITLE_corona chocolate dark large ": {
+    "price": 30.32,
+    "ts": 1796799870
+  },
+  "ASIN_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796808874
+  },
+  "PROD_B0BHZMYKFY": {
+    "price": 48.3,
+    "ts": 1796808874
+  },
+  "IMG_41FibgdcePL": {
+    "price": 48.3,
+    "ts": 1796808874
+  },
+  "TITLE_corona chocolate milk large ": {
+    "price": 48.3,
+    "ts": 1796808874
+  },
+  "ASIN_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1796868459
+  },
+  "PROD_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1796868459
+  },
+  "IMG_216OADOxwEL": {
+    "price": 25.2,
+    "ts": 1796868459
+  },
+  "TITLE_waterkind electrolyte sparkl": {
+    "price": 25.2,
+    "ts": 1796868459
+  },
+  "ASIN_B00M3IFUMK": {
+    "price": 1432.8,
+    "ts": 1796907965
+  },
+  "PROD_B00M3IFUMK": {
+    "price": 1432.8,
+    "ts": 1796907965
+  },
+  "IMG_41pRN8Xr6GL": {
+    "price": 1432.8,
+    "ts": 1796907965
+  },
+  "TITLE_armaf club de nuit intense m": {
+    "price": 1432.8,
+    "ts": 1796907965
+  },
+  "ASIN_B0976Z2D1G": {
+    "price": 345.45,
+    "ts": 1796931121
+  },
+  "PROD_B0976Z2D1G": {
+    "price": 345.45,
+    "ts": 1796931121
+  },
+  "IMG_51F9AUOrXIL": {
+    "price": 345.45,
+    "ts": 1796931121
   },
   "TITLE_pampers premium extra care t": {
-    "price": 329.7,
-    "ts": 1796930536
+    "price": 345.45,
+    "ts": 1796931121
   }
 }
