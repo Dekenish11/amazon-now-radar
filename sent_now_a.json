@@ -559,5 +559,21 @@
   "TITLE_classic cookies": {
     "price": 55,
     "ts": 1796864953
+  },
+  "ASIN_B00GVKGBLU": {
+    "price": 39.38,
+    "ts": 1796865140
+  },
+  "PROD_B00GVKGBLU": {
+    "price": 39.38,
+    "ts": 1796865140
+  },
+  "IMG_41LIjYcLskL": {
+    "price": 39.38,
+    "ts": 1796865140
+  },
+  "TITLE_eva foot powder deodorant wi": {
+    "price": 39.38,
+    "ts": 1796865140
   }
 }
