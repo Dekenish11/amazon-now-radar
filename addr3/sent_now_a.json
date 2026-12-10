@@ -49,19 +49,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796915522
+    "ts": 1796917316
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796915522
+    "ts": 1796917316
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796915522
+    "ts": 1796917316
   },
   "TITLE_فلاينج جووز سريراتشا شيلى صو": {
     "price": 392.25,
-    "ts": 1796794422
+    "ts": 1796917316
   },
   "ASIN_B08T1MQR5L": {
     "price": 20.95,
@@ -307,12 +307,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1954,
+    "items": 1977,
     "sent": 2,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48576186314",
-    "stats_written_at": 1796915878,
+    "run_id": "48582570997",
+    "stats_written_at": 1796917685,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -466,15 +466,15 @@
   },
   "ASIN_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796915840
+    "ts": 1796917648
   },
   "PROD_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796915840
+    "ts": 1796917648
   },
   "IMG_51kf3JsjO1L": {
     "price": 15.75,
-    "ts": 1796915840
+    "ts": 1796917648
   },
   "TITLE_knorr hawawshi mix": {
     "price": 15.75,
@@ -591,5 +591,9 @@
   "TITLE_maybelline new york fit me c": {
     "price": 315,
     "ts": 1796899385
+  },
+  "TITLE_مزيج حواوشي كنور عبوة واحدة": {
+    "price": 15.75,
+    "ts": 1796917648
   }
 }
