@@ -1,37 +1,69 @@
 {
- "ts": 1796915458,
+ "ts": 1796917312,
  "receipts": [
   {
-   "ts": 1796915101,
+   "ts": 1796916961,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18020
+   "message_id": 18044
   },
   {
-   "ts": 1796915102,
+   "ts": 1796916964,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18021
+   "message_id": 18045
   },
   {
-   "ts": 1796915102,
+   "ts": 1796916965,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18022
+   "message_id": 18046
   },
   {
-   "ts": 1796915103,
+   "ts": 1796916966,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 669
+   "message_id": 673
+  },
+  {
+   "ts": 1796917030,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Diva Shower Gel, Freshness Scent, 250 ml\n💰 31.5 جنيه بدل 52\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DWLXZZV5",
+   "photo": true,
+   "message_id": 18047
+  },
+  {
+   "ts": 1796917031,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Diva Shower Gel, Freshness Scent, 250 ml\n💰 31.5 جنيه بدل 52\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DWLXZZV5",
+   "photo": true,
+   "message_id": 18048
+  },
+  {
+   "ts": 1796917031,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Diva Shower Gel, Freshness Scent, 250 ml\n💰 31.5 جنيه بدل 52\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DWLXZZV5",
+   "photo": true,
+   "message_id": 18049
+  },
+  {
+   "ts": 1796917032,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Diva Shower Gel, Freshness Scent, 250 ml\n💰 31.5 جنيه بدل 52\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DWLXZZV5",
+   "photo": true,
+   "message_id": 674
   }
  ]
 }
