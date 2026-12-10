@@ -1,4 +1,37 @@
 {
- "ts": 1796922788,
- "receipts": []
+ "ts": 1796924514,
+ "receipts": [
+  {
+   "ts": 1796924154,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "photo": true,
+   "message_id": 18158
+  },
+  {
+   "ts": 1796924155,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "photo": true,
+   "message_id": 18159
+  },
+  {
+   "ts": 1796924155,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "photo": true,
+   "message_id": 18160
+  },
+  {
+   "ts": 1796924156,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "photo": true,
+   "message_id": 697
+  }
+ ]
 }

@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2275,
-    "sent": 0,
+    "items": 2282,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48599744786",
-    "stats_written_at": 1796922788,
+    "run_id": "48604901307",
+    "stats_written_at": 1796924514,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -507,5 +507,21 @@
   "TITLE_hero baby 2 nutradefense plu": {
     "price": 299.05,
     "ts": 1796920781
+  },
+  "ASIN_B0G3V8FMSD": {
+    "price": 15,
+    "ts": 1796924156
+  },
+  "PROD_B0G3V8FMSD": {
+    "price": 15,
+    "ts": 1796924156
+  },
+  "IMG_21fY2ln+sSL": {
+    "price": 15,
+    "ts": 1796924156
+  },
+  "TITLE_fresh pick iceberg lettuce": {
+    "price": 15,
+    "ts": 1796924156
   }
 }
