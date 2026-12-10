@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2329,
-    "sent": 0,
+    "items": 2337,
+    "sent": 1,
     "max_disc": 55,
     "session_healthy": true,
-    "run_id": "48647670256",
-    "stats_written_at": 1796937594,
+    "run_id": "48653357009",
+    "stats_written_at": 1796939414,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -603,5 +603,21 @@
   "TITLE_johnson s baby bath sleep ti": {
     "price": 92.57,
     "ts": 1796932069
+  },
+  "ASIN_B0HMNR1HNS": {
+    "price": 30.25,
+    "ts": 1796939046
+  },
+  "PROD_B0HMNR1HNS": {
+    "price": 30.25,
+    "ts": 1796939046
+  },
+  "IMG_31eJSoiBdcL": {
+    "price": 30.25,
+    "ts": 1796939046
+  },
+  "TITLE_valley greens yellow bell pe": {
+    "price": 30.25,
+    "ts": 1796939046
   }
 }

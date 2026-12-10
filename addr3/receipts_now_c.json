@@ -1,4 +1,37 @@
 {
- "ts": 1796937594,
- "receipts": []
+ "ts": 1796939414,
+ "receipts": [
+  {
+   "ts": 1796939044,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Valley Greens - Yellow Bell Pepper 500g\n💰 30.25 جنيه بدل 48\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNR1HNS",
+   "photo": true,
+   "message_id": 18404
+  },
+  {
+   "ts": 1796939045,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Valley Greens - Yellow Bell Pepper 500g\n💰 30.25 جنيه بدل 48\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNR1HNS",
+   "photo": true,
+   "message_id": 18405
+  },
+  {
+   "ts": 1796939045,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Valley Greens - Yellow Bell Pepper 500g\n💰 30.25 جنيه بدل 48\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNR1HNS",
+   "photo": true,
+   "message_id": 18406
+  },
+  {
+   "ts": 1796939046,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Valley Greens - Yellow Bell Pepper 500g\n💰 30.25 جنيه بدل 48\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNR1HNS",
+   "photo": true,
+   "message_id": 750
+  }
+ ]
 }
