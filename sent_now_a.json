@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1884,
+    "items": 1888,
     "sent": 2,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "48738195550",
-    "stats_written_at": 1796975468,
+    "run_id": "48736824579",
+    "stats_written_at": 1796974880,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B08X49S1Z6": {
     "price": 28,
@@ -47,19 +46,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796976284
+    "ts": 1796976306
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796976284
+    "ts": 1796976306
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796976284
+    "ts": 1796976306
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796976284
+    "ts": 1796976306
   },
   "ASIN_B07QZNNQZ2": {
     "price": 18.38,
@@ -531,18 +530,18 @@
   },
   "ASIN_B01GBK9K8U": {
     "price": 231,
-    "ts": 1796975375
+    "ts": 1796974788
   },
   "PROD_B01GBK9K8U": {
     "price": 231,
-    "ts": 1796975375
+    "ts": 1796974788
   },
   "IMG_41Yx353gFoL": {
     "price": 231,
-    "ts": 1796975375
+    "ts": 1796974788
   },
   "TITLE_tchibo gold selection coffee": {
     "price": 231,
-    "ts": 1796975375
+    "ts": 1796974788
   }
 }
