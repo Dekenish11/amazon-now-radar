@@ -748,5 +748,21 @@
   "TITLE_tchibo gold selection coffee": {
     "price": 231,
     "ts": 1796993313
+  },
+  "ASIN_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796993524
+  },
+  "PROD_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796993524
+  },
+  "IMG_41YCpVjmXwL": {
+    "price": 155,
+    "ts": 1796993524
+  },
+  "TITLE_mafaza beef frankfurters": {
+    "price": 155,
+    "ts": 1796993524
   }
 }
