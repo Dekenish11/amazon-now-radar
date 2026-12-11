@@ -180,6 +180,27 @@ bot.send_round_summary = _owners_only(bot.send_round_summary)
 bot.maybe_send_cookie_alert = _owners_only(bot.maybe_send_cookie_alert)
 
 
+# Two products he asked to stop seeing in the Amazon Now alerts. The skip sits
+# at the send itself so every area (Alexandria, Cairo, Giza) obeys it, and a
+# skipped product is not counted as sent and not written to the state file:
+# delete its ASIN here and a later round can send it again.
+NO_SEND_ASINS = {"B07YP1DG5T", "B0BVBQN7WN"}
+
+_orig_send_telegram_deal = bot.send_telegram_deal
+
+
+def _send_telegram_deal_skipping_no_send(caption, img_url="", buttons=None):
+    blob = (str(caption or "") + " " + json.dumps(buttons or [], ensure_ascii=False)).upper()
+    for asin in NO_SEND_ASINS:
+        if asin.upper() in blob:
+            print("SKIP: %s is on the no-send list, offer not sent" % asin)
+            return False
+    return _orig_send_telegram_deal(caption, img_url=img_url, buttons=buttons)
+
+
+bot.send_telegram_deal = _send_telegram_deal_skipping_no_send
+
+
 # The round's record must survive a round that is killed. amazon_now_bot.py
 # writes its state file only at the end of a round, so a job timeout or a
 # cancellation loses every offer it already sent and the next round sends them
