@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1884,
-    "sent": 0,
+    "items": 2114,
+    "sent": 6,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "48778241258",
-    "stats_written_at": 1796991049,
+    "run_id": "48782931701",
+    "stats_written_at": 1796992941,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -543,5 +543,101 @@
   "TITLE_tchibo gold selection coffee": {
     "price": 231,
     "ts": 1796974788
+  },
+  "ASIN_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1796992537
+  },
+  "PROD_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1796992537
+  },
+  "IMG_31+Ce2oALxL": {
+    "price": 40,
+    "ts": 1796992537
+  },
+  "TITLE_cooks custard": {
+    "price": 40,
+    "ts": 1796992537
+  },
+  "ASIN_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796992539
+  },
+  "PROD_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796992539
+  },
+  "IMG_41YCpVjmXwL": {
+    "price": 155,
+    "ts": 1796992539
+  },
+  "TITLE_mafaza beef frankfurters": {
+    "price": 155,
+    "ts": 1796992539
+  },
+  "ASIN_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1796992542
+  },
+  "PROD_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1796992542
+  },
+  "IMG_41bod31xTzL": {
+    "price": 28.2,
+    "ts": 1796992542
+  },
+  "TITLE_norica ground cumin powder": {
+    "price": 28.2,
+    "ts": 1796992542
+  },
+  "ASIN_B0DYZYRQRW": {
+    "price": 48.29,
+    "ts": 1796992642
+  },
+  "PROD_B0DYZYRQRW": {
+    "price": 48.29,
+    "ts": 1796992642
+  },
+  "IMG_210lIaPkCkL": {
+    "price": 48.29,
+    "ts": 1796992642
+  },
+  "TITLE_bobana whitening milk mask f": {
+    "price": 48.29,
+    "ts": 1796992642
+  },
+  "ASIN_B09BF24NDV": {
+    "price": 206.85,
+    "ts": 1796992644
+  },
+  "PROD_B09BF24NDV": {
+    "price": 206.85,
+    "ts": 1796992644
+  },
+  "IMG_41xHrp3GADL": {
+    "price": 206.85,
+    "ts": 1796992644
+  },
+  "TITLE_drakon roll on deodorant 5in": {
+    "price": 206.85,
+    "ts": 1796992644
+  },
+  "ASIN_B0114E0CJ4": {
+    "price": 47.24,
+    "ts": 1796992647
+  },
+  "PROD_B0114E0CJ4": {
+    "price": 47.24,
+    "ts": 1796992647
+  },
+  "IMG_31bwfI91BXL": {
+    "price": 47.24,
+    "ts": 1796992647
+  },
+  "TITLE_bobana whitening milk mask w": {
+    "price": 47.24,
+    "ts": 1796992647
   }
 }
