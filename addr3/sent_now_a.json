@@ -49,15 +49,15 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796958664
+    "ts": 1796960472
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796958664
+    "ts": 1796960472
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796958664
+    "ts": 1796960472
   },
   "TITLE_فلاينج جووز سريراتشا شيلى صو": {
     "price": 392.25,
@@ -307,12 +307,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1708,
-    "sent": 2,
+    "items": 1699,
+    "sent": 3,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48703375310",
-    "stats_written_at": 1796959005,
+    "run_id": "48707123507",
+    "stats_written_at": 1796960839,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -334,7 +334,7 @@
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796958664
+    "ts": 1796960472
   },
   "ASIN_B0GHZTPDL7": {
     "price": 301.35,
@@ -466,19 +466,19 @@
   },
   "ASIN_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796958967
+    "ts": 1796960800
   },
   "PROD_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796958967
+    "ts": 1796960800
   },
   "IMG_51kf3JsjO1L": {
     "price": 15.75,
-    "ts": 1796958967
+    "ts": 1796960800
   },
   "TITLE_knorr hawawshi mix": {
     "price": 15.75,
-    "ts": 1796958967
+    "ts": 1796960800
   },
   "ASIN_B0G3VN22VP": {
     "price": 26.5,
@@ -611,5 +611,21 @@
   "TITLE_corona dark chocolate bar": {
     "price": 18.71,
     "ts": 1796928050
+  },
+  "ASIN_B0BVBVV1SW": {
+    "price": 14.75,
+    "ts": 1796960798
+  },
+  "PROD_B0BVBVV1SW": {
+    "price": 14.75,
+    "ts": 1796960798
+  },
+  "IMG_51j2bGuw5OL": {
+    "price": 14.75,
+    "ts": 1796960798
+  },
+  "TITLE_knorr shish tawook mix pack ": {
+    "price": 14.75,
+    "ts": 1796960798
   }
 }
