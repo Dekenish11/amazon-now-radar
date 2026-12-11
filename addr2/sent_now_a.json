@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2072,
-    "sent": 0,
+    "items": 2083,
+    "sent": 1,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "48836933521",
-    "stats_written_at": 1797010905,
+    "run_id": "48842435716",
+    "stats_written_at": 1797012701,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -639,5 +639,21 @@
   "TITLE_bobana whitening milk mask w": {
     "price": 47.24,
     "ts": 1796992647
+  },
+  "ASIN_B0FWCVVMFH": {
+    "price": 32.5,
+    "ts": 1797012316
+  },
+  "PROD_B0FWCVVMFH": {
+    "price": 32.5,
+    "ts": 1797012316
+  },
+  "IMG_21s6aKxI3LL": {
+    "price": 32.5,
+    "ts": 1797012316
+  },
+  "TITLE_agrovate chinese garlic": {
+    "price": 32.5,
+    "ts": 1797012316
   }
 }
