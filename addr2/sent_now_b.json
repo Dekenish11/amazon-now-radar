@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1778,
-    "sent": 0,
+    "items": 1788,
+    "sent": 1,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48698600833",
-    "stats_written_at": 1796956800,
+    "run_id": "48702465520",
+    "stats_written_at": 1796958662,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -219,5 +219,21 @@
   "TITLE_pampers premium extra care t": {
     "price": 345.45,
     "ts": 1796931121
+  },
+  "ASIN_B0BGJGH7BF": {
+    "price": 294,
+    "ts": 1796958247
+  },
+  "PROD_B0BGJGH7BF": {
+    "price": 294,
+    "ts": 1796958247
+  },
+  "IMG_41aLip22HVL": {
+    "price": 294,
+    "ts": 1796958247
+  },
+  "TITLE_challenger nutrition creatin": {
+    "price": 294,
+    "ts": 1796958247
   }
 }

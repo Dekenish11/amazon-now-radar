@@ -1,4 +1,37 @@
 {
- "ts": 1796956800,
- "receipts": []
+ "ts": 1796958662,
+ "receipts": [
+  {
+   "ts": 1796958246,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 CHALLENGER NUTRITION- Creatine, Unflavored, 150 gm Package design may vary\n💰 294 جنيه بدل 450\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BGJGH7BF",
+   "photo": true,
+   "message_id": 18671
+  },
+  {
+   "ts": 1796958246,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 CHALLENGER NUTRITION- Creatine, Unflavored, 150 gm Package design may vary\n💰 294 جنيه بدل 450\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BGJGH7BF",
+   "photo": true,
+   "message_id": 18672
+  },
+  {
+   "ts": 1796958247,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 CHALLENGER NUTRITION- Creatine, Unflavored, 150 gm Package design may vary\n💰 294 جنيه بدل 450\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BGJGH7BF",
+   "photo": true,
+   "message_id": 18673
+  },
+  {
+   "ts": 1796958247,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 CHALLENGER NUTRITION- Creatine, Unflavored, 150 gm Package design may vary\n💰 294 جنيه بدل 450\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BGJGH7BF",
+   "photo": true,
+   "message_id": 802
+  }
+ ]
 }
