@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2324,
-    "sent": 0,
+    "items": 2327,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48724862440",
-    "stats_written_at": 1796969580,
+    "run_id": "48728777435",
+    "stats_written_at": 1796971344,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -603,5 +603,21 @@
   "TITLE_mafaza beef frankfurters": {
     "price": 155,
     "ts": 1796942360
+  },
+  "ASIN_B0CP2LJBY1": {
+    "price": 103.95,
+    "ts": 1796971192
+  },
+  "PROD_B0CP2LJBY1": {
+    "price": 103.95,
+    "ts": 1796971192
+  },
+  "IMG_318udDxte+L": {
+    "price": 103.95,
+    "ts": 1796971192
+  },
+  "TITLE_bubbles disposable nursing p": {
+    "price": 103.95,
+    "ts": 1796971192
   }
 }
