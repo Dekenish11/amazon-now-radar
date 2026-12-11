@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2379,
+    "items": 2385,
     "sent": 1,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48802993108",
-    "stats_written_at": 1797000216,
+    "run_id": "48808496498",
+    "stats_written_at": 1797002167,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -654,19 +654,19 @@
   },
   "ASIN_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1796999537
+    "ts": 1797001530
   },
   "PROD_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1796999537
+    "ts": 1797001530
   },
   "IMG_41C2JM970kL": {
     "price": 28.68,
-    "ts": 1796999537
+    "ts": 1797001530
   },
   "TITLE_speed liquid drain cleaner 1": {
     "price": 28.68,
-    "ts": 1796999537
+    "ts": 1797001530
   },
   "ASIN_B07MJM1LVJ": {
     "price": 103.32,
