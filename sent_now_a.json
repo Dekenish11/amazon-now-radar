@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2088,
-    "sent": 1,
-    "max_disc": 72,
+    "items": 2084,
+    "sent": 0,
+    "max_disc": 60,
     "session_healthy": true,
-    "run_id": "48857043675",
-    "stats_written_at": 1797017474,
+    "run_id": "48853426248",
+    "stats_written_at": 1797016270,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B08X49S1Z6": {
     "price": 28,
@@ -643,34 +642,34 @@
   },
   "ASIN_B0FWCVVMFH": {
     "price": 32.5,
-    "ts": 1797011107
+    "ts": 1797012316
   },
   "PROD_B0FWCVVMFH": {
     "price": 32.5,
-    "ts": 1797011107
+    "ts": 1797012316
   },
   "IMG_21s6aKxI3LL": {
     "price": 32.5,
-    "ts": 1797011107
+    "ts": 1797012316
   },
   "TITLE_agrovate chinese garlic": {
     "price": 32.5,
-    "ts": 1797011107
+    "ts": 1797012316
   },
   "ASIN_B0DG5Y82K5": {
     "price": 235.2,
-    "ts": 1797017194
+    "ts": 1797017800
   },
   "PROD_B0DG5Y82K5": {
     "price": 235.2,
-    "ts": 1797017194
+    "ts": 1797017800
   },
   "IMG_31VdBEa3V-L": {
     "price": 235.2,
-    "ts": 1797017194
+    "ts": 1797017800
   },
   "TITLE_zero frizz keratin hair seru": {
     "price": 235.2,
-    "ts": 1797017194
+    "ts": 1797017800
   }
 }
