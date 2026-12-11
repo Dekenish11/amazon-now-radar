@@ -1,4 +1,37 @@
 {
- "ts": 1797025406,
- "receipts": []
+ "ts": 1797027176,
+ "receipts": [
+  {
+   "ts": 1797026814,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Agrovate Fresh Broccoli\n💰 27.95 جنيه بدل 44.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTZ8FT",
+   "photo": true,
+   "message_id": 19553
+  },
+  {
+   "ts": 1797026814,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Agrovate Fresh Broccoli\n💰 27.95 جنيه بدل 44.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTZ8FT",
+   "photo": true,
+   "message_id": 19554
+  },
+  {
+   "ts": 1797026815,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Agrovate Fresh Broccoli\n💰 27.95 جنيه بدل 44.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTZ8FT",
+   "photo": true,
+   "message_id": 19555
+  },
+  {
+   "ts": 1797026815,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Agrovate Fresh Broccoli\n💰 27.95 جنيه بدل 44.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTZ8FT",
+   "photo": true,
+   "message_id": 963
+  }
+ ]
 }
