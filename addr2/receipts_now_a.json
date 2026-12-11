@@ -1,37 +1,69 @@
 {
- "ts": 1796973044,
+ "ts": 1796974880,
  "receipts": [
   {
-   "ts": 1796972697,
+   "ts": 1796974517,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18890
+   "message_id": 18914
   },
   {
-   "ts": 1796972698,
+   "ts": 1796974518,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18891
+   "message_id": 18915
   },
   {
-   "ts": 1796972698,
+   "ts": 1796974518,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18892
+   "message_id": 18916
   },
   {
-   "ts": 1796972698,
+   "ts": 1796974519,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 847
+   "message_id": 851
+  },
+  {
+   "ts": 1796974786,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Tchibo Gold Selection Coffee\n💰 231 جنيه بدل 369\n🏷 القسم: بحث ناو: Nescafe\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B01GBK9K8U",
+   "photo": true,
+   "message_id": 18917
+  },
+  {
+   "ts": 1796974787,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Tchibo Gold Selection Coffee\n💰 231 جنيه بدل 369\n🏷 القسم: بحث ناو: Nescafe\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B01GBK9K8U",
+   "photo": true,
+   "message_id": 18918
+  },
+  {
+   "ts": 1796974787,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Tchibo Gold Selection Coffee\n💰 231 جنيه بدل 369\n🏷 القسم: بحث ناو: Nescafe\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B01GBK9K8U",
+   "photo": true,
+   "message_id": 18919
+  },
+  {
+   "ts": 1796974788,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Tchibo Gold Selection Coffee\n💰 231 جنيه بدل 369\n🏷 القسم: بحث ناو: Nescafe\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B01GBK9K8U",
+   "photo": true,
+   "message_id": 852
   }
  ]
 }
