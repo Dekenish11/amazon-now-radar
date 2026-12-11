@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2287,
-    "sent": 0,
-    "max_disc": 58,
+    "items": 2397,
+    "sent": 5,
+    "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48778241258",
-    "stats_written_at": 1796991189,
+    "run_id": "48782931701",
+    "stats_written_at": 1796993016,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -635,5 +635,85 @@
   "TITLE_hero baby follow on formula ": {
     "price": 212.86,
     "ts": 1796976615
+  },
+  "ASIN_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1796992329
+  },
+  "PROD_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1796992329
+  },
+  "IMG_418NU1Gl1WL": {
+    "price": 15,
+    "ts": 1796992329
+  },
+  "TITLE_mafa iceberg 1 pc": {
+    "price": 15,
+    "ts": 1796992329
+  },
+  "ASIN_B08WJNQFVH": {
+    "price": 28.68,
+    "ts": 1796992331
+  },
+  "PROD_B08WJNQFVH": {
+    "price": 28.68,
+    "ts": 1796992331
+  },
+  "IMG_41C2JM970kL": {
+    "price": 28.68,
+    "ts": 1796992331
+  },
+  "TITLE_speed liquid drain cleaner 1": {
+    "price": 28.68,
+    "ts": 1796992331
+  },
+  "ASIN_B07MJM1LVJ": {
+    "price": 103.32,
+    "ts": 1796992333
+  },
+  "PROD_B07MJM1LVJ": {
+    "price": 103.32,
+    "ts": 1796992333
+  },
+  "IMG_41LOGjWd+YL": {
+    "price": 103.32,
+    "ts": 1796992333
+  },
+  "TITLE_veet hair removal cold wax s": {
+    "price": 103.32,
+    "ts": 1796992333
+  },
+  "ASIN_B08WJMYB82": {
+    "price": 39.9,
+    "ts": 1796992336
+  },
+  "PROD_B08WJMYB82": {
+    "price": 39.9,
+    "ts": 1796992336
+  },
+  "IMG_31qH-qEArVL": {
+    "price": 39.9,
+    "ts": 1796992336
+  },
+  "TITLE_maxell magic waves air fresh": {
+    "price": 39.9,
+    "ts": 1796992336
+  },
+  "ASIN_B01GBK9K8U": {
+    "price": 231,
+    "ts": 1796992582
+  },
+  "PROD_B01GBK9K8U": {
+    "price": 231,
+    "ts": 1796992582
+  },
+  "IMG_41Yx353gFoL": {
+    "price": 231,
+    "ts": 1796992582
+  },
+  "TITLE_tchibo gold selection coffee": {
+    "price": 231,
+    "ts": 1796992582
   }
 }
