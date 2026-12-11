@@ -308,11 +308,11 @@
     "cats_done": 17,
     "cats_total": 17,
     "items": 1699,
-    "sent": 3,
+    "sent": 2,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48707123507",
-    "stats_written_at": 1796960839,
+    "run_id": "48710809247",
+    "stats_written_at": 1796962642,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -466,19 +466,19 @@
   },
   "ASIN_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796960800
+    "ts": 1796962603
   },
   "PROD_B0BVBQN7WN": {
     "price": 15.75,
-    "ts": 1796960800
+    "ts": 1796962603
   },
   "IMG_51kf3JsjO1L": {
     "price": 15.75,
-    "ts": 1796960800
+    "ts": 1796962603
   },
   "TITLE_knorr hawawshi mix": {
     "price": 15.75,
-    "ts": 1796960800
+    "ts": 1796962603
   },
   "ASIN_B0G3VN22VP": {
     "price": 26.5,
