@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "ASIN_B09H6LZR7Y": {
     "price": 20.85,
     "ts": 1796792408
@@ -651,5 +652,21 @@
   "TITLE_hero baby follow on formula ": {
     "price": 212.86,
     "ts": 1796977029
+  },
+  "ASIN_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796977760
+  },
+  "PROD_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796977760
+  },
+  "IMG_41YCpVjmXwL": {
+    "price": 155,
+    "ts": 1796977760
+  },
+  "TITLE_mafaza beef frankfurters": {
+    "price": 155,
+    "ts": 1796977760
   }
 }
