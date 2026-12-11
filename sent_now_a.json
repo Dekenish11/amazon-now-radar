@@ -643,5 +643,37 @@
   "TITLE_cooks custard": {
     "price": 40,
     "ts": 1796992953
+  },
+  "ASIN_B0DYZYRQRW": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "PROD_B0DYZYRQRW": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "IMG_210lIaPkCkL": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "TITLE_bobana whitening milk mask f": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "ASIN_B09BF24NDV": {
+    "price": 206.85,
+    "ts": 1796993055
+  },
+  "PROD_B09BF24NDV": {
+    "price": 206.85,
+    "ts": 1796993055
+  },
+  "IMG_41xHrp3GADL": {
+    "price": 206.85,
+    "ts": 1796993055
+  },
+  "TITLE_drakon roll on deodorant 5in": {
+    "price": 206.85,
+    "ts": 1796993055
   }
 }
