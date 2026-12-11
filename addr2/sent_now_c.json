@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2427,
-    "sent": 0,
+    "items": 2430,
+    "sent": 1,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48864122122",
-    "stats_written_at": 1797019993,
+    "run_id": "48869434039",
+    "stats_written_at": 1797021766,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -731,5 +731,21 @@
   "TITLE_valley greens green bell pep": {
     "price": 18.5,
     "ts": 1796997741
+  },
+  "ASIN_B0HH934FF1": {
+    "price": 23.1,
+    "ts": 1797021117
+  },
+  "PROD_B0HH934FF1": {
+    "price": 23.1,
+    "ts": 1797021117
+  },
+  "IMG_31g3y28vZPL": {
+    "price": 23.1,
+    "ts": 1797021117
+  },
+  "TITLE_diva mini foaming hand wash ": {
+    "price": 23.1,
+    "ts": 1797021117
   }
 }
