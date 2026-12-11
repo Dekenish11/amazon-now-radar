@@ -656,5 +656,21 @@
   "TITLE_agrovate chinese garlic": {
     "price": 32.5,
     "ts": 1797011107
+  },
+  "ASIN_B0DG5Y82K5": {
+    "price": 235.2,
+    "ts": 1797017194
+  },
+  "PROD_B0DG5Y82K5": {
+    "price": 235.2,
+    "ts": 1797017194
+  },
+  "IMG_31VdBEa3V-L": {
+    "price": 235.2,
+    "ts": 1797017194
+  },
+  "TITLE_zero frizz keratin hair seru": {
+    "price": 235.2,
+    "ts": 1797017194
   }
 }
