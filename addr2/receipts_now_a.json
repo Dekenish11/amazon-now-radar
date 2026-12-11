@@ -1,69 +1,37 @@
 {
- "ts": 1796960470,
+ "ts": 1796962260,
  "receipts": [
   {
-   "ts": 1796960119,
+   "ts": 1796961905,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18704
+   "message_id": 18734
   },
   {
-   "ts": 1796960119,
+   "ts": 1796961906,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18705
+   "message_id": 18735
   },
   {
-   "ts": 1796960120,
+   "ts": 1796961906,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 18706
+   "message_id": 18736
   },
   {
-   "ts": 1796960120,
+   "ts": 1796961907,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Flying Goose Sriracha Hot Chili Sauce, 730ml\n💰 392.25 جنيه بدل 990\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07YP1DG5T",
    "photo": true,
-   "message_id": 809
-  },
-  {
-   "ts": 1796960430,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 51% في أمازون ناو\n📦 Knorr Shish Tawook Mix (Pack Of 2)\n💰 14.75 جنيه بدل 30\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBVV1SW",
-   "photo": true,
-   "message_id": 18707
-  },
-  {
-   "ts": 1796960431,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 51% في أمازون ناو\n📦 Knorr Shish Tawook Mix (Pack Of 2)\n💰 14.75 جنيه بدل 30\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBVV1SW",
-   "photo": true,
-   "message_id": 18708
-  },
-  {
-   "ts": 1796960431,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 51% في أمازون ناو\n📦 Knorr Shish Tawook Mix (Pack Of 2)\n💰 14.75 جنيه بدل 30\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBVV1SW",
-   "photo": true,
-   "message_id": 18709
-  },
-  {
-   "ts": 1796960431,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 51% في أمازون ناو\n📦 Knorr Shish Tawook Mix (Pack Of 2)\n💰 14.75 جنيه بدل 30\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBVV1SW",
-   "photo": true,
-   "message_id": 810
+   "message_id": 816
   }
  ]
 }
