@@ -307,12 +307,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1945,
-    "sent": 0,
+    "items": 2153,
+    "sent": 3,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48779343739",
-    "stats_written_at": 1796991476,
+    "run_id": "48784028389",
+    "stats_written_at": 1796993359,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -627,5 +627,53 @@
   "TITLE_knorr shish tawook mix pack ": {
     "price": 14.75,
     "ts": 1796960798
+  },
+  "ASIN_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1796992953
+  },
+  "PROD_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1796992953
+  },
+  "IMG_31+Ce2oALxL": {
+    "price": 40,
+    "ts": 1796992953
+  },
+  "TITLE_cooks custard": {
+    "price": 40,
+    "ts": 1796992953
+  },
+  "ASIN_B0DYZYRQRW": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "PROD_B0DYZYRQRW": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "IMG_210lIaPkCkL": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "TITLE_bobana whitening milk mask f": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "ASIN_B09BF24NDV": {
+    "price": 206.85,
+    "ts": 1796993055
+  },
+  "PROD_B09BF24NDV": {
+    "price": 206.85,
+    "ts": 1796993055
+  },
+  "IMG_41xHrp3GADL": {
+    "price": 206.85,
+    "ts": 1796993055
+  },
+  "TITLE_drakon roll on deodorant 5in": {
+    "price": 206.85,
+    "ts": 1796993055
   }
 }

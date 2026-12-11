@@ -1,4 +1,101 @@
 {
- "ts": 1796991476,
- "receipts": []
+ "ts": 1796993359,
+ "receipts": [
+  {
+   "ts": 1796992951,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Cooks Custard\n💰 40 جنيه بدل 69\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJKLXG7",
+   "photo": true,
+   "message_id": 19235
+  },
+  {
+   "ts": 1796992952,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Cooks Custard\n💰 40 جنيه بدل 69\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJKLXG7",
+   "photo": true,
+   "message_id": 19236
+  },
+  {
+   "ts": 1796992952,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Cooks Custard\n💰 40 جنيه بدل 69\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJKLXG7",
+   "photo": true,
+   "message_id": 19237
+  },
+  {
+   "ts": 1796992953,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Cooks Custard\n💰 40 جنيه بدل 69\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJKLXG7",
+   "photo": true,
+   "message_id": 923
+  },
+  {
+   "ts": 1796993051,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Bobana Whitening Milk Mask Firming with Collagen, 250gm | Bobana Firming Whitening Milk Mask\n💰 48.29 جنيه بدل 80.28\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0DYZYRQRW",
+   "photo": true,
+   "message_id": 19241
+  },
+  {
+   "ts": 1796993052,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Bobana Whitening Milk Mask Firming with Collagen, 250gm | Bobana Firming Whitening Milk Mask\n💰 48.29 جنيه بدل 80.28\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0DYZYRQRW",
+   "photo": true,
+   "message_id": 19242
+  },
+  {
+   "ts": 1796993052,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Bobana Whitening Milk Mask Firming with Collagen, 250gm | Bobana Firming Whitening Milk Mask\n💰 48.29 جنيه بدل 80.28\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0DYZYRQRW",
+   "photo": true,
+   "message_id": 19243
+  },
+  {
+   "ts": 1796993053,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Bobana Whitening Milk Mask Firming with Collagen, 250gm | Bobana Firming Whitening Milk Mask\n💰 48.29 جنيه بدل 80.28\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0DYZYRQRW",
+   "photo": true,
+   "message_id": 924
+  },
+  {
+   "ts": 1796993054,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Drakon Roll-On Deodorant 5in1 Passion Peak Scent,48h Protection For Sensitive Skin Aluminum Chloride & Alcohol Free,(1+1) Promopack - 50 ml+50ml\n💰 206.85 جنيه بدل 340\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09BF24NDV",
+   "photo": true,
+   "message_id": 19244
+  },
+  {
+   "ts": 1796993054,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Drakon Roll-On Deodorant 5in1 Passion Peak Scent,48h Protection For Sensitive Skin Aluminum Chloride & Alcohol Free,(1+1) Promopack - 50 ml+50ml\n💰 206.85 جنيه بدل 340\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09BF24NDV",
+   "photo": true,
+   "message_id": 19245
+  },
+  {
+   "ts": 1796993055,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Drakon Roll-On Deodorant 5in1 Passion Peak Scent,48h Protection For Sensitive Skin Aluminum Chloride & Alcohol Free,(1+1) Promopack - 50 ml+50ml\n💰 206.85 جنيه بدل 340\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09BF24NDV",
+   "photo": true,
+   "message_id": 19246
+  },
+  {
+   "ts": 1796993055,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Drakon Roll-On Deodorant 5in1 Passion Peak Scent,48h Protection For Sensitive Skin Aluminum Chloride & Alcohol Free,(1+1) Promopack - 50 ml+50ml\n💰 206.85 جنيه بدل 340\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09BF24NDV",
+   "photo": true,
+   "message_id": 925
+  }
+ ]
 }
