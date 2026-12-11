@@ -612,5 +612,21 @@
   "TITLE_corona dark chocolate bar": {
     "price": 18.71,
     "ts": 1796928050
+  },
+  "ASIN_B0BVBVV1SW": {
+    "price": 14.75,
+    "ts": 1796959815
+  },
+  "PROD_B0BVBVV1SW": {
+    "price": 14.75,
+    "ts": 1796959815
+  },
+  "IMG_51j2bGuw5OL": {
+    "price": 14.75,
+    "ts": 1796959815
+  },
+  "TITLE_knorr shish tawook mix pack ": {
+    "price": 14.75,
+    "ts": 1796959815
   }
 }
