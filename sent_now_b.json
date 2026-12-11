@@ -150,10 +150,10 @@
     "cats_total": 17,
     "items": 1811,
     "sent": 0,
-    "max_disc": 72,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "48732709953",
-    "stats_written_at": 1796973035,
+    "run_id": "48735445977",
+    "stats_written_at": 1796974244,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
