@@ -671,19 +671,19 @@
   },
   "ASIN_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1796996526
+    "ts": 1796997730
   },
   "PROD_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1796996526
+    "ts": 1796997730
   },
   "IMG_41C2JM970kL": {
     "price": 28.68,
-    "ts": 1796996526
+    "ts": 1796997730
   },
   "TITLE_speed liquid drain cleaner 1": {
     "price": 28.68,
-    "ts": 1796996526
+    "ts": 1796997730
   },
   "ASIN_B09NW4H146": {
     "price": 169.21,
@@ -748,5 +748,21 @@
   "TITLE_mafaza beef frankfurters": {
     "price": 155,
     "ts": 1796996987
+  },
+  "ASIN_B0HMNQ35QS": {
+    "price": 18.5,
+    "ts": 1796997732
+  },
+  "PROD_B0HMNQ35QS": {
+    "price": 18.5,
+    "ts": 1796997732
+  },
+  "IMG_31x5uWoV+vL": {
+    "price": 18.5,
+    "ts": 1796997732
+  },
+  "TITLE_valley greens green bell pep": {
+    "price": 18.5,
+    "ts": 1796997732
   }
 }
