@@ -644,5 +644,53 @@
   "TITLE_tchibo gold selection coffee": {
     "price": 231,
     "ts": 1796988567
+  },
+  "ASIN_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1796991923
+  },
+  "PROD_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1796991923
+  },
+  "IMG_31+Ce2oALxL": {
+    "price": 40,
+    "ts": 1796991923
+  },
+  "TITLE_cooks custard": {
+    "price": 40,
+    "ts": 1796991923
+  },
+  "ASIN_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796991926
+  },
+  "PROD_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796991926
+  },
+  "IMG_41YCpVjmXwL": {
+    "price": 155,
+    "ts": 1796991926
+  },
+  "TITLE_mafaza beef frankfurters": {
+    "price": 155,
+    "ts": 1796991926
+  },
+  "ASIN_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1796991930
+  },
+  "PROD_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1796991930
+  },
+  "IMG_41bod31xTzL": {
+    "price": 28.2,
+    "ts": 1796991930
+  },
+  "TITLE_norica ground cumin powder": {
+    "price": 28.2,
+    "ts": 1796991930
   }
 }
