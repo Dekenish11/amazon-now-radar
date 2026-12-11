@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2366,
-    "sent": 0,
-    "max_disc": 54,
+    "items": 2489,
+    "sent": 4,
+    "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48779343739",
-    "stats_written_at": 1796991608,
+    "run_id": "48784028389",
+    "stats_written_at": 1796993444,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -651,5 +651,69 @@
   "TITLE_hero baby follow on formula ": {
     "price": 212.86,
     "ts": 1796977029
+  },
+  "ASIN_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1796992745
+  },
+  "PROD_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1796992745
+  },
+  "IMG_418NU1Gl1WL": {
+    "price": 15,
+    "ts": 1796992745
+  },
+  "TITLE_mafa iceberg 1 pc": {
+    "price": 15,
+    "ts": 1796992745
+  },
+  "ASIN_B08WJNQFVH": {
+    "price": 28.68,
+    "ts": 1796992747
+  },
+  "PROD_B08WJNQFVH": {
+    "price": 28.68,
+    "ts": 1796992747
+  },
+  "IMG_41C2JM970kL": {
+    "price": 28.68,
+    "ts": 1796992747
+  },
+  "TITLE_speed liquid drain cleaner 1": {
+    "price": 28.68,
+    "ts": 1796992747
+  },
+  "ASIN_B09NW4H146": {
+    "price": 169.21,
+    "ts": 1796992750
+  },
+  "PROD_B09NW4H146": {
+    "price": 169.21,
+    "ts": 1796992750
+  },
+  "IMG_41Aod6jWXSL": {
+    "price": 169.21,
+    "ts": 1796992750
+  },
+  "TITLE_entemah french press coffee ": {
+    "price": 169.21,
+    "ts": 1796992750
+  },
+  "ASIN_B08WJMYB82": {
+    "price": 39.9,
+    "ts": 1796992752
+  },
+  "PROD_B08WJMYB82": {
+    "price": 39.9,
+    "ts": 1796992752
+  },
+  "IMG_31qH-qEArVL": {
+    "price": 39.9,
+    "ts": 1796992752
+  },
+  "TITLE_maxell magic waves air fresh": {
+    "price": 39.9,
+    "ts": 1796992752
   }
 }
