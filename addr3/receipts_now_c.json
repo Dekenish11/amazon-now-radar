@@ -1,37 +1,37 @@
 {
- "ts": 1797000654,
+ "ts": 1797002452,
  "receipts": [
   {
-   "ts": 1796999966,
+   "ts": 1797001750,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 64% في أمازون ناو 🔁\n📦 Speed liquid drain cleaner , 125 gm\n💰 28.68 جنيه بدل 79\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJNQFVH",
-   "photo": true,
-   "message_id": 19349
+   "photo": false,
+   "message_id": 19370
   },
   {
-   "ts": 1796999967,
+   "ts": 1797001750,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 64% في أمازون ناو 🔁\n📦 Speed liquid drain cleaner , 125 gm\n💰 28.68 جنيه بدل 79\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJNQFVH",
    "photo": true,
-   "message_id": 19350
+   "message_id": 19371
   },
   {
-   "ts": 1796999968,
+   "ts": 1797001751,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 64% في أمازون ناو 🔁\n📦 Speed liquid drain cleaner , 125 gm\n💰 28.68 جنيه بدل 79\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJNQFVH",
    "photo": true,
-   "message_id": 19351
+   "message_id": 19372
   },
   {
-   "ts": 1796999968,
+   "ts": 1797001751,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 64% في أمازون ناو 🔁\n📦 Speed liquid drain cleaner , 125 gm\n💰 28.68 جنيه بدل 79\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJNQFVH",
    "photo": true,
-   "message_id": 947
+   "message_id": 951
   }
  ]
 }
