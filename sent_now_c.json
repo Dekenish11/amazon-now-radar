@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "ASIN_B09H6LZR7Y": {
     "price": 20.85,
     "ts": 1796792408
@@ -635,5 +636,21 @@
   "TITLE_bubbles disposable nursing p": {
     "price": 103.95,
     "ts": 1796969874
+  },
+  "ASIN_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796970561
+  },
+  "PROD_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1796970561
+  },
+  "IMG_41YCpVjmXwL": {
+    "price": 155,
+    "ts": 1796970561
+  },
+  "TITLE_mafaza beef frankfurters": {
+    "price": 155,
+    "ts": 1796970561
   }
 }
