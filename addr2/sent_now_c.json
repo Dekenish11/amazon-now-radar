@@ -4,11 +4,11 @@
     "cats_done": 16,
     "cats_total": 16,
     "items": 2403,
-    "sent": 0,
+    "sent": 1,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48889541087",
-    "stats_written_at": 1797028967,
+    "run_id": "48894023548",
+    "stats_written_at": 1797030777,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -763,5 +763,21 @@
   "TITLE_agrovate fresh broccoli": {
     "price": 27.95,
     "ts": 1797026815
+  },
+  "ASIN_B08WJPYF9B": {
+    "price": 39.9,
+    "ts": 1797030133
+  },
+  "PROD_B08WJPYF9B": {
+    "price": 39.9,
+    "ts": 1797030133
+  },
+  "IMG_31taqcyy3BL": {
+    "price": 39.9,
+    "ts": 1797030133
+  },
+  "TITLE_معطر جو سبرايز برائحة الرومب": {
+    "price": 39.9,
+    "ts": 1797030133
   }
 }
