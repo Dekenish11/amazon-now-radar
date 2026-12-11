@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1885,
+    "items": 1886,
     "sent": 2,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48706234257",
-    "stats_written_at": 1796960470,
+    "run_id": "48707484666",
+    "stats_written_at": 1796961034,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B08X49S1Z6": {
     "price": 28,
@@ -46,19 +47,19 @@
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796961907
+    "ts": 1796961913
   },
   "PROD_B07YP1DG5T": {
     "price": 392.25,
-    "ts": 1796961907
+    "ts": 1796961913
   },
   "IMG_41hz1q1BP7L": {
     "price": 392.25,
-    "ts": 1796961907
+    "ts": 1796961913
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
-    "ts": 1796961907
+    "ts": 1796961913
   },
   "ASIN_B07QZNNQZ2": {
     "price": 18.38,
@@ -514,18 +515,18 @@
   },
   "ASIN_B0BVBVV1SW": {
     "price": 14.75,
-    "ts": 1796960431
+    "ts": 1796960996
   },
   "PROD_B0BVBVV1SW": {
     "price": 14.75,
-    "ts": 1796960431
+    "ts": 1796960996
   },
   "IMG_51j2bGuw5OL": {
     "price": 14.75,
-    "ts": 1796960431
+    "ts": 1796960996
   },
   "TITLE_knorr shish tawook mix pack ": {
     "price": 14.75,
-    "ts": 1796960431
+    "ts": 1796960996
   }
 }
