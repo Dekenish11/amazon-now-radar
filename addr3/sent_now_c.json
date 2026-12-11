@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2383,
-    "sent": 0,
+    "items": 2386,
+    "sent": 1,
     "max_disc": 54,
     "session_healthy": true,
-    "run_id": "48737795316",
-    "stats_written_at": 1796975384,
+    "run_id": "48741975070",
+    "stats_written_at": 1796977181,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -635,5 +635,21 @@
   "TITLE_bubbles disposable nursing p": {
     "price": 103.95,
     "ts": 1796969874
+  },
+  "ASIN_B08WJMNDNB": {
+    "price": 212.86,
+    "ts": 1796977029
+  },
+  "PROD_B08WJMNDNB": {
+    "price": 212.86,
+    "ts": 1796977029
+  },
+  "IMG_41-I+GcnzNL": {
+    "price": 212.86,
+    "ts": 1796977029
+  },
+  "TITLE_hero baby follow on formula ": {
+    "price": 212.86,
+    "ts": 1796977029
   }
 }

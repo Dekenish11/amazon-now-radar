@@ -1,4 +1,37 @@
 {
- "ts": 1796975384,
- "receipts": []
+ "ts": 1796977181,
+ "receipts": [
+  {
+   "ts": 1796977028,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Follow-on Formula Milk Stage2-400g\n💰 212.86 جنيه بدل 349.75\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJMNDNB",
+   "photo": true,
+   "message_id": 18962
+  },
+  {
+   "ts": 1796977029,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Follow-on Formula Milk Stage2-400g\n💰 212.86 جنيه بدل 349.75\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJMNDNB",
+   "photo": true,
+   "message_id": 18963
+  },
+  {
+   "ts": 1796977029,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Follow-on Formula Milk Stage2-400g\n💰 212.86 جنيه بدل 349.75\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJMNDNB",
+   "photo": true,
+   "message_id": 18964
+  },
+  {
+   "ts": 1796977029,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Follow-on Formula Milk Stage2-400g\n💰 212.86 جنيه بدل 349.75\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJMNDNB",
+   "photo": true,
+   "message_id": 862
+  }
+ ]
 }
