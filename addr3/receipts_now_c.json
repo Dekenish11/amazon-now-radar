@@ -1,4 +1,37 @@
 {
- "ts": 1796968211,
- "receipts": []
+ "ts": 1796970027,
+ "receipts": [
+  {
+   "ts": 1796969872,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Bubbles Disposable Nursing Pads, Soft and Super Absorbent Breast Pads up to 120ml, Breastfeeding Supplies for Mums, 10 Pieces\n💰 103.95 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CP2LJBY1",
+   "photo": true,
+   "message_id": 18845
+  },
+  {
+   "ts": 1796969873,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Bubbles Disposable Nursing Pads, Soft and Super Absorbent Breast Pads up to 120ml, Breastfeeding Supplies for Mums, 10 Pieces\n💰 103.95 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CP2LJBY1",
+   "photo": true,
+   "message_id": 18846
+  },
+  {
+   "ts": 1796969873,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Bubbles Disposable Nursing Pads, Soft and Super Absorbent Breast Pads up to 120ml, Breastfeeding Supplies for Mums, 10 Pieces\n💰 103.95 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CP2LJBY1",
+   "photo": true,
+   "message_id": 18847
+  },
+  {
+   "ts": 1796969874,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Bubbles Disposable Nursing Pads, Soft and Super Absorbent Breast Pads up to 120ml, Breastfeeding Supplies for Mums, 10 Pieces\n💰 103.95 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0CP2LJBY1",
+   "photo": true,
+   "message_id": 837
+  }
+ ]
 }

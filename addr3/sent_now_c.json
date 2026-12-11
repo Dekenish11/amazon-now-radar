@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2383,
-    "sent": 0,
+    "items": 2388,
+    "sent": 1,
     "max_disc": 54,
     "session_healthy": true,
-    "run_id": "48722004820",
-    "stats_written_at": 1796968211,
+    "run_id": "48725769444",
+    "stats_written_at": 1796970027,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -619,5 +619,21 @@
   "TITLE_valley greens yellow bell pe": {
     "price": 30.25,
     "ts": 1796939046
+  },
+  "ASIN_B0CP2LJBY1": {
+    "price": 103.95,
+    "ts": 1796969874
+  },
+  "PROD_B0CP2LJBY1": {
+    "price": 103.95,
+    "ts": 1796969874
+  },
+  "IMG_318udDxte+L": {
+    "price": 103.95,
+    "ts": 1796969874
+  },
+  "TITLE_bubbles disposable nursing p": {
+    "price": 103.95,
+    "ts": 1796969874
   }
 }
