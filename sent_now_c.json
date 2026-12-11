@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2425,
-    "sent": 1,
+    "items": 2427,
+    "sent": 0,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48881484207",
-    "stats_written_at": 1797025963,
+    "run_id": "48879808604",
+    "stats_written_at": 1797025406,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNCDK5Y": {
     "price": 45,
@@ -655,19 +654,19 @@
   },
   "ASIN_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1797002534
+    "ts": 1797003152
   },
   "PROD_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1797002534
+    "ts": 1797003152
   },
   "IMG_41C2JM970kL": {
     "price": 28.68,
-    "ts": 1797002534
+    "ts": 1797003152
   },
   "TITLE_speed liquid drain cleaner 1": {
     "price": 28.68,
-    "ts": 1797002534
+    "ts": 1797003152
   },
   "ASIN_B07MJM1LVJ": {
     "price": 103.32,
@@ -733,52 +732,36 @@
     "price": 18.5,
     "ts": 1796997741
   },
-  "ASIN_B08WJPYF9B": {
-    "price": 39.9,
-    "ts": 1797011183
-  },
-  "PROD_B08WJPYF9B": {
-    "price": 39.9,
-    "ts": 1797011183
-  },
-  "IMG_31taqcyy3BL": {
-    "price": 39.9,
-    "ts": 1797011183
-  },
-  "TITLE_معطر جو سبرايز برائحة الرومب": {
-    "price": 39.9,
-    "ts": 1797011183
-  },
   "ASIN_B0HH934FF1": {
     "price": 23.1,
-    "ts": 1797020551
+    "ts": 1797021117
   },
   "PROD_B0HH934FF1": {
     "price": 23.1,
-    "ts": 1797020551
+    "ts": 1797021117
   },
   "IMG_31g3y28vZPL": {
     "price": 23.1,
-    "ts": 1797020551
+    "ts": 1797021117
   },
   "TITLE_diva mini foaming hand wash ": {
     "price": 23.1,
-    "ts": 1797020551
+    "ts": 1797021117
   },
   "ASIN_B0FWCTZ8FT": {
     "price": 27.95,
-    "ts": 1797025599
+    "ts": 1797026815
   },
   "PROD_B0FWCTZ8FT": {
     "price": 27.95,
-    "ts": 1797025599
+    "ts": 1797026815
   },
   "IMG_31xwdSo0xXL": {
     "price": 27.95,
-    "ts": 1797025599
+    "ts": 1797026815
   },
   "TITLE_agrovate fresh broccoli": {
     "price": 27.95,
-    "ts": 1797025599
+    "ts": 1797026815
   }
 }
