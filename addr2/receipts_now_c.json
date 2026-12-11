@@ -1,37 +1,69 @@
 {
- "ts": 1796996594,
+ "ts": 1796998419,
  "receipts": [
   {
-   "ts": 1796995925,
+   "ts": 1796997737,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 64% في أمازون ناو 🔁\n📦 Speed liquid drain cleaner , 125 gm\n💰 28.68 جنيه بدل 79\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJNQFVH",
    "photo": true,
-   "message_id": 19286
+   "message_id": 19322
   },
   {
-   "ts": 1796995926,
+   "ts": 1796997738,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 64% في أمازون ناو 🔁\n📦 Speed liquid drain cleaner , 125 gm\n💰 28.68 جنيه بدل 79\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJNQFVH",
    "photo": true,
-   "message_id": 19287
+   "message_id": 19323
   },
   {
-   "ts": 1796995926,
+   "ts": 1796997738,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 64% في أمازون ناو 🔁\n📦 Speed liquid drain cleaner , 125 gm\n💰 28.68 جنيه بدل 79\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJNQFVH",
    "photo": true,
-   "message_id": 19288
+   "message_id": 19324
   },
   {
-   "ts": 1796995927,
+   "ts": 1796997739,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 64% في أمازون ناو 🔁\n📦 Speed liquid drain cleaner , 125 gm\n💰 28.68 جنيه بدل 79\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJNQFVH",
    "photo": true,
-   "message_id": 934
+   "message_id": 942
+  },
+  {
+   "ts": 1796997740,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Green Bell Pepper 500g\n💰 18.5 جنيه بدل 33\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNQ35QS",
+   "photo": true,
+   "message_id": 19325
+  },
+  {
+   "ts": 1796997740,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Green Bell Pepper 500g\n💰 18.5 جنيه بدل 33\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNQ35QS",
+   "photo": true,
+   "message_id": 19326
+  },
+  {
+   "ts": 1796997740,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Green Bell Pepper 500g\n💰 18.5 جنيه بدل 33\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNQ35QS",
+   "photo": true,
+   "message_id": 19327
+  },
+  {
+   "ts": 1796997741,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Green Bell Pepper 500g\n💰 18.5 جنيه بدل 33\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNQ35QS",
+   "photo": true,
+   "message_id": 943
   }
  ]
 }

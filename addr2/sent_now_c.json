@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2381,
-    "sent": 1,
+    "items": 2377,
+    "sent": 2,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48792616516",
-    "stats_written_at": 1796996594,
+    "run_id": "48797656556",
+    "stats_written_at": 1796998419,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -654,19 +654,19 @@
   },
   "ASIN_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1796995927
+    "ts": 1796997739
   },
   "PROD_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1796995927
+    "ts": 1796997739
   },
   "IMG_41C2JM970kL": {
     "price": 28.68,
-    "ts": 1796995927
+    "ts": 1796997739
   },
   "TITLE_speed liquid drain cleaner 1": {
     "price": 28.68,
-    "ts": 1796995927
+    "ts": 1796997739
   },
   "ASIN_B07MJM1LVJ": {
     "price": 103.32,
@@ -715,5 +715,21 @@
   "TITLE_tchibo gold selection coffee": {
     "price": 231,
     "ts": 1796992582
+  },
+  "ASIN_B0HMNQ35QS": {
+    "price": 18.5,
+    "ts": 1796997741
+  },
+  "PROD_B0HMNQ35QS": {
+    "price": 18.5,
+    "ts": 1796997741
+  },
+  "IMG_31x5uWoV+vL": {
+    "price": 18.5,
+    "ts": 1796997741
+  },
+  "TITLE_valley greens green bell pep": {
+    "price": 18.5,
+    "ts": 1796997741
   }
 }
