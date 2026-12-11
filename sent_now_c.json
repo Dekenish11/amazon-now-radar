@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
@@ -7,10 +8,10 @@
     "sent": 1,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48802993108",
-    "stats_written_at": 1797000216,
+    "run_id": "48804806976",
+    "stats_written_at": 1797000766,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNCDK5Y": {
     "price": 45,
@@ -654,19 +655,19 @@
   },
   "ASIN_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1797001530
+    "ts": 1797001562
   },
   "PROD_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1797001530
+    "ts": 1797001562
   },
   "IMG_41C2JM970kL": {
     "price": 28.68,
-    "ts": 1797001530
+    "ts": 1797001562
   },
   "TITLE_speed liquid drain cleaner 1": {
     "price": 28.68,
-    "ts": 1797001530
+    "ts": 1797001562
   },
   "ASIN_B07MJM1LVJ": {
     "price": 103.32,
