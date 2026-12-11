@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2084,
-    "sent": 0,
-    "max_disc": 60,
+    "items": 2069,
+    "sent": 1,
+    "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48853426248",
-    "stats_written_at": 1797016270,
+    "run_id": "48858829275",
+    "stats_written_at": 1797018083,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -655,5 +655,21 @@
   "TITLE_agrovate chinese garlic": {
     "price": 32.5,
     "ts": 1797012316
+  },
+  "ASIN_B0DG5Y82K5": {
+    "price": 235.2,
+    "ts": 1797017800
+  },
+  "PROD_B0DG5Y82K5": {
+    "price": 235.2,
+    "ts": 1797017800
+  },
+  "IMG_31VdBEa3V-L": {
+    "price": 235.2,
+    "ts": 1797017800
+  },
+  "TITLE_zero frizz keratin hair seru": {
+    "price": 235.2,
+    "ts": 1797017800
   }
 }
