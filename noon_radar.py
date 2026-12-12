@@ -241,6 +241,7 @@ def scan_category(session, label, path, start_page):
     stop = ""
     seen_here = set()
     last_first = None
+    wrapped = False
     while pages < PAGES_PER_CATEGORY:
         if time_up():
             stop = "الوقت خلص"
@@ -248,9 +249,29 @@ def scan_category(session, label, path, start_page):
         text = fetch(session, f"{BASE}{path}?page={page}")
         cards = parse_cards(text)
         if not cards:
+            # noon sometimes answers a real page with its landing page instead,
+            # which looks exactly like the end of a category. Ask again twice
+            # before believing it, so a soft throttle cannot silently drop a
+            # whole section from the round.
+            for _ in range(2):
+                time.sleep(3)
+                text = fetch(session, f"{BASE}{path}?page={page}")
+                cards = parse_cards(text)
+                if cards:
+                    break
+        if not cards:
+            # A page past the end of a category comes back as a landing page
+            # with no cards. If the stored cursor is already past the end the
+            # category would come back empty every round, so start it over from
+            # the top instead and wrap the cursor.
+            if pages == 0 and start_page != 1 and not wrapped:
+                page = 1
+                wrapped = True
+                continue
             if pages == 0:
                 raise Blocked(f"no cards on page {page} ({len(text)} bytes)")
-            stop = "الصفحة رجعت فاضية"
+            stop = "لفة كاملة"
+            page = 1
             break
         if cards[0]["sku"] == last_first:
             # noon stops at 50 pages per category and repeats the last one.
@@ -270,7 +291,7 @@ def scan_category(session, label, path, start_page):
             stop = "لفة كاملة"
             page = 1
             break
-        time.sleep(0.4)
+        time.sleep(0.6)
     return items, pages, page, stop
 
 
@@ -418,6 +439,9 @@ def main():
         except Blocked as e:
             stats["blocked"].append(f"{label}: {str(e)[:120]}")
             print(f"[blocked] {label}: {e}")
+            # Start this category from the top next round: a block here is not
+            # a reason to keep coming back to the same page forever.
+            cursors[path] = 1
             continue
         stats["pages"] += pages
         cursors[path] = next_page

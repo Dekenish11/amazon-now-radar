@@ -22,7 +22,7 @@ concurrency:
 env:
   REPEAT_HIGH_DISCOUNT_MIN: "70"
   MAX_ALERTS: "60"
-  MAX_RUN_SECONDS: "780"
+  MAX_RUN_SECONDS: "1020"
 
 jobs:
   scan:
