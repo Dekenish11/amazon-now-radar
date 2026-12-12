@@ -1,0 +1,545 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Noon Egypt Deals Radar
+Scans noon.com/egypt-en category pages and alerts a Telegram bot on products
+discounted at or above the threshold for their section.
+
+How it reads noon: noon refuses plain `requests` from a server (read timeout)
+and resets its own /_vs/ JSON API from a server IP, but the category HTML
+answers curl_cffi impersonating Chrome. So every page is fetched with
+curl_cffi and the product cards are parsed out of the HTML. No account, no
+cookies, no card.
+
+The watch list is SECTIONS below: each section carries its own threshold, and
+every section lists the noon category pages it reads. Changing a threshold is
+one number in one place.
+
+State lives in sent_noon.json (committed back by the workflow). A per-category
+page cursor also lives there, so each round continues deeper into a category
+instead of re-reading the same first pages.
+
+Env:
+  NOON_TELEGRAM_TOKEN       (required to send) bot token for the noon bot
+  NOON_CHAT_ID              comma-separated chat ids (channel + owner chats)
+  NOON_OWNER_CHAT_ID        optional; end-of-round summary goes here only
+  NOON_MIN_DEVICES          default 30
+  NOON_MIN_SNEAKERS         default 50
+  NOON_MIN_GROCERY          default 40
+  NOON_MIN_CLOTHES          default 50
+  NOON_MIN_HOME             default 30
+  REPEAT_HIGH_DISCOUNT_MIN  default 70 (this band re-alerts every round)
+  PAGES_PER_CATEGORY        default 10 (50 products per page)
+  MAX_ALERTS                default 60 sends per round
+  MAX_RUN_SECONDS           default 780
+  NOON_CATEGORIES           optional "label=path,label=path" override
+  DRY_RUN                   "1" prints what it would send, sends nothing
+"""
+
+import html as htmlmod
+import json
+import os
+import re
+import time
+import urllib.parse
+
+try:
+    from curl_cffi import requests as cf
+except Exception:  # pragma: no cover - the workflow installs it
+    print("curl_cffi is missing; install requirements-noon.txt")
+    raise
+
+TELEGRAM_TOKEN = (os.environ.get("NOON_TELEGRAM_TOKEN")
+                  or os.environ.get("TELEGRAM_TOKEN") or "").strip()
+CHAT_ID = (os.environ.get("NOON_CHAT_ID") or os.environ.get("CHAT_ID") or "").strip()
+OWNER_CHAT_ID = (os.environ.get("NOON_OWNER_CHAT_ID") or "").strip()
+REPEAT_HIGH_DISCOUNT_MIN = int((os.environ.get("REPEAT_HIGH_DISCOUNT_MIN") or "70").strip())
+PAGES_PER_CATEGORY = int((os.environ.get("PAGES_PER_CATEGORY") or "10").strip())
+MAX_ALERTS = int((os.environ.get("MAX_ALERTS") or "60").strip())
+MAX_RUN_SECONDS = int((os.environ.get("MAX_RUN_SECONDS") or "780").strip())
+DRY_RUN = (os.environ.get("DRY_RUN") or "").strip() == "1"
+
+START_TS = time.time()
+STATE_FILE = "sent_noon.json"
+OUT_DIR = "out"
+BASE = "https://www.noon.com"
+STATE_TTL_DAYS = 7
+REPEAT_DISCOUNT_JUMP = 5      # re-alert when the discount grew this many points
+PRICE_DROP_ALERT = 0.15       # re-alert when the price fell 15%+ since last alert
+SEND_INTERVAL = 2.5           # Telegram allows about 20 messages a minute per chat
+CAPTION_NAME_MAX = 180
+
+
+def env_int(name, default):
+    try:
+        return int((os.environ.get(name) or str(default)).strip())
+    except Exception:
+        return int(default)
+
+
+# His buckets, his numbers. Each section: (section label, threshold, categories)
+# and each category: (label, noon path). Every path was opened live and returned
+# 50 product cards on page 1.
+SECTIONS = [
+    ("الأجهزة", env_int("NOON_MIN_DEVICES", 30), [
+        ("موبايلات", "/egypt-en/electronics-and-mobiles/mobiles-and-tablets/"),
+        ("لابتوبات", "/egypt-en/electronics-and-mobiles/computers-and-accessories/computers-new/laptops/"),
+        ("تلفزيونات", "/egypt-en/electronics-and-mobiles/television-and-video/televisions/"),
+        ("سماعات", "/egypt-en/electronics-and-mobiles/portable-audio-and-video/headphones-24056/"),
+        ("ساعات ذكية", "/egypt-en/electronics-and-mobiles/wearable-technology/smart-watches-and-accessories/"),
+        ("تلاجات", "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/"),
+        ("غسالات", "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/"),
+        ("تكييفات", "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-conditioners/"),
+        ("أجهزة مطبخ صغيرة", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/"),
+        ("خلاطات", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/blenders-appliance/"),
+    ]),
+    ("الكوتشيات", env_int("NOON_MIN_SNEAKERS", 50), [
+        ("كوتشي رجالي", "/egypt-en/fashion/men-31225/shoes-17421/fashion-sneakers-20082/"),
+        ("كوتشي حريمي", "/egypt-en/fashion/women-31229/shoes-16238/fashion-sneakers-24738/"),
+        ("كوتشي أطفال", "/egypt-en/eg-kids-sneakers-fk/"),
+    ]),
+    ("المواد الغذائية", env_int("NOON_MIN_GROCERY", 40), [
+        ("سوبر ماركت", "/egypt-en/grocery-store/"),
+        ("ألبان وأجبان", "/egypt-en/grocery-store/dairy-cheese-and-eggs/"),
+        ("شوكولاتة وحلويات", "/egypt-en/grocery-store/candy-and-chocolate-16889/"),
+        ("مشروبات", "/egypt-en/grocery-store/beverages-16314/"),
+        ("سناكس", "/egypt-en/grocery-store/snack-foods/"),
+        ("فطار", "/egypt-en/grocery-store/breakfast-foods/"),
+    ]),
+    ("الملابس", env_int("NOON_MIN_CLOTHES", 50), [
+        ("ترينديول", "/egypt-en/trendyol/"),
+        ("ديفاكتو", "/egypt-en/defacto/"),
+        ("ملابس رجالي", "/egypt-en/fashion/eg-fashion-men-cat/"),
+        ("ملابس حريمي", "/egypt-en/fashion/eg-fashion-women-cat/"),
+        ("ملابس أطفال", "/egypt-en/fashion/boys-31221/eg-kids-clothing/"),
+    ]),
+    ("مستلزمات البيت والمطبخ", env_int("NOON_MIN_HOME", 30), [
+        ("أدوات مطبخ", "/egypt-en/home-and-kitchen/kitchen-and-dining/"),
+        ("مفروشات", "/egypt-en/home-and-kitchen/bedding-16171/"),
+        ("حمام", "/egypt-en/home-and-kitchen/bath-16182/"),
+        ("مستلزمات منزل", "/egypt-en/home-and-kitchen/household-supplies/"),
+    ]),
+]
+
+
+def plan():
+    """Flatten SECTIONS into (section, threshold, label, path) work items."""
+    raw = (os.environ.get("NOON_CATEGORIES") or "").strip()
+    if raw:
+        out = []
+        for part in raw.split(","):
+            part = part.strip()
+            if not part:
+                continue
+            label, path = (part.split("=", 1) if "=" in part else (part, part))
+            out.append(("تجربة", env_int("NOON_MIN_DEVICES", 30), label.strip(), path.strip()))
+        return out
+    return [(s, th, label, path) for s, th, cats in SECTIONS for label, path in cats]
+
+
+def time_up():
+    return (time.time() - START_TS) > MAX_RUN_SECONDS
+
+
+def esc(s):
+    return htmlmod.escape(s or "", quote=False)
+
+
+def fmt(n):
+    if n is None:
+        return ""
+    return f"{n:,.0f}" if float(n).is_integer() else f"{n:,.2f}".rstrip("0").rstrip(".")
+
+
+# ---------------------------------------------------------------- reading noon
+
+CARD_PRICE = re.compile(r'data-qa="plp-product-box-price".*?_amount_[^"]*">([\d,\.]+)<', re.S)
+CARD_OLD = re.compile(r'_oldPrice_[^"]*"[^>]*>([\d,\.]+)<')
+CARD_BADGE = re.compile(r'_discount_[^"]*"[^>]*>(\d+)%\s*Off')
+CARD_HREF = re.compile(r'<a href="(/egypt-en/[^"]*?/p/)')
+CARD_NAME = re.compile(r'data-qa="productImagePLP_([^"]*)"')
+CARD_IMG = re.compile(r'https://f\.nooncdn\.com/p/pzsku/[^"\s]+?\.jpg\?width=800')
+CARD_ALT = re.compile(r'alt="([^"]+?) - Image 1"')
+
+
+def num(s):
+    try:
+        return float(str(s).replace(",", ""))
+    except Exception:
+        return None
+
+
+def parse_cards(page_html):
+    """Every product card on a category page: name, price, was-price, link."""
+    items = []
+    for chunk in page_html.split('data-qa="plp-product-box"')[1:]:
+        href_m = CARD_HREF.search(chunk)
+        if not href_m:
+            continue
+        href = href_m.group(1)
+        price_m = CARD_PRICE.search(chunk)
+        price = num(price_m.group(1)) if price_m else None
+        if not price:
+            continue
+        old_m = CARD_OLD.search(chunk)
+        old = num(old_m.group(1)) if old_m else None
+        badge = CARD_BADGE.search(chunk)
+        sku_m = re.search(r"/(N[0-9A-Z]+)/p/", href)
+        sku = sku_m.group(1) if sku_m else href.rstrip("/").split("/")[-2]
+        name_m = CARD_NAME.search(chunk)
+        name = htmlmod.unescape(name_m.group(1)) if name_m else None
+        if not name:
+            alt_m = CARD_ALT.search(chunk)
+            name = htmlmod.unescape(alt_m.group(1)) if alt_m else sku
+        img_m = CARD_IMG.search(chunk)
+        if old and old > price:
+            discount = int(round((1 - price / old) * 100))
+        else:
+            old = None
+            discount = 0
+        # The card's own badge is only a cross-check; the two prices are the truth.
+        if badge and not old:
+            discount = int(badge.group(1))
+        items.append({
+            "sku": sku,
+            "name": " ".join((name or "").split()),
+            "href": href,
+            "price": price,
+            "old": old,
+            "discount": discount,
+            "img": img_m.group(0) if img_m else None,
+        })
+    return items
+
+
+class Blocked(Exception):
+    pass
+
+
+def fetch(session, url, attempts=3):
+    last = None
+    for i in range(attempts):
+        try:
+            r = session.get(url, timeout=45)
+            if r.status_code == 200:
+                return r.text
+            last = f"http {r.status_code}"
+            if r.status_code in (403, 429, 503):
+                time.sleep(4 * (i + 1))
+                continue
+        except Exception as e:
+            last = f"{type(e).__name__}: {str(e)[:120]}"
+            time.sleep(3 * (i + 1))
+    raise Blocked(str(last))
+
+
+def scan_category(session, label, path, start_page):
+    """Walk pages from the stored cursor; return items, pages walked, next cursor."""
+    items = []
+    pages = 0
+    page = start_page
+    stop = ""
+    seen_here = set()
+    last_first = None
+    while pages < PAGES_PER_CATEGORY:
+        if time_up():
+            stop = "الوقت خلص"
+            break
+        text = fetch(session, f"{BASE}{path}?page={page}")
+        cards = parse_cards(text)
+        if not cards:
+            if pages == 0:
+                raise Blocked(f"no cards on page {page} ({len(text)} bytes)")
+            stop = "الصفحة رجعت فاضية"
+            break
+        if cards[0]["sku"] == last_first:
+            # noon stops at 50 pages per category and repeats the last one.
+            stop = "لفة كاملة"
+            page = 1
+            break
+        last_first = cards[0]["sku"]
+        for it in cards:
+            if it["sku"] in seen_here:
+                continue
+            seen_here.add(it["sku"])
+            it["label"] = label
+            items.append(it)
+        pages += 1
+        page += 1
+        if page > 50:
+            stop = "لفة كاملة"
+            page = 1
+            break
+        time.sleep(0.4)
+    return items, pages, page, stop
+
+
+# ------------------------------------------------------------------- telegram
+
+SEND_RECEIPTS = []
+LAST_ERR = ""
+
+
+def _tg(method, payload, attempts=4):
+    """One Telegram call, retrying the flood wait the API asks for."""
+    global LAST_ERR
+    url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/{method}"
+    for i in range(attempts):
+        try:
+            r = cf.post(url, json=payload, timeout=30)
+            if r.status_code == 200:
+                try:
+                    return True, (r.json() or {}).get("result", {}).get("message_id")
+                except Exception:
+                    return True, None
+            LAST_ERR = f"{method} http {r.status_code} {r.text[:200]}"
+            if r.status_code == 429:
+                try:
+                    wait = int((r.json() or {}).get("parameters", {}).get("retry_after") or 20)
+                except Exception:
+                    wait = 20
+                time.sleep(min(wait, 60))
+                continue
+            if r.status_code >= 500:
+                time.sleep(5 * (i + 1))
+                continue
+            return False, LAST_ERR
+        except Exception as e:
+            LAST_ERR = f"{method} exc {type(e).__name__} {str(e)[:100]}"
+            time.sleep(3 * (i + 1))
+    return False, LAST_ERR
+
+
+def tg_send_photo(photo, caption, ids):
+    ok_any = False
+    for cid in ids:
+        ok, mid = _tg("sendPhoto", {"chat_id": cid, "photo": photo,
+                                    "caption": caption, "parse_mode": "HTML"})
+        SEND_RECEIPTS.append({"chat": cid[-4:], "photo": True, "ok": ok,
+                              "message_id": mid, "ts": int(time.time())})
+        ok_any = ok_any or ok
+    return ok_any
+
+
+def tg_send(text, ids):
+    ok_any = False
+    for cid in ids:
+        ok, mid = _tg("sendMessage", {"chat_id": cid, "text": text,
+                                      "parse_mode": "HTML",
+                                      "disable_web_page_preview": False})
+        SEND_RECEIPTS.append({"chat": cid[-4:], "ok": ok, "message_id": mid,
+                              "ts": int(time.time())})
+        ok_any = ok_any or ok
+    return ok_any
+
+
+def chat_ids(owners_only=False):
+    raw = OWNER_CHAT_ID if (owners_only and OWNER_CHAT_ID) else CHAT_ID
+    return [c.strip() for c in (raw or "").split(",") if c.strip()]
+
+
+def alert_message(it):
+    link = urllib.parse.urljoin(BASE, it["href"].split("?")[0])
+    name = it["name"] or ""
+    if len(name) > CAPTION_NAME_MAX:
+        name = name[:CAPTION_NAME_MAX - 1].rstrip() + "…"
+    return (
+        f"🛒 <b>خصم {it['discount']}% في نون</b>\n"
+        f"{esc(name)}\n"
+        f"💰 <b>{fmt(it['price'])} جنيه</b>"
+        + (f" بدل <s>{fmt(it['old'])}</s>" if it["old"] else "")
+        + f"\n🏷 القسم: <b>{esc(it['label'])}</b> — {esc(it['section'])}"
+        + f"\n🔗 {link}"
+    )
+
+
+# ---------------------------------------------------------------------- state
+
+def load_state():
+    try:
+        with open(STATE_FILE, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def save_state(state):
+    cutoff = time.time() - STATE_TTL_DAYS * 86400
+    out = {}
+    for k, v in state.items():
+        if k.startswith("__"):
+            out[k] = v
+        elif isinstance(v, dict) and float(v.get("ts") or 0) > cutoff:
+            out[k] = v
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+
+
+def alert_worthy(prev, discount, price):
+    if not prev:
+        return True
+    if discount >= REPEAT_HIGH_DISCOUNT_MIN:
+        return True
+    if discount >= int(prev.get("discount") or 0) + REPEAT_DISCOUNT_JUMP:
+        return True
+    return bool(price and prev.get("price") and price <= prev["price"] * (1 - PRICE_DROP_ALERT))
+
+
+# ----------------------------------------------------------------------- scan
+
+def main():
+    work = plan()
+    state = load_state()
+    cursors = dict(state.get("__cursor__") or {})
+    stats = {
+        "scanned": 0, "offers": 0, "alerts": 0, "backlog": 0, "top": 0,
+        "fails": [], "pages": 0, "stopped": {}, "blocked": [],
+        "per_category": {}, "per_section": {},
+        "bands": {"30-39": 0, "40-49": 0, "50-59": 0, "60-69": 0, "70+": 0},
+    }
+    session = cf.Session(impersonate="chrome")
+    session.headers.update({"accept-language": "en-EG,en;q=0.9"})
+    seen_skus = set()
+    deals = {}
+
+    # ---- pass 1: read every category
+    for section, threshold, label, path in work:
+        if time_up():
+            stats["stopped"]["__round__"] = "الوقت خلص قبل ما تخلص الأقسام"
+            break
+        start_page = int(cursors.get(path) or 1)
+        try:
+            items, pages, next_page, stop = scan_category(session, label, path, start_page)
+        except Blocked as e:
+            stats["blocked"].append(f"{label}: {str(e)[:120]}")
+            print(f"[blocked] {label}: {e}")
+            continue
+        stats["pages"] += pages
+        cursors[path] = next_page
+        if stop:
+            stats["stopped"][label] = stop
+        stats["scanned"] += len(items)
+        sec = stats["per_section"].setdefault(section, {"threshold": threshold,
+                                                        "products": 0, "offers": 0})
+        sec["products"] += len(items)
+        cat = stats["per_category"].setdefault(label, {"section": section, "pages": 0,
+                                                       "products": 0, "offers": 0})
+        cat["pages"] += pages
+        cat["products"] += len(items)
+        print(f"[scan] {section} / {label}: {pages} pages, {len(items)} products, "
+              f"next page {next_page}")
+
+        for it in items:
+            if it["sku"] in seen_skus:
+                continue
+            seen_skus.add(it["sku"])
+            it["section"] = section
+            d = it["discount"]
+            if d >= 30:
+                band = ("70+" if d >= 70 else "60-69" if d >= 60 else
+                        "50-59" if d >= 50 else "40-49" if d >= 40 else "30-39")
+                stats["bands"][band] += 1
+            if d < threshold or not it["price"] or it["price"] <= 0:
+                continue
+            if it["old"] and it["old"] < it["price"] * 1.02:
+                continue
+            if d > 95:          # a broken listing, not a deal
+                continue
+            deals[it["sku"]] = it
+            sec["offers"] += 1
+            cat["offers"] += 1
+    stats["offers"] = len(deals)
+
+    # ---- pass 2: send the deepest discounts first, up to the round's budget
+    candidates = [it for it in deals.values()
+                  if alert_worthy(state.get(it["sku"]), it["discount"], it["price"])]
+    candidates.sort(key=lambda x: (-x["discount"], x["price"]))
+    stats["backlog"] = max(0, len(candidates) - MAX_ALERTS)
+    sent_skus = []
+    for it in candidates[:MAX_ALERTS]:
+        if time_up():
+            stats["stopped"]["__alerts__"] = "الوقت خلص أثناء الإرسال"
+            break
+        msg = alert_message(it)
+        if DRY_RUN:
+            print("---- would send ----")
+            print(msg)
+            stats["alerts"] += 1
+            sent_skus.append(it["sku"])
+            continue
+        ok = False
+        if it.get("img"):
+            ok = tg_send_photo(it["img"], msg, chat_ids())
+        if not ok:
+            ok = tg_send(msg, chat_ids())
+        if ok:
+            stats["alerts"] += 1
+            sent_skus.append(it["sku"])
+            print(f"[sent] {it['sku']} {it['discount']}% {it['price']} {it['label']}")
+            time.sleep(SEND_INTERVAL)
+        else:
+            stats["fails"].append(f"{it['sku']} ({' '.join((LAST_ERR or '').split())[:100]})")
+            print(f"[fail] {it['sku']} {LAST_ERR}")
+
+    # ---- state: what went out this round, plus the cursors
+    now = time.time()
+    for sku in sent_skus:
+        it = deals.get(sku) or {}
+        state[sku] = {"discount": it.get("discount"), "price": it.get("price"),
+                      "name": (it.get("name") or "")[:120], "ts": now}
+    state["__cursor__"] = cursors
+    stats["top"] = max([it["discount"] for it in deals.values()] or [0])
+    stats["seconds"] = int(time.time() - START_TS)
+    state["__last_stats__"] = dict(stats, ts=int(now),
+                                   run_id=(os.environ.get("GITHUB_RUN_ID") or "").strip())
+    save_state(state)
+    try:
+        os.makedirs(OUT_DIR, exist_ok=True)
+        with open(f"{OUT_DIR}/noon_round.json", "w", encoding="utf-8") as f:
+            json.dump({"stats": stats, "deals": list(deals.values())[:500]},
+                      f, ensure_ascii=False, indent=1)
+    except Exception as e:
+        print("round file write failed", e)
+
+    if stats["scanned"] == 0:
+        print("nothing scanned this round; no summary sent")
+        for b in stats["blocked"]:
+            print("blocked:", b)
+        return
+
+    sec_lines = [f"{esc(name)} {v['offers']} (من {v['products']})"
+                 for name, v in stats["per_section"].items()]
+    send_line = ("الإرسال سليم ✅" if not stats["fails"]
+                 else f"⚠️ فشل إرسال {len(stats['fails'])}: " + ", ".join(stats["fails"][:3]))
+    stopped = [f"{esc(k)}: {esc(v)}" for k, v in stats["stopped"].items()
+               if not k.startswith("__")]
+    summary = (
+        "🏁 انتهت جولة نون:\n"
+        f"• المنتجات المفحوصة: {stats['scanned']} ({stats['pages']} صفحة، {len(stats['per_category'])} قسم)\n"
+        f"• عروض فوق الحد: {stats['offers']} | مُرسل: {stats['alerts']}"
+        + (f" | مستني دوره: {stats['backlog']}" if stats["backlog"] else "") + "\n"
+        f"• أعلى خصم: {stats['top']}%\n"
+        f"• {send_line}\n"
+        + (f"• الأقسام: " + " | ".join(sec_lines) + "\n" if sec_lines else "")
+        + (f"• وقفت عند: " + " | ".join(stopped) + "\n" if stopped else "")
+        + (f"• ⚠️ أقسام ما اتقرتش: " + " | ".join(esc(b) for b in stats["blocked"]) + "\n"
+           if stats["blocked"] else "")
+        + f"• الوقت: {stats['seconds']} ثانية"
+    )
+    print(summary)
+    if DRY_RUN:
+        return
+    # The round summary never goes to the public channel: with no owner chat id
+    # set it stays in the run log instead of being posted where everyone reads.
+    owners = chat_ids(owners_only=True)
+    if not owners:
+        print("no NOON_OWNER_CHAT_ID set; summary printed only, not sent")
+        return
+    ok = tg_send(summary, owners)
+    state["__last_send__"] = {"ts": int(time.time()), "alerts": stats["alerts"],
+                              "summary_ok": bool(ok), "receipts": SEND_RECEIPTS[-30:]}
+    save_state(state)
+
+
+if __name__ == "__main__":
+    main()
