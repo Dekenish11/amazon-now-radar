@@ -360,158 +360,585 @@
   "ts": 1797047080.1155992
  },
  "__cursor__": {
-  "/egypt-en/electronics-and-mobiles/mobiles-and-tablets/": 1,
-  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computers-new/laptops/": 1,
-  "/egypt-en/electronics-and-mobiles/television-and-video/televisions/": 1,
-  "/egypt-en/electronics-and-mobiles/portable-audio-and-video/headphones-24056/": 1,
-  "/egypt-en/electronics-and-mobiles/wearable-technology/smart-watches-and-accessories/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-conditioners/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/": 4,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/blenders-appliance/": 1,
-  "/egypt-en/fashion/men-31225/shoes-17421/fashion-sneakers-20082/": 1,
-  "/egypt-en/fashion/women-31229/shoes-16238/fashion-sneakers-24738/": 1,
-  "/egypt-en/eg-kids-sneakers-fk/": 1,
-  "/egypt-en/grocery-store/": 1,
-  "/egypt-en/grocery-store/dairy-cheese-and-eggs/": 1,
-  "/egypt-en/grocery-store/candy-and-chocolate-16889/": 1,
-  "/egypt-en/grocery-store/beverages-16314/": 1,
-  "/egypt-en/grocery-store/snack-foods/": 1,
-  "/egypt-en/grocery-store/breakfast-foods/": 1,
-  "/egypt-en/trendyol/": 1,
-  "/egypt-en/defacto/": 1,
-  "/egypt-en/fashion/eg-fashion-men-cat/": 1,
-  "/egypt-en/fashion/eg-fashion-women-cat/": 1,
-  "/egypt-en/fashion/boys-31221/eg-kids-clothing/": 1,
-  "/egypt-en/home-and-kitchen/kitchen-and-dining/": 1,
-  "/egypt-en/home-and-kitchen/bedding-16171/": 1,
-  "/egypt-en/home-and-kitchen/bath-16182/": 1,
-  "/egypt-en/home-and-kitchen/household-supplies/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/fryers/air-fryers/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/electric-cookers/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/household-fans/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/dishwashers/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/ovens-and-toasters/solo-microwave-oven/": 1,
-  "/egypt-en/electronics-and-mobiles/tablets-and-accessories/": 1,
-  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computer-accessories/monitor-accessories/monitors-17248/": 1,
-  "/egypt-en/eg-gaming-laptops/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-purifiers/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/vacuum-cleaners/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/irons-and-steamers/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/ovens-and-toasters/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/kettles/": 1,
+  "/egypt-en/electronics-and-mobiles/mobiles-and-tablets/": 4,
+  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computers-new/laptops/": 4,
+  "/egypt-en/electronics-and-mobiles/television-and-video/televisions/": 4,
+  "/egypt-en/electronics-and-mobiles/portable-audio-and-video/headphones-24056/": 4,
+  "/egypt-en/electronics-and-mobiles/wearable-technology/smart-watches-and-accessories/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-conditioners/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/": 7,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/blenders-appliance/": 4,
+  "/egypt-en/fashion/men-31225/shoes-17421/fashion-sneakers-20082/": 4,
+  "/egypt-en/fashion/women-31229/shoes-16238/fashion-sneakers-24738/": 4,
+  "/egypt-en/eg-kids-sneakers-fk/": 4,
+  "/egypt-en/grocery-store/": 4,
+  "/egypt-en/grocery-store/dairy-cheese-and-eggs/": 4,
+  "/egypt-en/grocery-store/candy-and-chocolate-16889/": 4,
+  "/egypt-en/grocery-store/beverages-16314/": 4,
+  "/egypt-en/grocery-store/snack-foods/": 4,
+  "/egypt-en/grocery-store/breakfast-foods/": 4,
+  "/egypt-en/trendyol/": 4,
+  "/egypt-en/defacto/": 4,
+  "/egypt-en/fashion/eg-fashion-men-cat/": 4,
+  "/egypt-en/fashion/eg-fashion-women-cat/": 4,
+  "/egypt-en/fashion/boys-31221/eg-kids-clothing/": 4,
+  "/egypt-en/home-and-kitchen/kitchen-and-dining/": 4,
+  "/egypt-en/home-and-kitchen/bedding-16171/": 4,
+  "/egypt-en/home-and-kitchen/bath-16182/": 4,
+  "/egypt-en/home-and-kitchen/household-supplies/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/fryers/air-fryers/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/electric-cookers/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/household-fans/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/dishwashers/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/ovens-and-toasters/solo-microwave-oven/": 4,
+  "/egypt-en/electronics-and-mobiles/tablets-and-accessories/": 4,
+  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computer-accessories/monitor-accessories/monitors-17248/": 4,
+  "/egypt-en/eg-gaming-laptops/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-purifiers/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/vacuum-cleaners/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/irons-and-steamers/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/ovens-and-toasters/": 4,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/kettles/": 4,
   "/egypt-en/electronics-and-mobiles/camera-and-photo-16165/digital-cameras/": 1
  },
  "__last_stats__": {
-  "scanned": 150,
-  "offers": 3,
-  "alerts": 3,
-  "skipped": 0,
+  "scanned": 6138,
+  "offers": 73,
+  "alerts": 52,
+  "skipped": 21,
   "backlog": 0,
-  "top": 44,
+  "top": 77,
   "fails": [],
-  "pages": 3,
+  "pages": 125,
   "stopped": {
-   "__blocked__": "وقفت بعد 4 أقسام محجوبة ورا بعض"
+   "كاميرات": "لفة كاملة"
   },
-  "blocked": [
-   "غسالات أطباق: http 403",
-   "كاميرات: http 403",
-   "ساعات ذكية: http 403",
-   "موبايلات: http 403"
-  ],
-  "third_party": 18,
-  "clothes_dropped": 0,
+  "blocked": [],
+  "third_party": 559,
+  "clothes_dropped": 25,
   "sent_per_section": {
-   "أجهزة البيت والمطبخ": 3
+   "أجهزة البيت والمطبخ": 8,
+   "الأجهزة": 16,
+   "الكوتشيات": 26,
+   "مستلزمات البيت": 1,
+   "المواد الغذائية": 1
   },
   "per_category": {
-   "أجهزة مطبخ صغيرة": {
+   "منقيات هواء": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "مكاوي": {
     "section": "أجهزة البيت والمطبخ",
     "pages": 3,
     "products": 150,
     "offers": 3
+   },
+   "تلفزيونات": {
+    "section": "الأجهزة",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "غسالات": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "كاميرات": {
+    "section": "الأجهزة",
+    "pages": 2,
+    "products": 75,
+    "offers": 0
+   },
+   "لابتوبات جيمنج": {
+    "section": "الأجهزة",
+    "pages": 3,
+    "products": 121,
+    "offers": 0
+   },
+   "تابلت": {
+    "section": "الأجهزة",
+    "pages": 3,
+    "products": 148,
+    "offers": 1
+   },
+   "سماعات": {
+    "section": "الأجهزة",
+    "pages": 3,
+    "products": 150,
+    "offers": 2
+   },
+   "تكييفات": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "مراوح": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 150,
+    "offers": 2
+   },
+   "مكانس كهربائية": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 150,
+    "offers": 4
+   },
+   "شاشات كمبيوتر": {
+    "section": "الأجهزة",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "ساعات ذكية": {
+    "section": "الأجهزة",
+    "pages": 3,
+    "products": 149,
+    "offers": 2
+   },
+   "أجهزة مطبخ صغيرة": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 148,
+    "offers": 0
+   },
+   "غلايات": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 144,
+    "offers": 1
+   },
+   "خلاطات": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 150,
+    "offers": 1
+   },
+   "موبايلات": {
+    "section": "الأجهزة",
+    "pages": 3,
+    "products": 150,
+    "offers": 11
+   },
+   "قلايات هوائية": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "غسالات أطباق": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 147,
+    "offers": 0
+   },
+   "تلاجات": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "لابتوبات": {
+    "section": "الأجهزة",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "طبخ كهربائي": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 149,
+    "offers": 0
+   },
+   "ميكروويف": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 147,
+    "offers": 0
+   },
+   "أفران وتوستر": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "مشروبات": {
+    "section": "المواد الغذائية",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "سناكس": {
+    "section": "المواد الغذائية",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "كوتشي حريمي": {
+    "section": "الكوتشيات",
+    "pages": 3,
+    "products": 142,
+    "offers": 24
+   },
+   "أدوات مطبخ": {
+    "section": "مستلزمات البيت",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "فطار": {
+    "section": "المواد الغذائية",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "ملابس أطفال": {
+    "section": "الملابس",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "ملابس حريمي": {
+    "section": "الملابس",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "شوكولاتة وحلويات": {
+    "section": "المواد الغذائية",
+    "pages": 3,
+    "products": 146,
+    "offers": 0
+   },
+   "مفروشات": {
+    "section": "مستلزمات البيت",
+    "pages": 3,
+    "products": 145,
+    "offers": 0
+   },
+   "كوتشي رجالي": {
+    "section": "الكوتشيات",
+    "pages": 3,
+    "products": 149,
+    "offers": 11
+   },
+   "مستلزمات منزل": {
+    "section": "مستلزمات البيت",
+    "pages": 3,
+    "products": 150,
+    "offers": 1
+   },
+   "ملابس رجالي": {
+    "section": "الملابس",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "كوتشي أطفال": {
+    "section": "الكوتشيات",
+    "pages": 3,
+    "products": 150,
+    "offers": 2
+   },
+   "سوبر ماركت": {
+    "section": "المواد الغذائية",
+    "pages": 3,
+    "products": 150,
+    "offers": 1
+   },
+   "ديفاكتو": {
+    "section": "الملابس",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
+   },
+   "ألبان وأجبان": {
+    "section": "المواد الغذائية",
+    "pages": 3,
+    "products": 128,
+    "offers": 0
+   },
+   "ترينديول": {
+    "section": "الملابس",
+    "pages": 3,
+    "products": 150,
+    "offers": 7
+   },
+   "حمام": {
+    "section": "مستلزمات البيت",
+    "pages": 3,
+    "products": 150,
+    "offers": 0
    }
   },
   "per_section": {
    "أجهزة البيت والمطبخ": {
     "threshold": 30,
-    "products": 150,
-    "offers": 3
+    "products": 2235,
+    "offers": 11
+   },
+   "الأجهزة": {
+    "threshold": 30,
+    "products": 1243,
+    "offers": 16
+   },
+   "المواد الغذائية": {
+    "threshold": 40,
+    "products": 874,
+    "offers": 1
+   },
+   "الكوتشيات": {
+    "threshold": 50,
+    "products": 441,
+    "offers": 37
+   },
+   "مستلزمات البيت": {
+    "threshold": 30,
+    "products": 595,
+    "offers": 1
+   },
+   "الملابس": {
+    "threshold": 60,
+    "products": 750,
+    "offers": 7
    }
   },
   "bands": {
-   "30-39": 9,
-   "40-49": 6,
-   "50-59": 5,
-   "60-69": 1,
-   "70+": 0
+   "30-39": 404,
+   "40-49": 496,
+   "50-59": 297,
+   "60-69": 79,
+   "70+": 34
   },
-  "send_seconds": 206,
-  "first_send_s": 130,
+  "send_seconds": 709,
+  "first_send_s": 21,
   "error": "",
   "flood": {
    "count": 0,
    "seconds": 0,
    "worst": 0
   },
-  "seconds": 206,
-  "ts": 1797084220,
-  "run_id": "48982809370"
+  "seconds": 709,
+  "ts": 1797088331,
+  "run_id": "48988699174"
  },
  "__last_send__": {
-  "ts": 1797084221,
-  "alerts": 3,
+  "ts": 1797088333,
+  "alerts": 52,
   "summary_ok": true,
   "receipts": [
    {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 2442,
-    "ts": 1797084143
-   },
-   {
     "chat": "4027",
     "photo": true,
     "ok": true,
-    "message_id": 2580,
-    "ts": 1797084144
+    "message_id": 2622,
+    "ts": 1797088101
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 2443,
-    "ts": 1797084148
+    "message_id": 2483,
+    "ts": 1797088106
    },
    {
     "chat": "4027",
     "photo": true,
     "ok": true,
-    "message_id": 2581,
-    "ts": 1797084152
+    "message_id": 2623,
+    "ts": 1797088106
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 2444,
-    "ts": 1797084156
+    "message_id": 2484,
+    "ts": 1797088111
    },
    {
     "chat": "4027",
     "photo": true,
     "ok": true,
-    "message_id": 2582,
-    "ts": 1797084157
+    "message_id": 2624,
+    "ts": 1797088112
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2485,
+    "ts": 1797088116
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 2625,
+    "ts": 1797088117
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2486,
+    "ts": 1797088121
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 2626,
+    "ts": 1797088121
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2487,
+    "ts": 1797088196
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 2627,
+    "ts": 1797088197
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2488,
+    "ts": 1797088201
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 2628,
+    "ts": 1797088202
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2489,
+    "ts": 1797088207
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 2629,
+    "ts": 1797088207
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2490,
+    "ts": 1797088212
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 2630,
+    "ts": 1797088212
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2491,
+    "ts": 1797088216
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 2631,
+    "ts": 1797088217
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2492,
+    "ts": 1797088223
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 2632,
+    "ts": 1797088224
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2493,
+    "ts": 1797088228
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 2633,
+    "ts": 1797088229
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2494,
+    "ts": 1797088234
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 2634,
+    "ts": 1797088234
+   },
+   {
+    "chat": "1847",
+    "ok": true,
+    "message_id": 2495,
+    "ts": 1797088249
    },
    {
     "chat": "4027",
     "ok": true,
-    "message_id": 2583,
-    "ts": 1797084221
+    "message_id": 2635,
+    "ts": 1797088249
+   },
+   {
+    "chat": "1847",
+    "ok": true,
+    "message_id": 2496,
+    "ts": 1797088285
+   },
+   {
+    "chat": "4027",
+    "ok": true,
+    "message_id": 2636,
+    "ts": 1797088285
+   },
+   {
+    "chat": "4027",
+    "ok": true,
+    "message_id": 2637,
+    "ts": 1797088333
    }
   ]
  },
@@ -5579,6 +6006,214 @@
   "N70033861V": [
    19999.0,
    1797084157
+  ],
+  "N70396174V": [
+   719.0,
+   1797087643
+  ],
+  "N70396177V": [
+   999.0,
+   1797087649
+  ],
+  "N70408372V": [
+   939.0,
+   1797087654
+  ],
+  "N70018241V": [
+   1199.0,
+   1797087712
+  ],
+  "N53425582A": [
+   1124.0,
+   1797087728
+  ],
+  "N53425520A": [
+   1124.0,
+   1797087733
+  ],
+  "N70396076V": [
+   1199.0,
+   1797087758
+  ],
+  "Z3E037F9E068605A15143Z": [
+   1549.0,
+   1797087762
+  ],
+  "Z8AB55403B2D5E2A5E089Z": [
+   1739.0,
+   1797087777
+  ],
+  "N70439768V": [
+   499.0,
+   1797087800
+  ],
+  "N70439767V": [
+   599.0,
+   1797087805
+  ],
+  "N70396166V": [
+   699.0,
+   1797087830
+  ],
+  "N70340017V": [
+   2799.0,
+   1797087844
+  ],
+  "N43864681A": [
+   849.0,
+   1797087858
+  ],
+  "N70047267V": [
+   899.0,
+   1797087863
+  ],
+  "N43864680A": [
+   499.0,
+   1797087868
+  ],
+  "N70543630V": [
+   799.0,
+   1797087873
+  ],
+  "N70133647V": [
+   999.0,
+   1797087877
+  ],
+  "N32851984A": [
+   999.0,
+   1797087887
+  ],
+  "N70063948V": [
+   1499.0,
+   1797087891
+  ],
+  "N70379182V": [
+   9799.0,
+   1797087898
+  ],
+  "N70379184V": [
+   9799.0,
+   1797087903
+  ],
+  "N70379187V": [
+   9799.0,
+   1797087908
+  ],
+  "N70380847V": [
+   11499.0,
+   1797087912
+  ],
+  "Z296D818D110234C23E92Z": [
+   1441.0,
+   1797088015
+  ],
+  "ZF922FD06545B5A21489EZ": [
+   2270.0,
+   1797088020
+  ],
+  "ZEBC776C449973802E876Z": [
+   4103.0,
+   1797088027
+  ],
+  "Z9FE10BECD6211ED0D239Z": [
+   4506.0,
+   1797088032
+  ],
+  "ZB77F6DD6842CD3A018A5Z": [
+   4956.0,
+   1797088041
+  ],
+  "Z05040399379C9832A144Z": [
+   2636.0,
+   1797088058
+  ],
+  "ZBD64F4863CCA06447118Z": [
+   2175.0,
+   1797088063
+  ],
+  "ZFFDFC6D2777C30F9AD65Z": [
+   2465.0,
+   1797088068
+  ],
+  "Z7E468A01861860A85970Z": [
+   2465.0,
+   1797088077
+  ],
+  "Z529DB053CCF6DAF04E31Z": [
+   2465.0,
+   1797088082
+  ],
+  "Z4FCA5B7D46DC891FF7ADZ": [
+   2662.0,
+   1797088087
+  ],
+  "Z8CC0D1C71C5944D67E83Z": [
+   4079.0,
+   1797088092
+  ],
+  "Z93D79CB659C62ADE835EZ": [
+   1846.0,
+   1797088097
+  ],
+  "ZC26369A4D7912CC962DCZ": [
+   3402.0,
+   1797088101
+  ],
+  "Z4F372D29D9AF9DCF3604Z": [
+   3770.0,
+   1797088106
+  ],
+  "Z2852E1E0C4A1DCC2BC53Z": [
+   4207.0,
+   1797088112
+  ],
+  "ZB3BD877B27B2488426A8Z": [
+   1807.0,
+   1797088117
+  ],
+  "Z91781DEADC88FE895EEFZ": [
+   3534.0,
+   1797088121
+  ],
+  "Z343FE1DC462DD7E2511BZ": [
+   2416.0,
+   1797088197
+  ],
+  "Z90399C0ECFB71E9A0AB1Z": [
+   2416.0,
+   1797088202
+  ],
+  "ZC6FE10306639F5811B1EZ": [
+   2416.0,
+   1797088207
+  ],
+  "Z3603776A9ECFEDDC4EF4Z": [
+   2416.0,
+   1797088212
+  ],
+  "Z4ADA109C1A73759250C2Z": [
+   3076.0,
+   1797088217
+  ],
+  "Z1C2BC22C3810283EEC3DZ": [
+   4207.0,
+   1797088224
+  ],
+  "ZCFC51D440DA6D5688CADZ": [
+   2994.0,
+   1797088229
+  ],
+  "Z7B56942FC95208B4D2AAZ": [
+   3534.0,
+   1797088234
+  ],
+  "N12824962A": [
+   435.0,
+   1797088249
+  ],
+  "N53363115A": [
+   400.95,
+   1797088285
   ]
  },
  "__sent_names__": {
@@ -5593,6 +6228,206 @@
   "gran lattissima espresso coffee machine 1 3 l 1450 w f541 me bk ne f541 eu bk ne black": [
    19999.0,
    1797084157
+  ],
+  "steam iron 2000watt with ceramic soleplate pi 2000w bb italian components baby blue 0 5 l 2000 w pi 2000w bb multicolour": [
+   719.0,
+   1797087643
+  ],
+  "steam iron ceramic bottom tank 250ml 250 ml 2600 w pi 2600w multicolour": [
+   999.0,
+   1797087649
+  ],
+  "steam iron with ceramic soleplate pi 2200w 350l tank italian components blue 0 1 l 2200 w pi 2200w blue": [
+   939.0,
+   1797087654
+  ],
+  "anker pencil drawing stylus pen capacitive pencil screen pen for apple ipad ipad pro air mini purple": [
+   1199.0,
+   1797087712
+  ],
+  "freebuds se 2 in ear earphones true wireless earbuds 40 hour battery life ip54 water and dust proof compact and comfortable ceramic white": [
+   1124.0,
+   1797087728
+  ],
+  "freebuds se 2 in ear earphones true wireless earbuds 40 hour battery life ip54 water and dust proof compact and comfortable isle blue": [
+   1124.0,
+   1797087733
+  ],
+  "cool spin stand fan 5 blades 18 inch black 75 watt turbo copper motor 75 w cool spin multicolour": [
+   1199.0,
+   1797087758
+  ],
+  "stand fan 18 inch": [
+   1549.0,
+   1797087762
+  ],
+  "fresh hb 1000 n hand blender": [
+   1739.0,
+   1797087777
+  ],
+  "340 mah fit o18 smart watch 2 01 hd touch screen with bluetooth calling ip68 waterproof 15 day battery beige": [
+   499.0,
+   1797087800
+  ],
+  "340 mah fit o18 smart watch 2 01 hd touch screen with bluetooth calling ip68 waterproof 15 day battery black": [
+   599.0,
+   1797087805
+  ],
+  "family glass kettle 2l pk 1000 2200w italian components black 2 l 2200 w pk 1000 multicolour": [
+   699.0,
+   1797087830
+  ],
+  "oraimo powermince pro 600w 5l smart control blender 600 w obl 281a multicolour": [
+   2799.0,
+   1797087844
+  ],
+  "20000 mah kigo power bank portable charger simultaneous charging for smartphones tablets gaming devices bluetooth more compact travel friendly design for on the go power anywhere black": [
+   849.0,
+   1797087858
+  ],
+  "65w gan fast charger 3 port usb c charger 2 type c and 1 usb a for iphone 16 15 14 series samsung s23 s24 macbook air pixel book ipad pro more black": [
+   899.0,
+   1797087863
+  ],
+  "10000 mah kigo power bank portable charger simultaneous charging for smartphones tablets gaming devices bluetooth more compact travel friendly design for on the go power anywhere black": [
+   499.0,
+   1797087868
+  ],
+  "10000 mah power bank 10 000mah 20w pd usb c 22 5w usb a portable charger usb c in and out fast charging battery pack slim mini travel essential phone power bank for iphone 17 16 15 series ipad macbook air galaxy gray": [
+   799.0,
+   1797087873
+  ],
+  "20000 mah ugreen 20000mah 20w two way fast charging power bank grey": [
+   999.0,
+   1797087877
+  ],
+  "tapo c200 pan tilt 1080p full hd home security wi fi camera live view and two way audio night vision motion detection baby monitor microsd card support works with google assistant and amazon alexa remote management by app": [
+   999.0,
+   1797087887
+  ],
+  "12000 mah power bank 65w pd fast charging portable charger with digital display ultra slim blade 2 laptop battery bank for macbook pro air dell xps microsoft surface ipad pro iphone 16 15 series samsung galaxy s24 s23 apple watch airpods pro rog ally steam deck and more mariana blue": [
+   1499.0,
+   1797087891
+  ],
+  "hot 70 ai dual sim night pulse 8gb 4 4 ram 128gb 4g lte middle east version": [
+   9799.0,
+   1797087898
+  ],
+  "hot 70 ai dual sim silver dancer 8gb 4 4 ram 128gb 4g lte middle east version": [
+   9799.0,
+   1797087903
+  ],
+  "hot 70 ai dual sim thermo orange 8gb 4 4 ram 128gb 4g lte middle east version": [
+   9799.0,
+   1797087908
+  ],
+  "hot 70 ai dual sim night pulse 12gb 6 6 ram 128gb 4g lte middle east version": [
+   11499.0,
+   1797087912
+  ],
+  "advantage base 2 0 shoes kids": [
+   1441.0,
+   1797088015
+  ],
+  "advantage base 2 0 women s shoes": [
+   2270.0,
+   1797088020
+  ],
+  "wmns nike gamma force sn": [
+   4103.0,
+   1797088027
+  ],
+  "superstar st shoes": [
+   4506.0,
+   1797088032
+  ],
+  "superstar ii shoes": [
+   4956.0,
+   1797088041
+  ],
+  "barreda shoes": [
+   2416.0,
+   1797088197
+  ],
+  "basic classic sneakers": [
+   2175.0,
+   1797088063
+  ],
+  "982 moon shadow sneakers": [
+   2465.0,
+   1797088068
+  ],
+  "fashion worship 6 0 sneakers": [
+   2465.0,
+   1797088077
+  ],
+  "lifestyle nut sneakers": [
+   2465.0,
+   1797088082
+  ],
+  "aojie sneakers": [
+   2662.0,
+   1797088087
+  ],
+  "court vision lo nn": [
+   3770.0,
+   1797088106
+  ],
+  "advantage base 2 0 shoes": [
+   1846.0,
+   1797088097
+  ],
+  "vl court 3 0 shoes": [
+   3402.0,
+   1797088101
+  ],
+  "court vision lo be": [
+   4207.0,
+   1797088112
+  ],
+  "breaknet 3 0 shoes kids": [
+   1807.0,
+   1797088117
+  ],
+  "pacific": [
+   3534.0,
+   1797088121
+  ],
+  "grand court base 3 0 shoes": [
+   2416.0,
+   1797088202
+  ],
+  "park st 2 0 shoes": [
+   2416.0,
+   1797088207
+  ],
+  "streettalk": [
+   2416.0,
+   1797088212
+  ],
+  "grand court 3 0 shoes": [
+   3076.0,
+   1797088217
+  ],
+  "court vision lo nn p": [
+   4207.0,
+   1797088224
+  ],
+  "barreda men s shoes": [
+   2994.0,
+   1797088229
+  ],
+  "pacific ltr": [
+   3534.0,
+   1797088234
+  ],
+  "vileda easy wring clean spin mop turbo smart refill white": [
+   435.0,
+   1797088249
+  ],
+  "80 piece diapers medium size 3 4 9 kg": [
+   400.95,
+   1797088285
   ]
  }
 }
