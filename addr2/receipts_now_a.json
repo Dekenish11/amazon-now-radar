@@ -1,4 +1,37 @@
 {
- "ts": 1797055881,
- "receipts": []
+ "ts": 1797057722,
+ "receipts": [
+  {
+   "ts": 1797057512,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Juhayna Pure Fruit Juice\n💰 11.25 جنيه بدل 21\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJNHK5T",
+   "photo": true,
+   "message_id": 19760
+  },
+  {
+   "ts": 1797057513,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Juhayna Pure Fruit Juice\n💰 11.25 جنيه بدل 21\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJNHK5T",
+   "photo": true,
+   "message_id": 19761
+  },
+  {
+   "ts": 1797057513,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Juhayna Pure Fruit Juice\n💰 11.25 جنيه بدل 21\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJNHK5T",
+   "photo": true,
+   "message_id": 19762
+  },
+  {
+   "ts": 1797057514,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Juhayna Pure Fruit Juice\n💰 11.25 جنيه بدل 21\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJNHK5T",
+   "photo": true,
+   "message_id": 972
+  }
+ ]
 }
