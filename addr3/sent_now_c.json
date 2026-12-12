@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2455,
-    "sent": 0,
+    "items": 2448,
+    "sent": 1,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48989423669",
-    "stats_written_at": 1797088794,
+    "run_id": "48992486838",
+    "stats_written_at": 1797090607,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -779,5 +779,21 @@
   "TITLE_extra hygiene wet wipes fres": {
     "price": 153.3,
     "ts": 1797057929
+  },
+  "ASIN_B07VFYM5B5": {
+    "price": 24.21,
+    "ts": 1797089938
+  },
+  "PROD_B07VFYM5B5": {
+    "price": 24.21,
+    "ts": 1797089938
+  },
+  "IMG_41ZdeXO0A2L": {
+    "price": 24.21,
+    "ts": 1797089938
+  },
+  "TITLE_xingzhe metal hair band blac": {
+    "price": 24.21,
+    "ts": 1797089938
   }
 }

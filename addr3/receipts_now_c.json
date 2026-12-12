@@ -1,4 +1,37 @@
 {
- "ts": 1797088794,
- "receipts": []
+ "ts": 1797090607,
+ "receipts": [
+  {
+   "ts": 1797089937,
+   "status": 200,
+   "chat": "387",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 XINGZHE Metal Hair Band, Black\n💰 24.21 جنيه بدل 40\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07VFYM5B5",
+   "photo": true,
+   "message_id": 20009
+  },
+  {
+   "ts": 1797089938,
+   "status": 200,
+   "chat": "762",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 XINGZHE Metal Hair Band, Black\n💰 24.21 جنيه بدل 40\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07VFYM5B5",
+   "photo": true,
+   "message_id": 20010
+  },
+  {
+   "ts": 1797089938,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 XINGZHE Metal Hair Band, Black\n💰 24.21 جنيه بدل 40\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07VFYM5B5",
+   "photo": true,
+   "message_id": 20011
+  },
+  {
+   "ts": 1797089938,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 XINGZHE Metal Hair Band, Black\n💰 24.21 جنيه بدل 40\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07VFYM5B5",
+   "photo": true,
+   "message_id": 992
+  }
+ ]
 }
