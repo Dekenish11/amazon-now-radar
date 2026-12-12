@@ -437,6 +437,23 @@ def sent_load(state):
     return out
 
 
+def sent_names_load(state):
+    """{normalised name: (price it was sent at, when)}.
+
+    noon lists the same product under more than one listing id, with the same
+    name and the same price, so the id key alone lets it through again. This
+    second key closes that.
+    """
+    out = {}
+    for k, v in (state.get("__sent_names__") or {}).items():
+        try:
+            if isinstance(v, list) and len(v) == 2:
+                out[k] = (float(v[0]), float(v[1]))
+        except Exception:
+            continue
+    return out
+
+
 def sent_prune(sent):
     """Bound the store so the state file cannot grow forever: drop entries
     older than SENT_TTL_DAYS, then the oldest beyond SENT_MAX."""
@@ -477,6 +494,7 @@ def main():
     # is touched, so messages start going out seconds into the round instead of
     # after all 28 sections are read.
     sent = sent_load(state)
+    sent_names = sent_names_load(state)
     send_start = [time.time()]
     first_send = [0]
 
@@ -487,6 +505,12 @@ def main():
             prev = sent.get(it["sku"])
             if prev and it["price"] >= prev[0] - SENT_PRICE_EPS:
                 # Already went out at this price or lower: never send it again.
+                stats["skipped"] = stats.get("skipped", 0) + 1
+                continue
+            nkey = norm_name(it["name"])
+            prev_name = sent_names.get(nkey)
+            if prev_name and it["price"] >= prev_name[0] - SENT_PRICE_EPS:
+                # Same product, new listing id, same or higher price.
                 stats["skipped"] = stats.get("skipped", 0) + 1
                 continue
             msg = alert_message(it)
@@ -507,11 +531,13 @@ def main():
             if ok:
                 stats["alerts"] = stats.get("alerts", 0) + 1
                 sent[it["sku"]] = (it["price"], time.time())
+                sent_names[nkey] = (it["price"], time.time())
                 # Persist every few sends: a crash or kill mid-send must not
                 # lose the record of what already went out.
                 if stats["alerts"] % 10 == 0:
                     state["__cursor__"] = cursors
                     state["__sent__"] = sent_prune(sent)
+                    state["__sent_names__"] = sent_prune(sent_names)
                     save_state(state)
                 if not first_send[0]:
                     first_send[0] = int(time.time() - START_TS)
@@ -588,6 +614,7 @@ def main():
             # store and the cursors still match what actually went out.
             state["__cursor__"] = cursors
             state["__sent__"] = sent_prune(sent)
+            state["__sent_names__"] = sent_prune(sent_names)
             save_state(state)
 
     except Exception as e:
@@ -603,6 +630,7 @@ def main():
     now = time.time()
     state["__cursor__"] = cursors
     state["__sent__"] = sent_prune(sent)
+    state["__sent_names__"] = sent_prune(sent_names)
     stats["top"] = max([it["discount"] for it in deals.values()] or [0])
     stats["seconds"] = int(time.time() - START_TS)
     state["__last_stats__"] = dict(stats, ts=int(now),
