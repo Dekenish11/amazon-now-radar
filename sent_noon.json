@@ -361,12 +361,12 @@
  },
  "__cursor__": {
   "/egypt-en/electronics-and-mobiles/mobiles-and-tablets/": 1,
-  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computers-new/laptops/": 7,
+  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computers-new/laptops/": 1,
   "/egypt-en/electronics-and-mobiles/television-and-video/televisions/": 1,
   "/egypt-en/electronics-and-mobiles/portable-audio-and-video/headphones-24056/": 1,
   "/egypt-en/electronics-and-mobiles/wearable-technology/smart-watches-and-accessories/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/": 7,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/": 7,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/": 1,
   "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-conditioners/": 1,
   "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/": 1,
   "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/blenders-appliance/": 1,
@@ -376,161 +376,110 @@
   "/egypt-en/grocery-store/": 1,
   "/egypt-en/grocery-store/dairy-cheese-and-eggs/": 1,
   "/egypt-en/grocery-store/candy-and-chocolate-16889/": 1,
-  "/egypt-en/grocery-store/beverages-16314/": 7,
+  "/egypt-en/grocery-store/beverages-16314/": 1,
   "/egypt-en/grocery-store/snack-foods/": 1,
   "/egypt-en/grocery-store/breakfast-foods/": 1,
-  "/egypt-en/trendyol/": 7,
+  "/egypt-en/trendyol/": 1,
   "/egypt-en/defacto/": 1,
   "/egypt-en/fashion/eg-fashion-men-cat/": 1,
   "/egypt-en/fashion/eg-fashion-women-cat/": 1,
-  "/egypt-en/fashion/boys-31221/eg-kids-clothing/": 45,
+  "/egypt-en/fashion/boys-31221/eg-kids-clothing/": 1,
   "/egypt-en/home-and-kitchen/kitchen-and-dining/": 1,
   "/egypt-en/home-and-kitchen/bedding-16171/": 1,
   "/egypt-en/home-and-kitchen/bath-16182/": 1,
-  "/egypt-en/home-and-kitchen/household-supplies/": 45
+  "/egypt-en/home-and-kitchen/household-supplies/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/fryers/air-fryers/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/electric-cookers/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/household-fans/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/dishwashers/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/ovens-and-toasters/solo-microwave-oven/": 1,
+  "/egypt-en/electronics-and-mobiles/tablets-and-accessories/": 1,
+  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computer-accessories/monitor-accessories/monitors-17248/": 1,
+  "/egypt-en/eg-gaming-laptops/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-purifiers/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/vacuum-cleaners/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/irons-and-steamers/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/ovens-and-toasters/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/kettles/": 1,
+  "/egypt-en/electronics-and-mobiles/camera-and-photo-16165/digital-cameras/": 1
  },
  "__last_stats__": {
-  "scanned": 2576,
-  "offers": 491,
-  "alerts": 488,
-  "skipped": 3,
+  "scanned": 0,
+  "offers": 0,
+  "alerts": 0,
+  "skipped": 0,
   "backlog": 0,
-  "top": 78,
+  "top": 0,
   "fails": [],
-  "pages": 54,
-  "stopped": {
-   "مفروشات": "لفة كاملة",
-   "ألبان وأجبان": "لفة كاملة",
-   "تلفزيونات": "لفة كاملة",
-   "تكييفات": "لفة كاملة"
-  },
+  "pages": 0,
+  "stopped": {},
   "blocked": [
-   "سماعات: http 403",
-   "ديفاكتو: http 403",
-   "فطار: http 403",
+   "قلايات هوائية: http 403",
+   "ساعات ذكية: http 403",
    "موبايلات: http 403",
-   "ملابس رجالي: http 403",
-   "حمام: http 403",
-   "سوبر ماركت: http 403",
-   "ملابس حريمي: http 403",
-   "كوتشي رجالي: http 403",
-   "كوتشي أطفال: http 403",
+   "طبخ كهربائي: http 403",
+   "تلاجات: http 403",
+   "مراوح: http 403",
+   "غسالات أطباق: http 403",
+   "ميكروويف: http 403",
+   "تكييفات: http 403",
+   "تابلت: http 403",
+   "غسالات: http 403",
+   "شاشات كمبيوتر: http 403",
    "خلاطات: http 403",
+   "لابتوبات جيمنج: http 403",
+   "سماعات: http 403",
+   "منقيات هواء: http 403",
+   "مكانس كهربائية: http 403",
+   "مكاوي: http 403",
+   "أفران وتوستر: http 403",
+   "غلايات: http 403",
    "أجهزة مطبخ صغيرة: http 403",
-   "كوتشي حريمي: http 403",
-   "سناكس: http 403",
-   "شوكولاتة وحلويات: http 403",
+   "كاميرات: http 403",
+   "تلفزيونات: http 403",
+   "لابتوبات: http 403",
    "أدوات مطبخ: http 403",
-   "ساعات ذكية: http 403"
+   "ملابس حريمي: http 403",
+   "ترينديول: http 403",
+   "سناكس: http 403",
+   "ألبان وأجبان: http 403",
+   "فطار: http 403",
+   "مفروشات: http 403",
+   "كوتشي رجالي: http 403",
+   "مشروبات: http 403",
+   "ملابس رجالي: http 403",
+   "سوبر ماركت: http 403",
+   "كوتشي حريمي: http 403",
+   "شوكولاتة وحلويات: http 403",
+   "حمام: http 403",
+   "ديفاكتو: http 403",
+   "كوتشي أطفال: http 403",
+   "مستلزمات منزل: http 403",
+   "ملابس أطفال: http 403"
   ],
-  "per_category": {
-   "ملابس أطفال": {
-    "section": "الملابس",
-    "pages": 6,
-    "products": 300,
-    "offers": 39
-   },
-   "لابتوبات": {
-    "section": "الأجهزة",
-    "pages": 6,
-    "products": 300,
-    "offers": 2
-   },
-   "مفروشات": {
-    "section": "مستلزمات البيت والمطبخ",
-    "pages": 6,
-    "products": 299,
-    "offers": 22
-   },
-   "تلاجات": {
-    "section": "الأجهزة",
-    "pages": 6,
-    "products": 300,
-    "offers": 23
-   },
-   "ألبان وأجبان": {
-    "section": "المواد الغذائية",
-    "pages": 3,
-    "products": 128,
-    "offers": 3
-   },
-   "تلفزيونات": {
-    "section": "الأجهزة",
-    "pages": 2,
-    "products": 79,
-    "offers": 7
-   },
-   "مستلزمات منزل": {
-    "section": "مستلزمات البيت والمطبخ",
-    "pages": 6,
-    "products": 300,
-    "offers": 84
-   },
-   "تكييفات": {
-    "section": "الأجهزة",
-    "pages": 1,
-    "products": 2,
-    "offers": 0
-   },
-   "مشروبات": {
-    "section": "المواد الغذائية",
-    "pages": 6,
-    "products": 285,
-    "offers": 23
-   },
-   "ترينديول": {
-    "section": "الملابس",
-    "pages": 6,
-    "products": 284,
-    "offers": 264
-   },
-   "غسالات": {
-    "section": "الأجهزة",
-    "pages": 6,
-    "products": 299,
-    "offers": 24
-   }
-  },
-  "per_section": {
-   "الملابس": {
-    "threshold": 50,
-    "products": 584,
-    "offers": 303
-   },
-   "الأجهزة": {
-    "threshold": 30,
-    "products": 980,
-    "offers": 56
-   },
-   "مستلزمات البيت والمطبخ": {
-    "threshold": 30,
-    "products": 599,
-    "offers": 106
-   },
-   "المواد الغذائية": {
-    "threshold": 40,
-    "products": 413,
-    "offers": 26
-   }
-  },
+  "third_party": 0,
+  "capped": 0,
+  "sent_per_section": {},
+  "per_category": {},
+  "per_section": {},
   "bands": {
-   "30-39": 161,
-   "40-49": 113,
-   "50-59": 273,
-   "60-69": 43,
-   "70+": 35
+   "30-39": 0,
+   "40-49": 0,
+   "50-59": 0,
+   "60-69": 0,
+   "70+": 0
   },
-  "send_seconds": 2840,
-  "first_send_s": 8,
+  "send_seconds": 869,
+  "first_send_s": 0,
   "error": "",
   "flood": {
    "count": 0,
    "seconds": 0,
    "worst": 0
   },
-  "seconds": 2840,
-  "ts": 1797080375,
-  "run_id": "48971612993"
+  "seconds": 869,
+  "ts": 1797081283,
+  "run_id": "48977169744"
  },
  "__last_send__": {
   "ts": 1797080376,
@@ -5795,5 +5744,6 @@
    28814.0,
    1797080346
   ]
- }
+ },
+ "__sent_names__": {}
 }
