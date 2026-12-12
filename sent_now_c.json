@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "ASIN_B09H6LZR7Y": {
     "price": 20.85,
     "ts": 1796792408
@@ -795,5 +796,21 @@
   "TITLE_xingzhe metal hair band blac": {
     "price": 24.21,
     "ts": 1797089938
+  },
+  "ASIN_B07MJM1LVJ": {
+    "price": 103.32,
+    "ts": 1797090139
+  },
+  "PROD_B07MJM1LVJ": {
+    "price": 103.32,
+    "ts": 1797090139
+  },
+  "IMG_41LOGjWd+YL": {
+    "price": 103.32,
+    "ts": 1797090139
+  },
+  "TITLE_veet hair removal cold wax s": {
+    "price": 103.32,
+    "ts": 1797090139
   }
 }
