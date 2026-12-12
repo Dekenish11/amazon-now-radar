@@ -63,6 +63,9 @@ STATE_FILE = "sent_noon.json"
 OUT_DIR = "out"
 BASE = "https://www.noon.com"
 STATE_TTL_DAYS = 7
+SENT_TTL_DAYS = 30            # an offer sent once is not sent again for this long
+SENT_MAX = 25000              # hard cap on stored offers; oldest dropped first
+SENT_PRICE_EPS = 0.01         # a price must really drop to count as a new offer
 CAPTION_NAME_MAX = 180
 # Flood accounting: every 429 and the retry_after we waited are counted, so the
 # round summary and the committed state can show how hard Telegram pushed back.
@@ -417,6 +420,29 @@ def save_state(state):
         json.dump(out, f, ensure_ascii=False, indent=1)
 
 
+def sent_load(state):
+    """{sku: (price it was sent at, when)} for every offer already sent."""
+    out = {}
+    for k, v in (state.get("__sent__") or {}).items():
+        try:
+            if isinstance(v, list) and len(v) == 2:
+                out[k] = (float(v[0]), float(v[1]))
+        except Exception:
+            continue
+    return out
+
+
+def sent_prune(sent):
+    """Bound the store so the state file cannot grow forever: drop entries
+    older than SENT_TTL_DAYS, then the oldest beyond SENT_MAX."""
+    cutoff = time.time() - SENT_TTL_DAYS * 86400
+    items = [(k, v) for k, v in sent.items() if v[1] >= cutoff]
+    if len(items) > SENT_MAX:
+        items.sort(key=lambda kv: -kv[1][1])
+        items = items[:SENT_MAX]
+    return {k: [round(v[0], 2), int(v[1])] for k, v in items}
+
+
 def norm_name(name):
     """A product name reduced to what makes two listings the same product."""
     return re.sub(r"[^0-9a-z\u0600-\u06ff]+", " ", (name or "").lower()).strip()
@@ -501,8 +527,15 @@ def main():
     picked = sorted(deals.values(),
                     key=lambda x: (-x["discount"], x["price"], norm_name(x["name"])))
     stats["backlog"] = 0
+    sent = sent_load(state)
+    skipped = 0
     send_start = time.time()
     for i, it in enumerate(picked, 1):
+        prev = sent.get(it["sku"])
+        if prev and it["price"] >= prev[0] - SENT_PRICE_EPS:
+            # Already went out at this price or lower: never send it again.
+            skipped += 1
+            continue
         msg = alert_message(it)
         if DRY_RUN:
             print("---- would send ----")
@@ -516,6 +549,7 @@ def main():
             ok = tg_send(msg, chat_ids())
         if ok:
             stats["alerts"] += 1
+            sent[it["sku"]] = (it["price"], time.time())
             print(f"[sent] {i}/{len(picked)} {it['sku']} {it['discount']}% {it['price']} {it['label']}")
         else:
             stats["fails"].append(f"{it['sku']} ({' '.join((LAST_ERR or '').split())[:100]})")
@@ -527,11 +561,13 @@ def main():
         time.sleep(MESSAGE_PAUSE)
     stats["send_seconds"] = int(time.time() - send_start)
     stats["flood"] = dict(FLOOD)
+    stats["skipped"] = skipped
 
     # ---- state: the cursors plus this round's numbers. Per-SKU history is gone:
     # every offer goes out every round now, so there is nothing to dedupe.
     now = time.time()
     state["__cursor__"] = cursors
+    state["__sent__"] = sent_prune(sent)
     stats["top"] = max([it["discount"] for it in deals.values()] or [0])
     stats["seconds"] = int(time.time() - START_TS)
     state["__last_stats__"] = dict(stats, ts=int(now),
@@ -565,7 +601,7 @@ def main():
         "🏁 انتهت جولة نون:\n"
         f"• المنتجات المفحوصة: {stats['scanned']} ({stats['pages']} صفحة، {len(stats['per_category'])} قسم)\n"
         f"• عروض فوق الحد: {stats['offers']} | مُرسل: {stats['alerts']}"
-        + (f" | مستني دوره: {stats['backlog']}" if stats["backlog"] else "") + "\n"
+        + (f" | متخطي (اتبعت قبل كده): {stats['skipped']}" if stats.get("skipped") else "") + "\n"
         f"• أعلى خصم: {stats['top']}%\n"
         f"• {send_line}\n"
         + (f"• الإرسال: {stats['alerts']} رسالة في {stats['send_seconds']} ثانية"
