@@ -307,12 +307,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2151,
-    "sent": 0,
+    "items": 2162,
+    "sent": 1,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48903301355",
-    "stats_written_at": 1797034688,
+    "run_id": "48907059587",
+    "stats_written_at": 1797036547,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -675,5 +675,21 @@
   "TITLE_drakon roll on deodorant 5in": {
     "price": 206.85,
     "ts": 1796993055
+  },
+  "ASIN_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1797036155
+  },
+  "PROD_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1797036155
+  },
+  "IMG_41bod31xTzL": {
+    "price": 28.2,
+    "ts": 1797036155
+  },
+  "TITLE_norica ground cumin powder": {
+    "price": 28.2,
+    "ts": 1797036155
   }
 }
