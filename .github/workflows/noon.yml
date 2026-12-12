@@ -29,9 +29,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      NOON_TELEGRAM_TOKEN: ${{ secrets.NOON_TELEGRAM_TOKEN }}
-      NOON_CHAT_ID: ${{ secrets.NOON_CHAT_ID }}
-      NOON_OWNER_CHAT_ID: ${{ secrets.NOON_OWNER_CHAT_ID }}
+      # The noon bot is the Jumia bot he already made (Jumia is stopped), so the
+      # token and his own chat id are the secrets already in this repo. The noon
+      # channel id is not a secret.
+      NOON_TELEGRAM_TOKEN: ${{ secrets.JUMIA_TELEGRAM_TOKEN }}
+      NOON_CHAT_ID: "-1002677591847"
+      NOON_OWNER_CHAT_ID: ${{ secrets.JUMIA_CHAT_ID }}
       DRY_RUN: ${{ inputs.dry_run }}
       PAGES_PER_CATEGORY: ${{ inputs.pages }}
     steps:
