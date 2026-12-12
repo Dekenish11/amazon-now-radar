@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2518,
-    "sent": 0,
+    "items": 2508,
+    "sent": 1,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48939823090",
-    "stats_written_at": 1797056442,
+    "run_id": "48942503579",
+    "stats_written_at": 1797058230,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -763,5 +763,21 @@
   "TITLE_fine baby diapers size 2 sma": {
     "price": 358.83,
     "ts": 1797043697
+  },
+  "ASIN_B0947518XC": {
+    "price": 153.3,
+    "ts": 1797057929
+  },
+  "PROD_B0947518XC": {
+    "price": 153.3,
+    "ts": 1797057929
+  },
+  "IMG_41EKqjNoH1L": {
+    "price": 153.3,
+    "ts": 1797057929
+  },
+  "TITLE_extra hygiene wet wipes fres": {
+    "price": 153.3,
+    "ts": 1797057929
   }
 }
