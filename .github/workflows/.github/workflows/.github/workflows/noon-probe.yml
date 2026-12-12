@@ -1,0 +1,19 @@
+name: noon-probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          pip install --quiet curl_cffi
+          python - <<'PY'
+          import requests as plain
+          from curl_cffi import requests as cf
+          url = "https://www.noon.com/egypt-en/electronics-and-mobiles/"
+          api = "https://www.noon.com/_vs/nc/mp-customer-catalog-api/api/v3/u/electronics-and-mobiles/?page=1&limit=50"
+          h = {"accept":"application/json","x-locale":"en-eg","x-mp-country":"eg","referer":url}
+          r = plain.get(url, timeout=30); print("PLAIN HTML", r.status_code, len(r.text))
+          s = cf.Session(impersonate="chrome")
+          r = s.get(url, timeout=30); print("CFFI HTML", r.status_code, len(r.text), "EGP" in r.text)
+          r = s.get(api, headers=h, timeout=30); print("CFFI API", r.status_code, r.text[:150])
+          PY
