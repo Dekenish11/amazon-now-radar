@@ -308,12 +308,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2080,
+    "items": 2081,
     "sent": 1,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "48960703152",
-    "stats_written_at": 1797070302,
+    "run_id": "48962548746",
+    "stats_written_at": 1797071481,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -727,18 +727,18 @@
   },
   "ASIN_B0BVBV1RX1": {
     "price": 15.75,
-    "ts": 1797070263
+    "ts": 1797071442
   },
   "PROD_B0BVBV1RX1": {
     "price": 15.75,
-    "ts": 1797070263
+    "ts": 1797071442
   },
   "IMG_41WSkj6c+7L": {
     "price": 15.75,
-    "ts": 1797070263
+    "ts": 1797071442
   },
   "TITLE_knorr burger mix": {
     "price": 15.75,
-    "ts": 1797070263
+    "ts": 1797071442
   }
 }
