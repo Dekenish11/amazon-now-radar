@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2436,
-    "sent": 0,
+    "items": 2433,
+    "sent": 1,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48941866472",
-    "stats_written_at": 1797057815,
+    "run_id": "48944552389",
+    "stats_written_at": 1797059607,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -795,5 +795,21 @@
   "TITLE_entemah french press coffee ": {
     "price": 169.05,
     "ts": 1797037326
+  },
+  "ASIN_B0947518XC": {
+    "price": 153.3,
+    "ts": 1797059303
+  },
+  "PROD_B0947518XC": {
+    "price": 153.3,
+    "ts": 1797059303
+  },
+  "IMG_41EKqjNoH1L": {
+    "price": 153.3,
+    "ts": 1797059303
+  },
+  "TITLE_extra hygiene wet wipes fres": {
+    "price": 153.3,
+    "ts": 1797059303
   }
 }
