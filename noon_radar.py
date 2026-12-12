@@ -224,32 +224,37 @@ class Blocked(Exception):
     pass
 
 
-THROTTLED = {"hit": False}
+THROTTLED = {"hit": False, "first_403": True}
 
 
-def fetch(session, url, attempts=3):
-    """One page. A 403 or 429 is noon throttling this IP, not a dead page."""
+def fetch(session, url, attempts=2):
+    """One page.
+
+    A 403 or 429 is noon throttling this IP, not a dead page. The first 403 of
+    a round gets one short pause and one retry; every later 403 drops the whole
+    section for this round instead of burning another 45 seconds on it, which
+    is what turned a throttled round into a 50-second-per-page crawl.
+    """
     last = None
     for i in range(attempts):
         try:
-            r = session.get(url, timeout=45)
+            r = session.get(url, timeout=20)
             if r.status_code == 200:
                 return r.text
             last = f"http {r.status_code}"
             if r.status_code in (403, 429):
-                # One long pause, then a single retry. Coming straight back at a
-                # throttled IP only extends the block.
                 THROTTLED["hit"] = True
-                if i >= 1:
-                    break
-                time.sleep(30)
-                continue
+                if THROTTLED["first_403"]:
+                    THROTTLED["first_403"] = False
+                    time.sleep(15)
+                    continue
+                break
             if r.status_code in (500, 502, 503, 504):
-                time.sleep(5 * (i + 1))
+                time.sleep(3 * (i + 1))
                 continue
         except Exception as e:
             last = f"{type(e).__name__}: {str(e)[:120]}"
-            time.sleep(4 * (i + 1))
+            time.sleep(2 * (i + 1))
     raise Blocked(str(last))
 
 
@@ -456,10 +461,12 @@ def main():
     state = load_state()
     cursors = dict(state.get("__cursor__") or {})
     stats = {
-        "scanned": 0, "offers": 0, "alerts": 0, "backlog": 0, "top": 0,
-        "fails": [], "pages": 0, "stopped": {}, "blocked": [],
+        "scanned": 0, "offers": 0, "alerts": 0, "skipped": 0, "backlog": 0,
+        "top": 0, "fails": [], "pages": 0, "stopped": {}, "blocked": [],
         "per_category": {}, "per_section": {},
         "bands": {"30-39": 0, "40-49": 0, "50-59": 0, "60-69": 0, "70+": 0},
+        "send_seconds": 0, "first_send_s": 0, "error": "",
+        "flood": {"count": 0, "seconds": 0, "worst": 0},
     }
     session = cf.Session(impersonate="chrome")
     session.headers.update({"accept-language": "en-EG,en;q=0.9"})
@@ -480,22 +487,32 @@ def main():
             prev = sent.get(it["sku"])
             if prev and it["price"] >= prev[0] - SENT_PRICE_EPS:
                 # Already went out at this price or lower: never send it again.
-                stats["skipped"] += 1
+                stats["skipped"] = stats.get("skipped", 0) + 1
                 continue
             msg = alert_message(it)
             if DRY_RUN:
                 print("---- would send ----")
                 print(msg)
-                stats["alerts"] += 1
+                stats["alerts"] = stats.get("alerts", 0) + 1
                 continue
             ok = False
-            if it.get("img"):
-                ok = tg_send_photo(it["img"], msg, chat_ids())
-            if not ok:
-                ok = tg_send(msg, chat_ids())
+            try:
+                if it.get("img"):
+                    ok = tg_send_photo(it["img"], msg, chat_ids())
+                if not ok:
+                    ok = tg_send(msg, chat_ids())
+            except Exception as e:
+                ok = False
+                print(f"[fail] {it['sku']} send raised {type(e).__name__}: {e}")
             if ok:
-                stats["alerts"] += 1
+                stats["alerts"] = stats.get("alerts", 0) + 1
                 sent[it["sku"]] = (it["price"], time.time())
+                # Persist every few sends: a crash or kill mid-send must not
+                # lose the record of what already went out.
+                if stats["alerts"] % 10 == 0:
+                    state["__cursor__"] = cursors
+                    state["__sent__"] = sent_prune(sent)
+                    save_state(state)
                 if not first_send[0]:
                     first_send[0] = int(time.time() - START_TS)
                     print(f"[first] first offer sent {first_send[0]}s into the round")
@@ -511,66 +528,71 @@ def main():
                       f"429s {FLOOD['count']}, flood wait {FLOOD['seconds']}s")
             time.sleep(MESSAGE_PAUSE)
 
-    for section, threshold, label, path in work:
-        if time_up(SCAN_SHARE):
-            stats["stopped"]["__round__"] = "وقت القراءة خلص"
-            break
-        start_page = int(cursors.get(path) or 1)
-        try:
-            items, pages, next_page, stop = scan_category(session, label, path, start_page)
-        except Blocked as e:
-            stats["blocked"].append(f"{label}: {str(e)[:120]}")
-            print(f"[blocked] {label}: {e}")
-            # Start this category from the top next round: a block here is not
-            # a reason to keep coming back to the same page forever.
-            cursors[path] = 1
-            # Back off before the next section: if this is throttling, the next
-            # request should not land in the same second.
-            time.sleep(20)
-            continue
-        stats["pages"] += pages
-        cursors[path] = next_page
-        if stop:
-            stats["stopped"][label] = stop
-        stats["scanned"] += len(items)
-        sec = stats["per_section"].setdefault(section, {"threshold": threshold,
-                                                        "products": 0, "offers": 0})
-        sec["products"] += len(items)
-        cat = stats["per_category"].setdefault(label, {"section": section, "pages": 0,
-                                                       "products": 0, "offers": 0})
-        cat["pages"] += pages
-        cat["products"] += len(items)
-        print(f"[scan] {section} / {label}: {pages} pages, {len(items)} products, "
-              f"next page {next_page}")
+    try:
+        for section, threshold, label, path in work:
+            if time_up(SCAN_SHARE):
+                stats["stopped"]["__round__"] = "وقت القراءة خلص"
+                break
+            start_page = int(cursors.get(path) or 1)
+            try:
+                items, pages, next_page, stop = scan_category(session, label, path, start_page)
+            except Blocked as e:
+                stats["blocked"].append(f"{label}: {str(e)[:120]}")
+                print(f"[blocked] {label}: {e}")
+                # Start this category from the top next round: a block here is not
+                # a reason to keep coming back to the same page forever.
+                cursors[path] = 1
+                # Back off before the next section: if this is throttling, the next
+                # request should not land in the same second.
+                time.sleep(20)
+                continue
+            stats["pages"] += pages
+            cursors[path] = next_page
+            if stop:
+                stats["stopped"][label] = stop
+            stats["scanned"] += len(items)
+            sec = stats["per_section"].setdefault(section, {"threshold": threshold,
+                                                            "products": 0, "offers": 0})
+            sec["products"] += len(items)
+            cat = stats["per_category"].setdefault(label, {"section": section, "pages": 0,
+                                                           "products": 0, "offers": 0})
+            cat["pages"] += pages
+            cat["products"] += len(items)
+            print(f"[scan] {section} / {label}: {pages} pages, {len(items)} products, "
+                  f"next page {next_page}")
 
-        batch = []
-        for it in items:
-            if it["sku"] in seen_skus:
-                continue
-            seen_skus.add(it["sku"])
-            it["section"] = section
-            d = it["discount"]
-            if d >= 30:
-                band = ("70+" if d >= 70 else "60-69" if d >= 60 else
-                        "50-59" if d >= 50 else "40-49" if d >= 40 else "30-39")
-                stats["bands"][band] += 1
-            if d < threshold or not it["price"] or it["price"] <= 0:
-                continue
-            if it["old"] and it["old"] < it["price"] * 1.02:
-                continue
-            if d > 95:          # a broken listing, not a deal
-                continue
-            deals[it["sku"]] = it
-            sec["offers"] += 1
-            cat["offers"] += 1
-            batch.append(it)
-        stats["offers"] = len(deals)
-        send_offers(batch)
-        # Persist after every section: if this round dies mid-way, the repeat
-        # store and the cursors still match what actually went out.
-        state["__cursor__"] = cursors
-        state["__sent__"] = sent_prune(sent)
-        save_state(state)
+            batch = []
+            for it in items:
+                if it["sku"] in seen_skus:
+                    continue
+                seen_skus.add(it["sku"])
+                it["section"] = section
+                d = it["discount"]
+                if d >= 30:
+                    band = ("70+" if d >= 70 else "60-69" if d >= 60 else
+                            "50-59" if d >= 50 else "40-49" if d >= 40 else "30-39")
+                    stats["bands"][band] += 1
+                if d < threshold or not it["price"] or it["price"] <= 0:
+                    continue
+                if it["old"] and it["old"] < it["price"] * 1.02:
+                    continue
+                if d > 95:          # a broken listing, not a deal
+                    continue
+                deals[it["sku"]] = it
+                sec["offers"] += 1
+                cat["offers"] += 1
+                batch.append(it)
+            stats["offers"] = len(deals)
+            send_offers(batch)
+            # Persist after every section: if this round dies mid-way, the repeat
+            # store and the cursors still match what actually went out.
+            state["__cursor__"] = cursors
+            state["__sent__"] = sent_prune(sent)
+            save_state(state)
+
+    except Exception as e:
+        stats["error"] = f"{type(e).__name__}: {str(e)[:200]}"
+        print(f"[crash] {stats['error']}")
 
     stats["send_seconds"] = int(time.time() - send_start[0])
     stats["flood"] = dict(FLOOD)
@@ -594,7 +616,7 @@ def main():
     except Exception as e:
         print("round file write failed", e)
 
-    if stats["scanned"] == 0:
+    if stats["scanned"] == 0 and not stats.get("error"):
         print("nothing scanned this round; no summary sent")
         for b in stats["blocked"]:
             print("blocked:", b)
@@ -627,6 +649,7 @@ def main():
         + (f"• وقفت عند: " + " | ".join(stopped) + "\n" if stopped else "")
         + (f"• ⚠️ أقسام ما اتقرتش: " + " | ".join(esc(b) for b in stats["blocked"]) + "\n"
            if stats["blocked"] else "")
+        + (f"• ⚠️ الجولة وقعت: {esc(stats['error'])}\n" if stats.get("error") else "")
         + f"• الوقت: {stats['seconds']} ثانية"
     )
     print(summary)
