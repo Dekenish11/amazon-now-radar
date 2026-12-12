@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  MAX_RUN_SECONDS: "1020"
+  MAX_RUN_SECONDS: "5400"
 
 jobs:
   scan:

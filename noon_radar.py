@@ -466,7 +466,51 @@ def main():
     seen_skus = set()
     deals = {}
 
-    # ---- pass 1: read every category
+    # ---- each section is scanned and its offers sent before the next section
+    # is touched, so messages start going out seconds into the round instead of
+    # after all 28 sections are read.
+    sent = sent_load(state)
+    send_start = [time.time()]
+    first_send = [0]
+
+    def send_offers(batch):
+        """Send one section's offers right away, deepest discount first."""
+        batch.sort(key=lambda x: (-x["discount"], x["price"], norm_name(x["name"])))
+        for it in batch:
+            prev = sent.get(it["sku"])
+            if prev and it["price"] >= prev[0] - SENT_PRICE_EPS:
+                # Already went out at this price or lower: never send it again.
+                stats["skipped"] += 1
+                continue
+            msg = alert_message(it)
+            if DRY_RUN:
+                print("---- would send ----")
+                print(msg)
+                stats["alerts"] += 1
+                continue
+            ok = False
+            if it.get("img"):
+                ok = tg_send_photo(it["img"], msg, chat_ids())
+            if not ok:
+                ok = tg_send(msg, chat_ids())
+            if ok:
+                stats["alerts"] += 1
+                sent[it["sku"]] = (it["price"], time.time())
+                if not first_send[0]:
+                    first_send[0] = int(time.time() - START_TS)
+                    print(f"[first] first offer sent {first_send[0]}s into the round")
+                print(f"[sent] #{stats['alerts']} {it['sku']} {it['discount']}% "
+                      f"{it['price']} {it['label']}")
+            else:
+                stats["fails"].append(f"{it['sku']} ({' '.join((LAST_ERR or '').split())[:100]})")
+                print(f"[fail] {it['sku']} {LAST_ERR}")
+            if stats["alerts"] % 25 == 0:
+                el = max(1.0, time.time() - send_start[0])
+                print(f"[pace] {stats['alerts']} offers in {int(el)}s "
+                      f"({stats['alerts'] * 60.0 / el:.1f}/min), "
+                      f"429s {FLOOD['count']}, flood wait {FLOOD['seconds']}s")
+            time.sleep(MESSAGE_PAUSE)
+
     for section, threshold, label, path in work:
         if time_up(SCAN_SHARE):
             stats["stopped"]["__round__"] = "وقت القراءة خلص"
@@ -499,6 +543,7 @@ def main():
         print(f"[scan] {section} / {label}: {pages} pages, {len(items)} products, "
               f"next page {next_page}")
 
+        batch = []
         for it in items:
             if it["sku"] in seen_skus:
                 continue
@@ -518,50 +563,13 @@ def main():
             deals[it["sku"]] = it
             sec["offers"] += 1
             cat["offers"] += 1
-    stats["offers"] = len(deals)
+            batch.append(it)
+        stats["offers"] = len(deals)
+        send_offers(batch)
 
-    # ---- pass 2: send every offer this round found, one Telegram message each.
-    # No cap and no backlog: everything above its section threshold goes out in
-    # this round, deepest discount first. Sends are paced per offer so Telegram
-    # does not flood-limit the bot, and a 429 is waited out, never dropped.
-    picked = sorted(deals.values(),
-                    key=lambda x: (-x["discount"], x["price"], norm_name(x["name"])))
-    stats["backlog"] = 0
-    sent = sent_load(state)
-    skipped = 0
-    send_start = time.time()
-    for i, it in enumerate(picked, 1):
-        prev = sent.get(it["sku"])
-        if prev and it["price"] >= prev[0] - SENT_PRICE_EPS:
-            # Already went out at this price or lower: never send it again.
-            skipped += 1
-            continue
-        msg = alert_message(it)
-        if DRY_RUN:
-            print("---- would send ----")
-            print(msg)
-            stats["alerts"] += 1
-            continue
-        ok = False
-        if it.get("img"):
-            ok = tg_send_photo(it["img"], msg, chat_ids())
-        if not ok:
-            ok = tg_send(msg, chat_ids())
-        if ok:
-            stats["alerts"] += 1
-            sent[it["sku"]] = (it["price"], time.time())
-            print(f"[sent] {i}/{len(picked)} {it['sku']} {it['discount']}% {it['price']} {it['label']}")
-        else:
-            stats["fails"].append(f"{it['sku']} ({' '.join((LAST_ERR or '').split())[:100]})")
-            print(f"[fail] {i}/{len(picked)} {it['sku']} {LAST_ERR}")
-        if i % 25 == 0 or i == len(picked):
-            el = max(1.0, time.time() - send_start)
-            print(f"[pace] {i}/{len(picked)} offers in {int(el)}s ({i * 60.0 / el:.1f}/min), "
-                  f"429s {FLOOD['count']}, flood wait {FLOOD['seconds']}s")
-        time.sleep(MESSAGE_PAUSE)
-    stats["send_seconds"] = int(time.time() - send_start)
+    stats["send_seconds"] = int(time.time() - send_start[0])
     stats["flood"] = dict(FLOOD)
-    stats["skipped"] = skipped
+    stats["first_send_s"] = first_send[0]
 
     # ---- state: the cursors plus this round's numbers. Per-SKU history is gone:
     # every offer goes out every round now, so there is nothing to dedupe.
@@ -608,6 +616,8 @@ def main():
            + (f"، مع {stats['flood']['count']} مرة فلود (انتظار {stats['flood']['seconds']} ثانية)"
               if (stats.get("flood") or {}).get("count") else "")
            + "\n" if not DRY_RUN else "")
+        + (f"• أول رسالة بعد {stats['first_send_s']} ثانية من بداية الجولة\n"
+           if stats.get("first_send_s") else "")
         + (f"• الأقسام: " + " | ".join(sec_lines) + "\n" if sec_lines else "")
         + (f"• وقفت عند: " + " | ".join(stopped) + "\n" if stopped else "")
         + (f"• ⚠️ أقسام ما اتقرتش: " + " | ".join(esc(b) for b in stats["blocked"]) + "\n"
