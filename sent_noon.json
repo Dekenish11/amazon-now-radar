@@ -368,7 +368,7 @@
   "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/": 1,
   "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/": 1,
   "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-conditioners/": 1,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/": 4,
   "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/blenders-appliance/": 1,
   "/egypt-en/fashion/men-31225/shoes-17421/fashion-sneakers-20082/": 1,
   "/egypt-en/fashion/women-31229/shoes-16238/fashion-sneakers-24738/": 1,
@@ -404,290 +404,114 @@
   "/egypt-en/electronics-and-mobiles/camera-and-photo-16165/digital-cameras/": 1
  },
  "__last_stats__": {
-  "scanned": 0,
-  "offers": 0,
-  "alerts": 0,
+  "scanned": 150,
+  "offers": 3,
+  "alerts": 3,
   "skipped": 0,
   "backlog": 0,
-  "top": 0,
+  "top": 44,
   "fails": [],
-  "pages": 0,
-  "stopped": {},
+  "pages": 3,
+  "stopped": {
+   "__blocked__": "وقفت بعد 4 أقسام محجوبة ورا بعض"
+  },
   "blocked": [
-   "قلايات هوائية: http 403",
-   "ساعات ذكية: http 403",
-   "موبايلات: http 403",
-   "طبخ كهربائي: http 403",
-   "تلاجات: http 403",
-   "مراوح: http 403",
    "غسالات أطباق: http 403",
-   "ميكروويف: http 403",
-   "تكييفات: http 403",
-   "تابلت: http 403",
-   "غسالات: http 403",
-   "شاشات كمبيوتر: http 403",
-   "خلاطات: http 403",
-   "لابتوبات جيمنج: http 403",
-   "سماعات: http 403",
-   "منقيات هواء: http 403",
-   "مكانس كهربائية: http 403",
-   "مكاوي: http 403",
-   "أفران وتوستر: http 403",
-   "غلايات: http 403",
-   "أجهزة مطبخ صغيرة: http 403",
    "كاميرات: http 403",
-   "تلفزيونات: http 403",
-   "لابتوبات: http 403",
-   "أدوات مطبخ: http 403",
-   "ملابس حريمي: http 403",
-   "ترينديول: http 403",
-   "سناكس: http 403",
-   "ألبان وأجبان: http 403",
-   "فطار: http 403",
-   "مفروشات: http 403",
-   "كوتشي رجالي: http 403",
-   "مشروبات: http 403",
-   "ملابس رجالي: http 403",
-   "سوبر ماركت: http 403",
-   "كوتشي حريمي: http 403",
-   "شوكولاتة وحلويات: http 403",
-   "حمام: http 403",
-   "ديفاكتو: http 403",
-   "كوتشي أطفال: http 403",
-   "مستلزمات منزل: http 403",
-   "ملابس أطفال: http 403"
+   "ساعات ذكية: http 403",
+   "موبايلات: http 403"
   ],
-  "third_party": 0,
-  "capped": 0,
-  "sent_per_section": {},
-  "per_category": {},
-  "per_section": {},
+  "third_party": 18,
+  "clothes_dropped": 0,
+  "sent_per_section": {
+   "أجهزة البيت والمطبخ": 3
+  },
+  "per_category": {
+   "أجهزة مطبخ صغيرة": {
+    "section": "أجهزة البيت والمطبخ",
+    "pages": 3,
+    "products": 150,
+    "offers": 3
+   }
+  },
+  "per_section": {
+   "أجهزة البيت والمطبخ": {
+    "threshold": 30,
+    "products": 150,
+    "offers": 3
+   }
+  },
   "bands": {
-   "30-39": 0,
-   "40-49": 0,
-   "50-59": 0,
-   "60-69": 0,
+   "30-39": 9,
+   "40-49": 6,
+   "50-59": 5,
+   "60-69": 1,
    "70+": 0
   },
-  "send_seconds": 869,
-  "first_send_s": 0,
+  "send_seconds": 206,
+  "first_send_s": 130,
   "error": "",
   "flood": {
    "count": 0,
    "seconds": 0,
    "worst": 0
   },
-  "seconds": 869,
-  "ts": 1797081283,
-  "run_id": "48977169744"
+  "seconds": 206,
+  "ts": 1797084220,
+  "run_id": "48982809370"
  },
  "__last_send__": {
-  "ts": 1797080376,
-  "alerts": 488,
+  "ts": 1797084221,
+  "alerts": 3,
   "summary_ok": true,
   "receipts": [
    {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 2442,
+    "ts": 1797084143
+   },
+   {
     "chat": "4027",
     "photo": true,
     "ok": true,
-    "message_id": 2564,
-    "ts": 1797080281
+    "message_id": 2580,
+    "ts": 1797084144
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 2428,
-    "ts": 1797080285
+    "message_id": 2443,
+    "ts": 1797084148
    },
    {
     "chat": "4027",
     "photo": true,
     "ok": true,
-    "message_id": 2565,
-    "ts": 1797080286
+    "message_id": 2581,
+    "ts": 1797084152
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 2429,
-    "ts": 1797080290
+    "message_id": 2444,
+    "ts": 1797084156
    },
    {
     "chat": "4027",
     "photo": true,
     "ok": true,
-    "message_id": 2566,
-    "ts": 1797080290
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 2430,
-    "ts": 1797080294
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 2567,
-    "ts": 1797080295
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 2431,
-    "ts": 1797080299
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 2568,
-    "ts": 1797080299
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 2432,
-    "ts": 1797080303
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 2569,
-    "ts": 1797080304
-   },
-   {
-    "chat": "1847",
-    "ok": true,
-    "message_id": 2433,
-    "ts": 1797080308
+    "message_id": 2582,
+    "ts": 1797084157
    },
    {
     "chat": "4027",
     "ok": true,
-    "message_id": 2570,
-    "ts": 1797080309
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 2434,
-    "ts": 1797080313
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 2571,
-    "ts": 1797080313
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 2435,
-    "ts": 1797080318
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 2572,
-    "ts": 1797080318
-   },
-   {
-    "chat": "1847",
-    "ok": true,
-    "message_id": 2436,
-    "ts": 1797080322
-   },
-   {
-    "chat": "4027",
-    "ok": true,
-    "message_id": 2573,
-    "ts": 1797080323
-   },
-   {
-    "chat": "1847",
-    "ok": true,
-    "message_id": 2437,
-    "ts": 1797080327
-   },
-   {
-    "chat": "4027",
-    "ok": true,
-    "message_id": 2574,
-    "ts": 1797080327
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 2438,
-    "ts": 1797080331
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 2575,
-    "ts": 1797080332
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 2439,
-    "ts": 1797080336
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 2576,
-    "ts": 1797080336
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 2440,
-    "ts": 1797080340
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 2577,
-    "ts": 1797080341
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 2441,
-    "ts": 1797080345
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 2578,
-    "ts": 1797080346
-   },
-   {
-    "chat": "4027",
-    "ok": true,
-    "message_id": 2579,
-    "ts": 1797080376
+    "message_id": 2583,
+    "ts": 1797084221
    }
   ]
  },
@@ -5743,7 +5567,32 @@
   "N70434609V": [
    28814.0,
    1797080346
+  ],
+  "N53435391A": [
+   13999.0,
+   1797084144
+  ],
+  "N70033868V": [
+   19999.0,
+   1797084152
+  ],
+  "N70033861V": [
+   19999.0,
+   1797084157
   ]
  },
- "__sent_names__": {}
+ "__sent_names__": {
+  "lattissima one f121 espresso capsule coffee machine automatic milk system for cappuccino and latte 19 bar pressure 1 l 1450 w f121 me bk ne f121 eu bk ne black": [
+   13999.0,
+   1797084144
+  ],
+  "gran lattissima 1 3 l 1450 w f541 me wh ne f541 eu wh ne white": [
+   19999.0,
+   1797084152
+  ],
+  "gran lattissima espresso coffee machine 1 3 l 1450 w f541 me bk ne f541 eu bk ne black": [
+   19999.0,
+   1797084157
+  ]
+ }
 }
