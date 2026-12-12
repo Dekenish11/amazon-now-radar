@@ -1,37 +1,37 @@
 {
- "ts": 1797063110,
+ "ts": 1797064878,
  "receipts": [
   {
-   "ts": 1797063067,
+   "ts": 1797064837,
    "status": 200,
    "chat": "387",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Burger Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBV1RX1",
    "photo": true,
-   "message_id": 19805
+   "message_id": 19829
   },
   {
-   "ts": 1797063067,
+   "ts": 1797064837,
    "status": 200,
    "chat": "762",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Burger Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBV1RX1",
    "photo": true,
-   "message_id": 19806
+   "message_id": 19830
   },
   {
-   "ts": 1797063068,
+   "ts": 1797064837,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Burger Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBV1RX1",
    "photo": true,
-   "message_id": 19807
+   "message_id": 19831
   },
   {
-   "ts": 1797063069,
+   "ts": 1797064838,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Burger Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBV1RX1",
    "photo": true,
-   "message_id": 977
+   "message_id": 981
   }
  ]
 }
