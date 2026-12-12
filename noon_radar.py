@@ -55,6 +55,8 @@ CHAT_ID = (os.environ.get("NOON_CHAT_ID") or os.environ.get("CHAT_ID") or "").st
 OWNER_CHAT_ID = (os.environ.get("NOON_OWNER_CHAT_ID") or "").strip()
 PAGES_PER_CATEGORY = int((os.environ.get("PAGES_PER_CATEGORY") or "6").strip())
 MESSAGE_PAUSE = float((os.environ.get("MESSAGE_PAUSE") or "3.5").strip())
+# Clothes flood the round: he capped them at 40 sends, deepest discount first.
+SECTION_CAPS = {"الملابس": int((os.environ.get("NOON_CLOTHES_CAP") or "40").strip())}
 MAX_RUN_SECONDS = int((os.environ.get("MAX_RUN_SECONDS") or "780").strip())
 DRY_RUN = (os.environ.get("DRY_RUN") or "").strip() == "1"
 
@@ -126,7 +128,7 @@ SECTIONS = [
         ("سناكس", "/egypt-en/grocery-store/snack-foods/"),
         ("فطار", "/egypt-en/grocery-store/breakfast-foods/"),
     ]),
-    ("الملابس", env_int("NOON_MIN_CLOTHES", 50), [
+    ("الملابس", env_int("NOON_MIN_CLOTHES", 60), [
         ("ترينديول", "/egypt-en/trendyol/"),
         ("ديفاكتو", "/egypt-en/defacto/"),
         ("ملابس رجالي", "/egypt-en/fashion/eg-fashion-men-cat/"),
@@ -538,7 +540,7 @@ def main():
     stats = {
         "scanned": 0, "offers": 0, "alerts": 0, "skipped": 0, "backlog": 0,
         "top": 0, "fails": [], "pages": 0, "stopped": {}, "blocked": [],
-        "third_party": 0,
+        "third_party": 0, "capped": 0, "sent_per_section": {},
         "per_category": {}, "per_section": {},
         "bands": {"30-39": 0, "40-49": 0, "50-59": 0, "60-69": 0, "70+": 0},
         "send_seconds": 0, "first_send_s": 0, "error": "",
@@ -548,6 +550,7 @@ def main():
     session.headers.update({"accept-language": "en-EG,en;q=0.9"})
     seen_skus = set()
     deals = {}
+    held = {}
 
     # ---- each section is scanned and its offers sent before the next section
     # is touched, so messages start going out seconds into the round instead of
@@ -557,10 +560,18 @@ def main():
     send_start = [time.time()]
     first_send = [0]
 
-    def send_offers(batch):
-        """Send one section's offers right away, deepest discount first."""
+    def send_offers(batch, cap=None):
+        """Send one section's offers right away, deepest discount first.
+
+        cap limits how many this batch may actually send; the rest are
+        counted as capped and never go out this round.
+        """
         batch.sort(key=lambda x: (-x["discount"], x["price"], norm_name(x["name"])))
+        sent_here = 0
         for it in batch:
+            if cap is not None and sent_here >= cap:
+                stats["capped"] = stats.get("capped", 0) + 1
+                continue
             prev = sent.get(it["sku"])
             if prev and it["price"] >= prev[0] - SENT_PRICE_EPS:
                 # Already went out at this price or lower: never send it again.
@@ -577,6 +588,7 @@ def main():
                 print("---- would send ----")
                 print(msg)
                 stats["alerts"] = stats.get("alerts", 0) + 1
+                sent_here += 1
                 continue
             ok = False
             try:
@@ -589,6 +601,10 @@ def main():
                 print(f"[fail] {it['sku']} send raised {type(e).__name__}: {e}")
             if ok:
                 stats["alerts"] = stats.get("alerts", 0) + 1
+                sent_here += 1
+                sec_name = it.get("section") or ""
+                sps = stats.setdefault("sent_per_section", {})
+                sps[sec_name] = sps.get(sec_name, 0) + 1
                 sent[it["sku"]] = (it["price"], time.time())
                 sent_names[nkey] = (it["price"], time.time())
                 # Persist every few sends: a crash or kill mid-send must not
@@ -672,7 +688,12 @@ def main():
                 cat["offers"] += 1
                 batch.append(it)
             stats["offers"] = len(deals)
-            send_offers(batch)
+            if section in SECTION_CAPS:
+                # Held until every category of this section is scanned, so
+                # the cap keeps the deepest discounts, not the first read.
+                held.setdefault(section, []).extend(batch)
+            else:
+                send_offers(batch)
             # Persist after every section: if this round dies mid-way, the repeat
             # store and the cursors still match what actually went out.
             state["__cursor__"] = cursors
@@ -680,6 +701,10 @@ def main():
             state["__sent_names__"] = sent_prune(sent_names)
             save_state(state)
 
+        for sec_name, sec_batch in held.items():
+            print(f"[flush] {sec_name}: {len(sec_batch)} offers, "
+                  f"cap {SECTION_CAPS.get(sec_name)}")
+            send_offers(sec_batch, cap=SECTION_CAPS.get(sec_name))
     except Exception as e:
         stats["error"] = f"{type(e).__name__}: {str(e)[:200]}"
         print(f"[crash] {stats['error']}")
@@ -738,6 +763,10 @@ def main():
         + (f"• أول رسالة بعد {stats['first_send_s']} ثانية من بداية الجولة\n"
            if stats.get("first_send_s") else "")
         + (f"• الأقسام: " + " | ".join(sec_lines) + "\n" if sec_lines else "")
+        + (f"• الإرسال لكل قسم: "
+           + " | ".join(f"{esc(k)} {v}" for k, v in stats["sent_per_section"].items()) + "\n"
+           if stats.get("sent_per_section") else "")
+        + (f"• اتقص في الملابس: {stats['capped']}\n" if stats.get("capped") else "")
         + (f"• وقفت عند: " + " | ".join(stopped) + "\n" if stopped else "")
         + (f"• ⚠️ أقسام ما اتقرتش: " + " | ".join(esc(b) for b in stats["blocked"]) + "\n"
            if stats["blocked"] else "")
