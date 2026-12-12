@@ -28,10 +28,9 @@ Env:
   NOON_MIN_GROCERY          default 40
   NOON_MIN_CLOTHES          default 50
   NOON_MIN_HOME             default 30
-  REPEAT_HIGH_DISCOUNT_MIN  default 70 (this band re-alerts every round)
   PAGES_PER_CATEGORY        default 6 (50 products per page)
-  MAX_ALERTS                default 60 sends per round
-  MAX_RUN_SECONDS           default 780
+  MESSAGE_PAUSE             default 3.5 seconds between alerts (Telegram flood limit)
+  MAX_RUN_SECONDS           default 780 (scan budget only; sending never stops early)
   NOON_CATEGORIES           optional "label=path,label=path" override
   DRY_RUN                   "1" prints what it would send, sends nothing
 """
@@ -54,9 +53,8 @@ TELEGRAM_TOKEN = (os.environ.get("NOON_TELEGRAM_TOKEN")
                   or os.environ.get("TELEGRAM_TOKEN") or "").strip()
 CHAT_ID = (os.environ.get("NOON_CHAT_ID") or os.environ.get("CHAT_ID") or "").strip()
 OWNER_CHAT_ID = (os.environ.get("NOON_OWNER_CHAT_ID") or "").strip()
-REPEAT_HIGH_DISCOUNT_MIN = int((os.environ.get("REPEAT_HIGH_DISCOUNT_MIN") or "70").strip())
 PAGES_PER_CATEGORY = int((os.environ.get("PAGES_PER_CATEGORY") or "6").strip())
-MAX_ALERTS = int((os.environ.get("MAX_ALERTS") or "60").strip())
+MESSAGE_PAUSE = float((os.environ.get("MESSAGE_PAUSE") or "3.5").strip())
 MAX_RUN_SECONDS = int((os.environ.get("MAX_RUN_SECONDS") or "780").strip())
 DRY_RUN = (os.environ.get("DRY_RUN") or "").strip() == "1"
 
@@ -65,10 +63,10 @@ STATE_FILE = "sent_noon.json"
 OUT_DIR = "out"
 BASE = "https://www.noon.com"
 STATE_TTL_DAYS = 7
-REPEAT_DISCOUNT_JUMP = 5      # re-alert when the discount grew this many points
-PRICE_DROP_ALERT = 0.15       # re-alert when the price fell 15%+ since last alert
-SEND_INTERVAL = 2.5           # Telegram allows about 20 messages a minute per chat
 CAPTION_NAME_MAX = 180
+# Flood accounting: every 429 and the retry_after we waited are counted, so the
+# round summary and the committed state can show how hard Telegram pushed back.
+FLOOD = {"count": 0, "seconds": 0, "worst": 0}
 
 
 def env_int(name, default):
@@ -338,7 +336,11 @@ def _tg(method, payload, attempts=4):
                     wait = int((r.json() or {}).get("parameters", {}).get("retry_after") or 20)
                 except Exception:
                     wait = 20
-                time.sleep(min(wait, 60))
+                FLOOD["count"] += 1
+                FLOOD["seconds"] += wait
+                FLOOD["worst"] = max(FLOOD["worst"], wait)
+                print(f"[flood] 429 on {method}; waiting retry_after {wait}s")
+                time.sleep(wait)
                 continue
             if r.status_code >= 500:
                 time.sleep(5 * (i + 1))
@@ -420,16 +422,6 @@ def norm_name(name):
     return re.sub(r"[^0-9a-z\u0600-\u06ff]+", " ", (name or "").lower()).strip()
 
 
-def alert_worthy(prev, discount, price):
-    if not prev:
-        return True
-    if discount >= REPEAT_HIGH_DISCOUNT_MIN:
-        return True
-    if discount >= int(prev.get("discount") or 0) + REPEAT_DISCOUNT_JUMP:
-        return True
-    return bool(price and prev.get("price") and price <= prev["price"] * (1 - PRICE_DROP_ALERT))
-
-
 # ----------------------------------------------------------------------- scan
 
 def main():
@@ -502,55 +494,20 @@ def main():
             cat["offers"] += 1
     stats["offers"] = len(deals)
 
-    # ---- pass 2: send, with a share of the round's budget for every section
-    # His five buckets each get their turn: a flat deepest-first order fills up
-    # with one flooded section and the rest never appear. Within a section the
-    # deepest discounts go first, and one listing per product name goes out so
-    # five colourways of the same shoe cannot take five slots.
-    worthy = [it for it in deals.values()
-              if alert_worthy(state.get(it["sku"]), it["discount"], it["price"])]
-    by_section = {}
-    for it in worthy:
-        by_section.setdefault(it["section"], []).append(it)
-    for lst in by_section.values():
-        lst.sort(key=lambda x: (-x["discount"], x["price"]))
-    quota = max(1, MAX_ALERTS // max(1, len(by_section)))
-    picked, used_names, chosen = [], set(), set()
-
-    def take(it):
-        key = norm_name(it["name"])
-        if key in used_names:
-            return False
-        picked.append(it)
-        used_names.add(key)
-        chosen.add(it["sku"])
-        return True
-
-    for lst in by_section.values():
-        taken = 0
-        for it in lst:
-            if taken >= quota or len(picked) >= MAX_ALERTS:
-                break
-            if take(it):
-                taken += 1
-    for it in sorted(worthy, key=lambda x: (-x["discount"], x["price"])):
-        if len(picked) >= MAX_ALERTS:
-            break
-        if it["sku"] not in chosen:
-            take(it)
-    picked.sort(key=lambda x: -x["discount"])
-    stats["backlog"] = max(0, len(worthy) - len(picked))
-    sent_skus = []
-    for it in picked:
-        if time_up():
-            stats["stopped"]["__alerts__"] = "الوقت خلص أثناء الإرسال"
-            break
+    # ---- pass 2: send every offer this round found, one Telegram message each.
+    # No cap and no backlog: everything above its section threshold goes out in
+    # this round, deepest discount first. Sends are paced per offer so Telegram
+    # does not flood-limit the bot, and a 429 is waited out, never dropped.
+    picked = sorted(deals.values(),
+                    key=lambda x: (-x["discount"], x["price"], norm_name(x["name"])))
+    stats["backlog"] = 0
+    send_start = time.time()
+    for i, it in enumerate(picked, 1):
         msg = alert_message(it)
         if DRY_RUN:
             print("---- would send ----")
             print(msg)
             stats["alerts"] += 1
-            sent_skus.append(it["sku"])
             continue
         ok = False
         if it.get("img"):
@@ -559,19 +516,21 @@ def main():
             ok = tg_send(msg, chat_ids())
         if ok:
             stats["alerts"] += 1
-            sent_skus.append(it["sku"])
-            print(f"[sent] {it['sku']} {it['discount']}% {it['price']} {it['label']}")
-            time.sleep(SEND_INTERVAL)
+            print(f"[sent] {i}/{len(picked)} {it['sku']} {it['discount']}% {it['price']} {it['label']}")
         else:
             stats["fails"].append(f"{it['sku']} ({' '.join((LAST_ERR or '').split())[:100]})")
-            print(f"[fail] {it['sku']} {LAST_ERR}")
+            print(f"[fail] {i}/{len(picked)} {it['sku']} {LAST_ERR}")
+        if i % 25 == 0 or i == len(picked):
+            el = max(1.0, time.time() - send_start)
+            print(f"[pace] {i}/{len(picked)} offers in {int(el)}s ({i * 60.0 / el:.1f}/min), "
+                  f"429s {FLOOD['count']}, flood wait {FLOOD['seconds']}s")
+        time.sleep(MESSAGE_PAUSE)
+    stats["send_seconds"] = int(time.time() - send_start)
+    stats["flood"] = dict(FLOOD)
 
-    # ---- state: what went out this round, plus the cursors
+    # ---- state: the cursors plus this round's numbers. Per-SKU history is gone:
+    # every offer goes out every round now, so there is nothing to dedupe.
     now = time.time()
-    for sku in sent_skus:
-        it = deals.get(sku) or {}
-        state[sku] = {"discount": it.get("discount"), "price": it.get("price"),
-                      "name": (it.get("name") or "")[:120], "ts": now}
     state["__cursor__"] = cursors
     stats["top"] = max([it["discount"] for it in deals.values()] or [0])
     stats["seconds"] = int(time.time() - START_TS)
@@ -609,6 +568,10 @@ def main():
         + (f" | مستني دوره: {stats['backlog']}" if stats["backlog"] else "") + "\n"
         f"• أعلى خصم: {stats['top']}%\n"
         f"• {send_line}\n"
+        + (f"• الإرسال: {stats['alerts']} رسالة في {stats['send_seconds']} ثانية"
+           + (f"، مع {stats['flood']['count']} مرة فلود (انتظار {stats['flood']['seconds']} ثانية)"
+              if (stats.get("flood") or {}).get("count") else "")
+           + "\n" if not DRY_RUN else "")
         + (f"• الأقسام: " + " | ".join(sec_lines) + "\n" if sec_lines else "")
         + (f"• وقفت عند: " + " | ".join(stopped) + "\n" if stopped else "")
         + (f"• ⚠️ أقسام ما اتقرتش: " + " | ".join(esc(b) for b in stats["blocked"]) + "\n"

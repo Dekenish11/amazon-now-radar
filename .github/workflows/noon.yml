@@ -20,14 +20,12 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  REPEAT_HIGH_DISCOUNT_MIN: "70"
-  MAX_ALERTS: "60"
   MAX_RUN_SECONDS: "1020"
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     env:
       # The noon bot is the Jumia bot he already made (Jumia is stopped), so the
       # token and his own chat id are the secrets already in this repo. The noon
