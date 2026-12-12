@@ -17,15 +17,17 @@ permissions:
 
 concurrency:
   group: noon-radar
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 env:
-  MAX_RUN_SECONDS: "5400"
+  REPEAT_HIGH_DISCOUNT_MIN: "70"
+  MAX_ALERTS: "60"
+  MAX_RUN_SECONDS: "1020"
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 30
     env:
       # The noon bot is the Jumia bot he already made (Jumia is stopped), so the
       # token and his own chat id are the secrets already in this repo. The noon
@@ -43,7 +45,9 @@ jobs:
       - name: Install
         run: pip install -r requirements-noon.txt
       - name: noon scan
-        run: python noon_radar.py
+        # The hard timeout is the backstop: a run hung inside the scan once
+        # held the queue for hours and the next hour's round was cancelled.
+        run: timeout 1080 python noon_radar.py
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:
