@@ -147,12 +147,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1961,
-    "sent": 0,
+    "items": 1965,
+    "sent": 1,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48899329607",
-    "stats_written_at": 1797032863,
+    "run_id": "48903301355",
+    "stats_written_at": 1797034721,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -267,5 +267,21 @@
   "TITLE_كرياتين بدون نكهة 150 جم قد ": {
     "price": 294,
     "ts": 1796944245
+  },
+  "ASIN_B007BFB27W": {
+    "price": 47.24,
+    "ts": 1797034367
+  },
+  "PROD_B007BFB27W": {
+    "price": 47.24,
+    "ts": 1797034367
+  },
+  "IMG_51sFl7baSnL": {
+    "price": 47.24,
+    "ts": 1797034367
+  },
+  "TITLE_كيس حلوى جيلي جولد بير من ها": {
+    "price": 47.24,
+    "ts": 1797034367
   }
 }
