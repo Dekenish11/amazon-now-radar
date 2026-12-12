@@ -10,7 +10,7 @@ on:
       pages:
         description: "pages per category (50 products each)"
         required: false
-        default: "10"
+        default: "6"
 
 permissions:
   contents: write

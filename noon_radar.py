@@ -29,7 +29,7 @@ Env:
   NOON_MIN_CLOTHES          default 50
   NOON_MIN_HOME             default 30
   REPEAT_HIGH_DISCOUNT_MIN  default 70 (this band re-alerts every round)
-  PAGES_PER_CATEGORY        default 10 (50 products per page)
+  PAGES_PER_CATEGORY        default 6 (50 products per page)
   MAX_ALERTS                default 60 sends per round
   MAX_RUN_SECONDS           default 780
   NOON_CATEGORIES           optional "label=path,label=path" override
@@ -39,6 +39,7 @@ Env:
 import html as htmlmod
 import json
 import os
+import random
 import re
 import time
 import urllib.parse
@@ -54,7 +55,7 @@ TELEGRAM_TOKEN = (os.environ.get("NOON_TELEGRAM_TOKEN")
 CHAT_ID = (os.environ.get("NOON_CHAT_ID") or os.environ.get("CHAT_ID") or "").strip()
 OWNER_CHAT_ID = (os.environ.get("NOON_OWNER_CHAT_ID") or "").strip()
 REPEAT_HIGH_DISCOUNT_MIN = int((os.environ.get("REPEAT_HIGH_DISCOUNT_MIN") or "70").strip())
-PAGES_PER_CATEGORY = int((os.environ.get("PAGES_PER_CATEGORY") or "10").strip())
+PAGES_PER_CATEGORY = int((os.environ.get("PAGES_PER_CATEGORY") or "6").strip())
 MAX_ALERTS = int((os.environ.get("MAX_ALERTS") or "60").strip())
 MAX_RUN_SECONDS = int((os.environ.get("MAX_RUN_SECONDS") or "780").strip())
 DRY_RUN = (os.environ.get("DRY_RUN") or "").strip() == "1"
@@ -137,8 +138,14 @@ def plan():
     return [(s, th, label, path) for s, th, cats in SECTIONS for label, path in cats]
 
 
-def time_up():
-    return (time.time() - START_TS) > MAX_RUN_SECONDS
+# The scan stops at this share of the round's budget so the sends always get
+# their time. A round that spent everything reading and sent nothing is the
+# failure that cost the 7:00 round on 2026-12-12.
+SCAN_SHARE = float((os.environ.get("SCAN_SHARE") or "0.55").strip())
+
+
+def time_up(share=1.0):
+    return (time.time() - START_TS) > MAX_RUN_SECONDS * share
 
 
 def esc(s):
@@ -216,7 +223,11 @@ class Blocked(Exception):
     pass
 
 
+THROTTLED = {"hit": False}
+
+
 def fetch(session, url, attempts=3):
+    """One page. A 403 or 429 is noon throttling this IP, not a dead page."""
     last = None
     for i in range(attempts):
         try:
@@ -224,12 +235,20 @@ def fetch(session, url, attempts=3):
             if r.status_code == 200:
                 return r.text
             last = f"http {r.status_code}"
-            if r.status_code in (403, 429, 503):
-                time.sleep(4 * (i + 1))
+            if r.status_code in (403, 429):
+                # One long pause, then a single retry. Coming straight back at a
+                # throttled IP only extends the block.
+                THROTTLED["hit"] = True
+                if i >= 1:
+                    break
+                time.sleep(30)
+                continue
+            if r.status_code in (500, 502, 503, 504):
+                time.sleep(5 * (i + 1))
                 continue
         except Exception as e:
             last = f"{type(e).__name__}: {str(e)[:120]}"
-            time.sleep(3 * (i + 1))
+            time.sleep(4 * (i + 1))
     raise Blocked(str(last))
 
 
@@ -243,7 +262,7 @@ def scan_category(session, label, path, start_page):
     last_first = None
     wrapped = False
     while pages < PAGES_PER_CATEGORY:
-        if time_up():
+        if time_up(SCAN_SHARE):
             stop = "الوقت خلص"
             break
         text = fetch(session, f"{BASE}{path}?page={page}")
@@ -291,7 +310,7 @@ def scan_category(session, label, path, start_page):
             stop = "لفة كاملة"
             page = 1
             break
-        time.sleep(0.6)
+        time.sleep(1.0)
     return items, pages, page, stop
 
 
@@ -415,6 +434,7 @@ def alert_worthy(prev, discount, price):
 
 def main():
     work = plan()
+    random.shuffle(work)
     state = load_state()
     cursors = dict(state.get("__cursor__") or {})
     stats = {
@@ -430,8 +450,8 @@ def main():
 
     # ---- pass 1: read every category
     for section, threshold, label, path in work:
-        if time_up():
-            stats["stopped"]["__round__"] = "الوقت خلص قبل ما تخلص الأقسام"
+        if time_up(SCAN_SHARE):
+            stats["stopped"]["__round__"] = "وقت القراءة خلص"
             break
         start_page = int(cursors.get(path) or 1)
         try:
@@ -442,6 +462,9 @@ def main():
             # Start this category from the top next round: a block here is not
             # a reason to keep coming back to the same page forever.
             cursors[path] = 1
+            # Back off before the next section: if this is throttling, the next
+            # request should not land in the same second.
+            time.sleep(20)
             continue
         stats["pages"] += pages
         cursors[path] = next_page
@@ -571,8 +594,12 @@ def main():
 
     sec_lines = [f"{esc(name)} {v['offers']} (من {v['products']})"
                  for name, v in stats["per_section"].items()]
-    send_line = ("الإرسال سليم ✅" if not stats["fails"]
-                 else f"⚠️ فشل إرسال {len(stats['fails'])}: " + ", ".join(stats["fails"][:3]))
+    if stats["fails"]:
+        send_line = f"⚠️ فشل إرسال {len(stats['fails'])}: " + ", ".join(stats["fails"][:3])
+    elif stats["alerts"] == 0:
+        send_line = "⚠️ مفيش عروض اتبعتت في الجولة دي"
+    else:
+        send_line = "الإرسال سليم ✅"
     stopped = [f"{esc(k)}: {esc(v)}" for k, v in stats["stopped"].items()
                if not k.startswith("__")]
     summary = (
