@@ -129,7 +129,7 @@
   "discount": 77,
   "price": 444.0,
   "name": "Indigo Regular Fit Collar and Sleeve Contrast Detailed Cotton Pajama Set Tmnss26Pt00016",
-  "ts": 1797047080.1155992
+  "ts": 1797048445.8120987
  },
  "ZF1B8F37A1BE6D7D0612EZ": {
   "discount": 77,
@@ -141,7 +141,7 @@
   "discount": 77,
   "price": 514.0,
   "name": "Burgundy Bodycon Knitted Stylish Maxi Evening Dress Night Graduation Dress Tpraw26Ae00015",
-  "ts": 1797047080.1155992
+  "ts": 1797048445.8120987
  },
  "Z8FBCF7E1E8BCD0112279Z": {
   "discount": 76,
@@ -255,7 +255,7 @@
   "discount": 71,
   "price": 870.0,
   "name": "Starbucks Dolce Gusto Compatible Cappuccino Pods -48 Capsules-3 boxes",
-  "ts": 1797047080.1155992
+  "ts": 1797048445.8120987
  },
  "ZE0D3E6109790700A02C6Z": {
   "discount": 71,
@@ -360,48 +360,55 @@
   "ts": 1797047080.1155992
  },
  "__cursor__": {
-  "/egypt-en/electronics-and-mobiles/mobiles-and-tablets/": 11,
-  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computers-new/laptops/": 11,
+  "/egypt-en/electronics-and-mobiles/mobiles-and-tablets/": 21,
+  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computers-new/laptops/": 21,
   "/egypt-en/electronics-and-mobiles/television-and-video/televisions/": 9,
-  "/egypt-en/electronics-and-mobiles/portable-audio-and-video/headphones-24056/": 11,
-  "/egypt-en/electronics-and-mobiles/wearable-technology/smart-watches-and-accessories/": 11,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/": 11,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/": 11,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-conditioners/": 11,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/": 11,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/blenders-appliance/": 11,
-  "/egypt-en/fashion/men-31225/shoes-17421/fashion-sneakers-20082/": 11,
-  "/egypt-en/fashion/women-31229/shoes-16238/fashion-sneakers-24738/": 11,
-  "/egypt-en/eg-kids-sneakers-fk/": 11,
-  "/egypt-en/grocery-store/": 11,
+  "/egypt-en/electronics-and-mobiles/portable-audio-and-video/headphones-24056/": 21,
+  "/egypt-en/electronics-and-mobiles/wearable-technology/smart-watches-and-accessories/": 21,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/": 14,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/": 15,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-conditioners/": 20,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/": 21,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/blenders-appliance/": 21,
+  "/egypt-en/fashion/men-31225/shoes-17421/fashion-sneakers-20082/": 21,
+  "/egypt-en/fashion/women-31229/shoes-16238/fashion-sneakers-24738/": 21,
+  "/egypt-en/eg-kids-sneakers-fk/": 15,
+  "/egypt-en/grocery-store/": 21,
   "/egypt-en/grocery-store/dairy-cheese-and-eggs/": 4,
-  "/egypt-en/grocery-store/candy-and-chocolate-16889/": 11,
-  "/egypt-en/grocery-store/beverages-16314/": 11,
-  "/egypt-en/grocery-store/snack-foods/": 11,
-  "/egypt-en/grocery-store/breakfast-foods/": 11,
-  "/egypt-en/trendyol/": 11,
-  "/egypt-en/defacto/": 11,
-  "/egypt-en/fashion/eg-fashion-men-cat/": 11,
-  "/egypt-en/fashion/eg-fashion-women-cat/": 11,
-  "/egypt-en/fashion/boys-31221/eg-kids-clothing/": 11,
-  "/egypt-en/home-and-kitchen/kitchen-and-dining/": 11,
-  "/egypt-en/home-and-kitchen/bedding-16171/": 11,
-  "/egypt-en/home-and-kitchen/bath-16182/": 11,
-  "/egypt-en/home-and-kitchen/household-supplies/": 11
+  "/egypt-en/grocery-store/candy-and-chocolate-16889/": 13,
+  "/egypt-en/grocery-store/beverages-16314/": 21,
+  "/egypt-en/grocery-store/snack-foods/": 21,
+  "/egypt-en/grocery-store/breakfast-foods/": 20,
+  "/egypt-en/trendyol/": 21,
+  "/egypt-en/defacto/": 21,
+  "/egypt-en/fashion/eg-fashion-men-cat/": 21,
+  "/egypt-en/fashion/eg-fashion-women-cat/": 21,
+  "/egypt-en/fashion/boys-31221/eg-kids-clothing/": 21,
+  "/egypt-en/home-and-kitchen/kitchen-and-dining/": 21,
+  "/egypt-en/home-and-kitchen/bedding-16171/": 21,
+  "/egypt-en/home-and-kitchen/bath-16182/": 21,
+  "/egypt-en/home-and-kitchen/household-supplies/": 21
  },
  "__last_stats__": {
-  "scanned": 13503,
-  "offers": 2083,
+  "scanned": 11402,
+  "offers": 2143,
   "alerts": 60,
-  "backlog": 2023,
+  "backlog": 2083,
   "top": 85,
   "fails": [],
-  "pages": 271,
+  "pages": 231,
   "stopped": {
-   "تلفزيونات": "الصفحة رجعت فاضية",
-   "ألبان وأجبان": "الصفحة رجعت فاضية"
+   "تلاجات": "الصفحة رجعت فاضية",
+   "غسالات": "الصفحة رجعت فاضية",
+   "تكييفات": "الصفحة رجعت فاضية",
+   "كوتشي أطفال": "الصفحة رجعت فاضية",
+   "شوكولاتة وحلويات": "الصفحة رجعت فاضية",
+   "فطار": "الصفحة رجعت فاضية"
   },
-  "blocked": [],
+  "blocked": [
+   "تلفزيونات: no cards on page 9 (425284 bytes)",
+   "ألبان وأجبان: no cards on page 4 (393011 bytes)"
+  ],
   "per_category": {
    "موبايلات": {
     "section": "الأجهزة",
@@ -413,413 +420,745 @@
     "section": "الأجهزة",
     "pages": 10,
     "products": 500,
-    "offers": 7
-   },
-   "تلفزيونات": {
-    "section": "الأجهزة",
-    "pages": 8,
-    "products": 379,
-    "offers": 28
+    "offers": 6
    },
    "سماعات": {
     "section": "الأجهزة",
     "pages": 10,
     "products": 500,
-    "offers": 88
+    "offers": 137
    },
    "ساعات ذكية": {
     "section": "الأجهزة",
     "pages": 10,
     "products": 500,
-    "offers": 74
+    "offers": 109
    },
    "تلاجات": {
     "section": "الأجهزة",
-    "pages": 10,
-    "products": 500,
-    "offers": 31
+    "pages": 3,
+    "products": 150,
+    "offers": 5
    },
    "غسالات": {
     "section": "الأجهزة",
-    "pages": 10,
-    "products": 500,
-    "offers": 31
+    "pages": 4,
+    "products": 153,
+    "offers": 2
    },
    "تكييفات": {
     "section": "الأجهزة",
-    "pages": 10,
-    "products": 499,
-    "offers": 25
+    "pages": 9,
+    "products": 395,
+    "offers": 5
    },
    "أجهزة مطبخ صغيرة": {
     "section": "الأجهزة",
     "pages": 10,
     "products": 500,
-    "offers": 75
+    "offers": 57
    },
    "خلاطات": {
     "section": "الأجهزة",
     "pages": 10,
-    "products": 500,
-    "offers": 52
+    "products": 499,
+    "offers": 65
    },
    "كوتشي رجالي": {
     "section": "الكوتشيات",
     "pages": 10,
     "products": 500,
-    "offers": 87
+    "offers": 79
    },
    "كوتشي حريمي": {
     "section": "الكوتشيات",
     "pages": 10,
     "products": 500,
-    "offers": 98
+    "offers": 65
    },
    "كوتشي أطفال": {
     "section": "الكوتشيات",
-    "pages": 10,
-    "products": 500,
-    "offers": 68
+    "pages": 4,
+    "products": 200,
+    "offers": 21
    },
    "سوبر ماركت": {
     "section": "المواد الغذائية",
     "pages": 10,
-    "products": 500,
-    "offers": 42
-   },
-   "ألبان وأجبان": {
-    "section": "المواد الغذائية",
-    "pages": 3,
-    "products": 128,
-    "offers": 3
+    "products": 499,
+    "offers": 39
    },
    "شوكولاتة وحلويات": {
     "section": "المواد الغذائية",
-    "pages": 10,
-    "products": 500,
-    "offers": 30
+    "pages": 2,
+    "products": 79,
+    "offers": 1
    },
    "مشروبات": {
     "section": "المواد الغذائية",
     "pages": 10,
     "products": 500,
-    "offers": 33
+    "offers": 32
    },
    "سناكس": {
     "section": "المواد الغذائية",
     "pages": 10,
     "products": 500,
-    "offers": 29
+    "offers": 8
    },
    "فطار": {
     "section": "المواد الغذائية",
-    "pages": 10,
-    "products": 500,
-    "offers": 14
+    "pages": 9,
+    "products": 430,
+    "offers": 4
    },
    "ترينديول": {
     "section": "الملابس",
     "pages": 10,
-    "products": 500,
-    "offers": 450
+    "products": 498,
+    "offers": 453
    },
    "ديفاكتو": {
     "section": "الملابس",
     "pages": 10,
-    "products": 500,
-    "offers": 10
+    "products": 499,
+    "offers": 40
    },
    "ملابس رجالي": {
     "section": "الملابس",
     "pages": 10,
     "products": 500,
-    "offers": 89
+    "offers": 149
    },
    "ملابس حريمي": {
     "section": "الملابس",
     "pages": 10,
     "products": 500,
-    "offers": 89
+    "offers": 204
    },
    "ملابس أطفال": {
     "section": "الملابس",
     "pages": 10,
     "products": 500,
-    "offers": 64
+    "offers": 87
    },
    "أدوات مطبخ": {
     "section": "مستلزمات البيت والمطبخ",
     "pages": 10,
-    "products": 499,
-    "offers": 169
+    "products": 500,
+    "offers": 136
    },
    "مفروشات": {
     "section": "مستلزمات البيت والمطبخ",
     "pages": 10,
     "products": 500,
-    "offers": 87
+    "offers": 102
    },
    "حمام": {
     "section": "مستلزمات البيت والمطبخ",
     "pages": 10,
-    "products": 498,
-    "offers": 131
+    "products": 500,
+    "offers": 130
    },
    "مستلزمات منزل": {
     "section": "مستلزمات البيت والمطبخ",
     "pages": 10,
     "products": 500,
-    "offers": 80
+    "offers": 108
    }
   },
   "per_section": {
    "الأجهزة": {
     "threshold": 30,
-    "products": 4878,
-    "offers": 510
+    "products": 3697,
+    "offers": 485
    },
    "الكوتشيات": {
     "threshold": 50,
-    "products": 1500,
-    "offers": 253
+    "products": 1200,
+    "offers": 165
    },
    "المواد الغذائية": {
     "threshold": 40,
-    "products": 2628,
-    "offers": 151
+    "products": 2008,
+    "offers": 84
    },
    "الملابس": {
     "threshold": 50,
-    "products": 2500,
-    "offers": 702
+    "products": 2497,
+    "offers": 933
    },
    "مستلزمات البيت والمطبخ": {
     "threshold": 30,
-    "products": 1997,
-    "offers": 467
+    "products": 2000,
+    "offers": 476
    }
   },
   "bands": {
-   "30-39": 981,
-   "40-49": 1184,
-   "50-59": 873,
-   "60-69": 261,
-   "70+": 108
+   "30-39": 945,
+   "40-49": 815,
+   "50-59": 940,
+   "60-69": 320,
+   "70+": 139
   },
-  "seconds": 512,
-  "ts": 1797047080,
-  "run_id": "48926013550"
+  "seconds": 423,
+  "ts": 1797048445,
+  "run_id": "48928234179"
  },
  "__last_send__": {
-  "ts": 1797047080,
+  "ts": 1797048446,
   "alerts": 60,
   "summary_ok": true,
   "receipts": [
    {
-    "chat": "1847",
+    "chat": "4027",
     "photo": true,
     "ok": true,
-    "message_id": 36,
-    "ts": 1797046981
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 37,
-    "ts": 1797046984
+    "message_id": 240,
+    "ts": 1797048396
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 38,
-    "ts": 1797046991
+    "message_id": 111,
+    "ts": 1797048399
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 241,
+    "ts": 1797048400
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 39,
-    "ts": 1797046995
+    "message_id": 112,
+    "ts": 1797048403
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 242,
+    "ts": 1797048403
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 40,
-    "ts": 1797046998
+    "message_id": 113,
+    "ts": 1797048406
    },
    {
-    "chat": "1847",
+    "chat": "4027",
+    "photo": true,
     "ok": true,
-    "message_id": 41,
-    "ts": 1797047001
+    "message_id": 243,
+    "ts": 1797048406
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 42,
-    "ts": 1797047006
+    "message_id": 114,
+    "ts": 1797048409
    },
    {
-    "chat": "1847",
+    "chat": "4027",
+    "photo": true,
     "ok": true,
-    "message_id": 43,
-    "ts": 1797047009
+    "message_id": 244,
+    "ts": 1797048410
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 44,
-    "ts": 1797047012
+    "message_id": 115,
+    "ts": 1797048413
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 245,
+    "ts": 1797048413
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 45,
-    "ts": 1797047015
+    "message_id": 116,
+    "ts": 1797048416
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 246,
+    "ts": 1797048416
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 46,
-    "ts": 1797047018
+    "message_id": 117,
+    "ts": 1797048420
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 247,
+    "ts": 1797048420
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 47,
-    "ts": 1797047021
+    "message_id": 118,
+    "ts": 1797048423
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 248,
+    "ts": 1797048423
    },
    {
     "chat": "1847",
     "photo": true,
     "ok": true,
-    "message_id": 48,
-    "ts": 1797047025
+    "message_id": 119,
+    "ts": 1797048426
    },
    {
-    "chat": "1847",
+    "chat": "4027",
     "photo": true,
     "ok": true,
-    "message_id": 49,
-    "ts": 1797047027
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 50,
-    "ts": 1797047031
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 51,
-    "ts": 1797047034
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 52,
-    "ts": 1797047037
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 53,
-    "ts": 1797047041
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 54,
-    "ts": 1797047044
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 55,
-    "ts": 1797047047
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 56,
-    "ts": 1797047050
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 57,
-    "ts": 1797047055
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 58,
-    "ts": 1797047058
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 59,
-    "ts": 1797047062
+    "message_id": 249,
+    "ts": 1797048426
    },
    {
     "chat": "1847",
     "ok": true,
-    "message_id": 60,
-    "ts": 1797047065
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 61,
-    "ts": 1797047068
-   },
-   {
-    "chat": "1847",
-    "ok": true,
-    "message_id": 62,
-    "ts": 1797047071
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 63,
-    "ts": 1797047074
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 64,
-    "ts": 1797047077
+    "message_id": 120,
+    "ts": 1797048429
    },
    {
     "chat": "4027",
     "ok": true,
-    "message_id": 194,
-    "ts": 1797047080
+    "message_id": 250,
+    "ts": 1797048430
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 121,
+    "ts": 1797048433
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 251,
+    "ts": 1797048433
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 122,
+    "ts": 1797048436
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 252,
+    "ts": 1797048436
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 123,
+    "ts": 1797048439
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 253,
+    "ts": 1797048439
+   },
+   {
+    "chat": "1847",
+    "photo": true,
+    "ok": true,
+    "message_id": 124,
+    "ts": 1797048443
+   },
+   {
+    "chat": "4027",
+    "photo": true,
+    "ok": true,
+    "message_id": 254,
+    "ts": 1797048443
+   },
+   {
+    "chat": "4027",
+    "ok": true,
+    "message_id": 255,
+    "ts": 1797048446
    }
   ]
+ },
+ "Z26743803AA75B02B3F82Z": {
+  "discount": 85,
+  "price": 151.0,
+  "name": "Women Fashionable Shoes",
+  "ts": 1797048445.8120987
+ },
+ "Z1E6A215DE6E4162728CAZ": {
+  "discount": 85,
+  "price": 151.0,
+  "name": "أحذية نسائية عصرية",
+  "ts": 1797048445.8120987
+ },
+ "Z6FF1E8F9DB6A778C06D6Z": {
+  "discount": 85,
+  "price": 454.0,
+  "name": "Off-White Sweatshirt",
+  "ts": 1797048445.8120987
+ },
+ "N43058297V": {
+  "discount": 83,
+  "price": 2000.0,
+  "name": "One Shoulder Layered Mesh Dress Grey",
+  "ts": 1797048445.8120987
+ },
+ "ZD18782704F01A9E11987Z": {
+  "discount": 80,
+  "price": 202.5,
+  "name": "Sawalif Bakhoor Collection - 5 GM * 5 Piesces",
+  "ts": 1797048445.8120987
+ },
+ "ZA9CA448A68F4A035180DZ": {
+  "discount": 80,
+  "price": 263.25,
+  "name": "Bakhoor Ma'amoul Adeni - 9 PCS",
+  "ts": 1797048445.8120987
+ },
+ "Z3B460D1E4D13630D731EZ": {
+  "discount": 78,
+  "price": 699.0,
+  "name": "Gaming Heaset for Xbox One, Somic G801 Foldable Stereo Headphone with Detachable Mic, 3.5mm Jack for PS4, Xbox, PC, Mac,",
+  "ts": 1797048445.8120987
+ },
+ "Z970B560E4DC212FF67EDZ": {
+  "discount": 78,
+  "price": 699.0,
+  "name": "G925 Gaming Headset 3.5mm Stereo for PC Laptop PS4 Xbox One Over Ear Wired Headphones with Mic black",
+  "ts": 1797048445.8120987
+ },
+ "N13419305A": {
+  "discount": 78,
+  "price": 529.44,
+  "name": "men 12 Compartments See Through Window Watch Box MWAF84",
+  "ts": 1797048445.8120987
+ },
+ "Z53BE1FB03A25CED12FFCZ": {
+  "discount": 78,
+  "price": 2076.0,
+  "name": "Disney Mickey Mouse Jogger Kids",
+  "ts": 1797048445.8120987
+ },
+ "N29306259A": {
+  "discount": 78,
+  "price": 64.0,
+  "name": "100-Piece Disposable Shower Cap Set Clear",
+  "ts": 1797048445.8120987
+ },
+ "Z20F68B05134A3079B780Z": {
+  "discount": 78,
+  "price": 65.0,
+  "name": "Exfoliating Bath Gloves Set – 2 Pieces – Medium Texture Body Scrubbing Gloves",
+  "ts": 1797048445.8120987
+ },
+ "ZE13BCB8885B05BACA0B7Z": {
+  "discount": 78,
+  "price": 180.0,
+  "name": "VIP Bath Slippers, Havana, One Size",
+  "ts": 1797048445.8120987
+ },
+ "ZCAE1558C11107C12035FZ": {
+  "discount": 78,
+  "price": 180.0,
+  "name": "VIP Bath Slippers, Grey, One Size",
+  "ts": 1797048445.8120987
+ },
+ "ZDA52CA0BE377D9DD10EFZ": {
+  "discount": 77,
+  "price": 416.0,
+  "name": "Navy Blue Regular Fit Printed 100% Cotton Summer Pajama Set Tmnss26Pt00038",
+  "ts": 1797048445.8120987
+ },
+ "ZA0E2EEEC3B0AF567D83DZ": {
+  "discount": 77,
+  "price": 493.0,
+  "name": "White Printed Stretch Fabric Combed Cotton Single Jersey Knitted Pajama Set",
+  "ts": 1797048445.8120987
+ },
+ "Z5E5ED9CC69B13803A8A8Z": {
+  "discount": 76,
+  "price": 1200.0,
+  "name": "AKANE A.781 1600W Hand Blender Immersion Blender with 4 Blade Design, Removable Shaft, Anti-Splash Function, Powerful St",
+  "ts": 1797048445.8120987
+ },
+ "ZEB995D8CC942EEBEE0A4Z": {
+  "discount": 76,
+  "price": 1200.0,
+  "name": "AKANE Hand Blender A.273B – 800W Powerful Motor – 4 Stainless Steel Blades – Detachable Shaft – Multi-purpose Stick Blen",
+  "ts": 1797048445.8120987
+ },
+ "Z8C14006D08F9E888BADCZ": {
+  "discount": 76,
+  "price": 316.0,
+  "name": "Brown Polo Neck Shift/Nromal Cut Midi Knitted Dress",
+  "ts": 1797048445.8120987
+ },
+ "Z85EC5E8BBCD3B4CDFFD4Z": {
+  "discount": 76,
+  "price": 357.0,
+  "name": "Green Starry Rope Strap Woven Pajama Set with Viscose Shorts Thmss20Pt0295",
+  "ts": 1797048445.8120987
+ },
+ "Z40CEA3C3C3E8BCE0FDA0Z": {
+  "discount": 76,
+  "price": 383.0,
+  "name": "Green Floral Shift/Straight Carmen Neck Sleeveless Stretch Knitted Dress Twoss26El00472",
+  "ts": 1797048445.8120987
+ },
+ "Z746E3A1CE9EB5DA8C9C2Z": {
+  "discount": 76,
+  "price": 384.0,
+  "name": "Black Bodycon Boat Neck Sleeveless Textured Knitted Dress Twoss26El00009",
+  "ts": 1797048445.8120987
+ },
+ "ZAD694F96106CBCD23085Z": {
+  "discount": 75,
+  "price": 198.0,
+  "name": "m20 pro Bluetooth Earphones",
+  "ts": 1797048445.8120987
+ },
+ "Z0DD9168604A757DE69C9Z": {
+  "discount": 75,
+  "price": 499.0,
+  "name": "Luxury Nylon Adjustable Loop Band Compatible with Whoop - Blue",
+  "ts": 1797048445.8120987
+ },
+ "Z08B2E0B3F597E9B5CF5CZ": {
+  "discount": 74,
+  "price": 99.0,
+  "name": "Protective Silicone Case for AirPods Pro 2 with Cute Bunny Design and Lanyard",
+  "ts": 1797048445.8120987
+ },
+ "Z778567B7B194B795E882Z": {
+  "discount": 74,
+  "price": 1320.0,
+  "name": "AKANE Hand Blender 1600W – Stainless Steel Blade, 4-Blade System, Detachable Shaft, Ice Crushing, Easy Cleaning – Model ",
+  "ts": 1797048445.8120987
+ },
+ "Z5BC3AB327A82B5F9AA68Z": {
+  "discount": 74,
+  "price": 650.0,
+  "name": "ZD Men's Mesh & Suede Sneakers with TR Sole – Black",
+  "ts": 1797048445.8120987
+ },
+ "Z24C5D1285D4AD37AAE61Z": {
+  "discount": 74,
+  "price": 650.0,
+  "name": "ZD Men's Mesh & Suede Sneakers with TR Sole – White",
+  "ts": 1797048445.8120987
+ },
+ "ZA7CEA44161CA6BC23C76Z": {
+  "discount": 74,
+  "price": 650.0,
+  "name": "ZD Men's Mesh & Suede Sneakers with TR Sole – Navy",
+  "ts": 1797048445.8120987
+ },
+ "Z80DFBAF5DF98002736DAZ": {
+  "discount": 73,
+  "price": 325.0,
+  "name": "USB C 96W Super Fast Car Charger PD& QC3.0 for iPhone 15 Pro Max Plus,Samsung Galaxy S25 Ultra Plus S24/S23/S22,Android,",
+  "ts": 1797048445.8120987
+ },
+ "Z50C3DFE9AE8C6798077DZ": {
+  "discount": 73,
+  "price": 1330.0,
+  "name": "AKANE Hand Blender 1600W Powerful Motor, Stainless Steel Blade, 4-Blade System, Detachable Shaft, Ice Crushing, Easy to ",
+  "ts": 1797048445.8120987
+ },
+ "ZEDA640C62459AC240ADAZ": {
+  "discount": 73,
+  "price": 109.8,
+  "name": "Set Of 2 Sink Strainer Hair Catcher for Showers, Kitchen Sink Plug Strainers Drain Hair Catcher Stainless Steel Mesh Sin",
+  "ts": 1797048445.8120987
+ },
+ "Z6BF2279D435A50C7C662Z": {
+  "discount": 72,
+  "price": 69.0,
+  "name": "X-55 Ergonomic Optical Wired Gaming Mouse With 3 Buttons",
+  "ts": 1797048445.8120987
+ },
+ "Z82586ED8F482FA9E539BZ": {
+  "discount": 72,
+  "price": 220.0,
+  "name": "m10 pro Bluetooth Earphones",
+  "ts": 1797048445.8120987
+ },
+ "ZF42199225FFFB3D9893AZ": {
+  "discount": 72,
+  "price": 699.0,
+  "name": "ZD Men's Suede Sneakers – Gray",
+  "ts": 1797048445.8120987
+ },
+ "N29600356A": {
+  "discount": 72,
+  "price": 84.35,
+  "name": "Natural Bristle Dry Skin Body Brush Brown",
+  "ts": 1797048445.8120987
+ },
+ "N29849901A": {
+  "discount": 72,
+  "price": 225.0,
+  "name": "Handheld Shower Head Silver/Clear",
+  "ts": 1797048445.8120987
+ },
+ "Z1928C9B70974E73F21BFZ": {
+  "discount": 71,
+  "price": 299.0,
+  "name": "Pyrex Glass Saucepan, Clear Glass Cooking Pot, Saucepan with Lid, Heat Resistant Glass Pot",
+  "ts": 1797048445.8120987
+ },
+ "Z9356AD320C60482D8A4FZ": {
+  "discount": 70,
+  "price": 59.0,
+  "name": "Airtight plastic soap holder for travel, home shower and bathroom - color may vary",
+  "ts": 1797048445.8120987
+ },
+ "N51181954A": {
+  "discount": 69,
+  "price": 12.0,
+  "name": "Jumbo Sponge Yellow",
+  "ts": 1797048445.8120987
+ },
+ "Z432AE3D2A16605EDFF31Z": {
+  "discount": 68,
+  "price": 31.62,
+  "name": "Hiet Fresh Organic Wet Wipes, Orchid Scent, 32 Pieces, pH Balanced",
+  "ts": 1797048445.8120987
+ },
+ "ZFBE809587A85FEC7C2EDZ": {
+  "discount": 68,
+  "price": 48.0,
+  "name": "Double Sided Silicone Bath Loofah for Body Cleansing and Exfoliating – Soft Silicone Shower Brush for Men & Women – Anti",
+  "ts": 1797048445.8120987
+ },
+ "ZAAAA263E7B768B10ACA9Z": {
+  "discount": 67,
+  "price": 400.0,
+  "name": "Casual Sneakers Half Neck",
+  "ts": 1797048445.8120987
+ },
+ "Z4810CBE418BF44FC1324Z": {
+  "discount": 66,
+  "price": 549.0,
+  "name": "Arctic White Training Shoes - White",
+  "ts": 1797048445.8120987
+ },
+ "Z328B279F56A1A1273A53Z": {
+  "discount": 66,
+  "price": 649.0,
+  "name": "SEKHMET Unisex Pink Low-Top Football Sneakers with Breathable Mesh Upper and Grippy Rubber Outsole",
+  "ts": 1797048445.8120987
+ },
+ "Z8CEC5197A3A927C2D760Z": {
+  "discount": 66,
+  "price": 649.0,
+  "name": "CONQUEROR Unisex Football Shoes with Mesh Upper and Rubber Outsole - Green",
+  "ts": 1797048445.8120987
+ },
+ "Z6DB2408AB766B18613FDZ": {
+  "discount": 66,
+  "price": 850.0,
+  "name": "ZD Men's Suede Casual Sneakers – Brown",
+  "ts": 1797048445.8120987
+ },
+ "ZB20613722298A592CF95Z": {
+  "discount": 66,
+  "price": 850.0,
+  "name": "ZD Men's Suede Slip-On Sneakers – Beige",
+  "ts": 1797048445.8120987
+ },
+ "Z9383FF4FD3634782EA17Z": {
+  "discount": 64,
+  "price": 71.1,
+  "name": "Premium Quality Pyramid Incense - 30 Minutes Burn - 15 Funnels (Rose Musk)",
+  "ts": 1797048445.8120987
+ },
+ "Z95EC37DF891AC539FA5EZ": {
+  "discount": 64,
+  "price": 144.0,
+  "name": "Waterkind Sparkling Water Cans Multipack – 4 Pieces (250ml Each)",
+  "ts": 1797048445.8120987
+ },
+ "Z408AE587A89A54BA9A70Z": {
+  "discount": 64,
+  "price": 200.0,
+  "name": "Virgin Olive Oil 250ml Cold Extracted Natural Olive Oil Rich Flavor Premium Quality Cooking Oil for Salads Dressing Fryi",
+  "ts": 1797048445.8120987
+ },
+ "Z158F9454545DE47AA327Z": {
+  "discount": 62,
+  "price": 189.0,
+  "name": "Fruit Black Tea | Vanilla Cinnamon & Apple| 20 Teabag Sachets",
+  "ts": 1797048445.8120987
+ },
+ "Z392A6FC75327BBF75201Z": {
+  "discount": 60,
+  "price": 159.3,
+  "name": "Papia Facial Tissue Silky Softness 500 (3 pc)",
+  "ts": 1797048445.8120987
+ },
+ "ZDA9D683089ED993AA283Z": {
+  "discount": 59,
+  "price": 70.0,
+  "name": "Clover Honey 100% Pure",
+  "ts": 1797048445.8120987
+ },
+ "ZB13BA728420FA3EEEA75Z": {
+  "discount": 59,
+  "price": 899.0,
+  "name": "NESCAFÉ DOLCE GUSTO STARBUCKS Caramel Macchiato by Coffee Pode, 36 Capsules",
+  "ts": 1797048445.8120987
+ },
+ "Z6AB73189A850FAD863E0Z": {
+  "discount": 57,
+  "price": 127.84,
+  "name": "Multipurpose Bubble Foam Cleaner Kitchen Cleaner Spray Oil & Grease Stain Remover Chimney Cleaner Spray Bubble Cleaner A",
+  "ts": 1797048445.8120987
+ },
+ "Z1D9BDC58677F99BFA66CZ": {
+  "discount": 57,
+  "price": 173.0,
+  "name": "Imtenan Pure Wheat Germ - 500ml",
+  "ts": 1797048445.8120987
  }
 }
