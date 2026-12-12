@@ -360,24 +360,24 @@
   "ts": 1797047080.1155992
  },
  "__cursor__": {
-  "/egypt-en/electronics-and-mobiles/mobiles-and-tablets/": 21,
-  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computers-new/laptops/": 21,
-  "/egypt-en/electronics-and-mobiles/television-and-video/televisions/": 9,
-  "/egypt-en/electronics-and-mobiles/portable-audio-and-video/headphones-24056/": 21,
-  "/egypt-en/electronics-and-mobiles/wearable-technology/smart-watches-and-accessories/": 21,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/": 14,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/": 15,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-conditioners/": 20,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/": 21,
-  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/blenders-appliance/": 21,
-  "/egypt-en/fashion/men-31225/shoes-17421/fashion-sneakers-20082/": 21,
-  "/egypt-en/fashion/women-31229/shoes-16238/fashion-sneakers-24738/": 21,
-  "/egypt-en/eg-kids-sneakers-fk/": 15,
-  "/egypt-en/grocery-store/": 21,
-  "/egypt-en/grocery-store/dairy-cheese-and-eggs/": 4,
-  "/egypt-en/grocery-store/candy-and-chocolate-16889/": 13,
-  "/egypt-en/grocery-store/beverages-16314/": 21,
-  "/egypt-en/grocery-store/snack-foods/": 21,
+  "/egypt-en/electronics-and-mobiles/mobiles-and-tablets/": 31,
+  "/egypt-en/electronics-and-mobiles/computers-and-accessories/computers-new/laptops/": 1,
+  "/egypt-en/electronics-and-mobiles/television-and-video/televisions/": 1,
+  "/egypt-en/electronics-and-mobiles/portable-audio-and-video/headphones-24056/": 31,
+  "/egypt-en/electronics-and-mobiles/wearable-technology/smart-watches-and-accessories/": 31,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-conditioners/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/": 1,
+  "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/blenders-appliance/": 1,
+  "/egypt-en/fashion/men-31225/shoes-17421/fashion-sneakers-20082/": 1,
+  "/egypt-en/fashion/women-31229/shoes-16238/fashion-sneakers-24738/": 1,
+  "/egypt-en/eg-kids-sneakers-fk/": 1,
+  "/egypt-en/grocery-store/": 1,
+  "/egypt-en/grocery-store/dairy-cheese-and-eggs/": 1,
+  "/egypt-en/grocery-store/candy-and-chocolate-16889/": 11,
+  "/egypt-en/grocery-store/beverages-16314/": 1,
+  "/egypt-en/grocery-store/snack-foods/": 1,
   "/egypt-en/grocery-store/breakfast-foods/": 20,
   "/egypt-en/trendyol/": 21,
   "/egypt-en/defacto/": 21,
@@ -390,432 +390,116 @@
   "/egypt-en/home-and-kitchen/household-supplies/": 21
  },
  "__last_stats__": {
-  "scanned": 11402,
-  "offers": 2143,
-  "alerts": 60,
-  "backlog": 2083,
-  "top": 85,
+  "scanned": 3067,
+  "offers": 434,
+  "alerts": 0,
+  "backlog": 372,
+  "top": 79,
   "fails": [],
-  "pages": 231,
+  "pages": 63,
   "stopped": {
-   "تلاجات": "الصفحة رجعت فاضية",
-   "غسالات": "الصفحة رجعت فاضية",
-   "تكييفات": "الصفحة رجعت فاضية",
-   "كوتشي أطفال": "الصفحة رجعت فاضية",
-   "شوكولاتة وحلويات": "الصفحة رجعت فاضية",
-   "فطار": "الصفحة رجعت فاضية"
+   "لابتوبات": "لفة كاملة",
+   "تلفزيونات": "لفة كاملة",
+   "ألبان وأجبان": "لفة كاملة",
+   "سناكس": "لفة كاملة",
+   "__round__": "الوقت خلص قبل ما تخلص الأقسام",
+   "__alerts__": "الوقت خلص أثناء الإرسال"
   },
   "blocked": [
-   "تلفزيونات: no cards on page 9 (425284 bytes)",
-   "ألبان وأجبان: no cards on page 4 (393011 bytes)"
+   "تلاجات: http 403",
+   "غسالات: http 403",
+   "تكييفات: http 403",
+   "أجهزة مطبخ صغيرة: http 403",
+   "خلاطات: http 403",
+   "كوتشي رجالي: http 403",
+   "كوتشي حريمي: http 403",
+   "كوتشي أطفال: http 403",
+   "سوبر ماركت: http 403",
+   "مشروبات: http 403"
   ],
   "per_category": {
    "موبايلات": {
     "section": "الأجهزة",
     "pages": 10,
     "products": 500,
-    "offers": 99
+    "offers": 125
    },
    "لابتوبات": {
     "section": "الأجهزة",
-    "pages": 10,
-    "products": 500,
-    "offers": 6
+    "pages": 9,
+    "products": 420,
+    "offers": 0
+   },
+   "تلفزيونات": {
+    "section": "الأجهزة",
+    "pages": 8,
+    "products": 378,
+    "offers": 29
    },
    "سماعات": {
     "section": "الأجهزة",
     "pages": 10,
     "products": 500,
-    "offers": 137
+    "offers": 122
    },
    "ساعات ذكية": {
     "section": "الأجهزة",
     "pages": 10,
     "products": 500,
-    "offers": 109
+    "offers": 121
    },
-   "تلاجات": {
-    "section": "الأجهزة",
-    "pages": 3,
-    "products": 150,
-    "offers": 5
-   },
-   "غسالات": {
-    "section": "الأجهزة",
-    "pages": 4,
-    "products": 153,
-    "offers": 2
-   },
-   "تكييفات": {
-    "section": "الأجهزة",
-    "pages": 9,
-    "products": 395,
-    "offers": 5
-   },
-   "أجهزة مطبخ صغيرة": {
-    "section": "الأجهزة",
-    "pages": 10,
-    "products": 500,
-    "offers": 57
-   },
-   "خلاطات": {
-    "section": "الأجهزة",
-    "pages": 10,
-    "products": 499,
-    "offers": 65
-   },
-   "كوتشي رجالي": {
-    "section": "الكوتشيات",
-    "pages": 10,
-    "products": 500,
-    "offers": 79
-   },
-   "كوتشي حريمي": {
-    "section": "الكوتشيات",
-    "pages": 10,
-    "products": 500,
-    "offers": 65
-   },
-   "كوتشي أطفال": {
-    "section": "الكوتشيات",
-    "pages": 4,
-    "products": 200,
-    "offers": 21
-   },
-   "سوبر ماركت": {
+   "ألبان وأجبان": {
     "section": "المواد الغذائية",
-    "pages": 10,
-    "products": 499,
-    "offers": 39
+    "pages": 3,
+    "products": 128,
+    "offers": 3
    },
    "شوكولاتة وحلويات": {
     "section": "المواد الغذائية",
-    "pages": 2,
-    "products": 79,
-    "offers": 1
-   },
-   "مشروبات": {
-    "section": "المواد الغذائية",
     "pages": 10,
     "products": 500,
-    "offers": 32
+    "offers": 33
    },
    "سناكس": {
     "section": "المواد الغذائية",
-    "pages": 10,
-    "products": 500,
-    "offers": 8
-   },
-   "فطار": {
-    "section": "المواد الغذائية",
-    "pages": 9,
-    "products": 430,
-    "offers": 4
-   },
-   "ترينديول": {
-    "section": "الملابس",
-    "pages": 10,
-    "products": 498,
-    "offers": 453
-   },
-   "ديفاكتو": {
-    "section": "الملابس",
-    "pages": 10,
-    "products": 499,
-    "offers": 40
-   },
-   "ملابس رجالي": {
-    "section": "الملابس",
-    "pages": 10,
-    "products": 500,
-    "offers": 149
-   },
-   "ملابس حريمي": {
-    "section": "الملابس",
-    "pages": 10,
-    "products": 500,
-    "offers": 204
-   },
-   "ملابس أطفال": {
-    "section": "الملابس",
-    "pages": 10,
-    "products": 500,
-    "offers": 87
-   },
-   "أدوات مطبخ": {
-    "section": "مستلزمات البيت والمطبخ",
-    "pages": 10,
-    "products": 500,
-    "offers": 136
-   },
-   "مفروشات": {
-    "section": "مستلزمات البيت والمطبخ",
-    "pages": 10,
-    "products": 500,
-    "offers": 102
-   },
-   "حمام": {
-    "section": "مستلزمات البيت والمطبخ",
-    "pages": 10,
-    "products": 500,
-    "offers": 130
-   },
-   "مستلزمات منزل": {
-    "section": "مستلزمات البيت والمطبخ",
-    "pages": 10,
-    "products": 500,
-    "offers": 108
+    "pages": 3,
+    "products": 141,
+    "offers": 1
    }
   },
   "per_section": {
    "الأجهزة": {
     "threshold": 30,
-    "products": 3697,
-    "offers": 485
-   },
-   "الكوتشيات": {
-    "threshold": 50,
-    "products": 1200,
-    "offers": 165
+    "products": 2298,
+    "offers": 397
    },
    "المواد الغذائية": {
     "threshold": 40,
-    "products": 2008,
-    "offers": 84
-   },
-   "الملابس": {
-    "threshold": 50,
-    "products": 2497,
-    "offers": 933
-   },
-   "مستلزمات البيت والمطبخ": {
-    "threshold": 30,
-    "products": 2000,
-    "offers": 476
+    "products": 769,
+    "offers": 37
    }
   },
   "bands": {
-   "30-39": 945,
-   "40-49": 815,
-   "50-59": 940,
-   "60-69": 320,
-   "70+": 139
+   "30-39": 198,
+   "40-49": 137,
+   "50-59": 66,
+   "60-69": 45,
+   "70+": 33
   },
-  "seconds": 423,
-  "ts": 1797048445,
-  "run_id": "48928234179"
+  "seconds": 1047,
+  "ts": 1797052660,
+  "run_id": "48933774335"
  },
  "__last_send__": {
-  "ts": 1797048446,
-  "alerts": 60,
+  "ts": 1797052661,
+  "alerts": 0,
   "summary_ok": true,
   "receipts": [
    {
     "chat": "4027",
-    "photo": true,
     "ok": true,
-    "message_id": 240,
-    "ts": 1797048396
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 111,
-    "ts": 1797048399
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 241,
-    "ts": 1797048400
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 112,
-    "ts": 1797048403
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 242,
-    "ts": 1797048403
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 113,
-    "ts": 1797048406
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 243,
-    "ts": 1797048406
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 114,
-    "ts": 1797048409
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 244,
-    "ts": 1797048410
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 115,
-    "ts": 1797048413
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 245,
-    "ts": 1797048413
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 116,
-    "ts": 1797048416
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 246,
-    "ts": 1797048416
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 117,
-    "ts": 1797048420
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 247,
-    "ts": 1797048420
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 118,
-    "ts": 1797048423
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 248,
-    "ts": 1797048423
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 119,
-    "ts": 1797048426
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 249,
-    "ts": 1797048426
-   },
-   {
-    "chat": "1847",
-    "ok": true,
-    "message_id": 120,
-    "ts": 1797048429
-   },
-   {
-    "chat": "4027",
-    "ok": true,
-    "message_id": 250,
-    "ts": 1797048430
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 121,
-    "ts": 1797048433
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 251,
-    "ts": 1797048433
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 122,
-    "ts": 1797048436
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 252,
-    "ts": 1797048436
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 123,
-    "ts": 1797048439
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 253,
-    "ts": 1797048439
-   },
-   {
-    "chat": "1847",
-    "photo": true,
-    "ok": true,
-    "message_id": 124,
-    "ts": 1797048443
-   },
-   {
-    "chat": "4027",
-    "photo": true,
-    "ok": true,
-    "message_id": 254,
-    "ts": 1797048443
-   },
-   {
-    "chat": "4027",
-    "ok": true,
-    "message_id": 255,
-    "ts": 1797048446
+    "message_id": 256,
+    "ts": 1797052661
    }
   ]
  },
