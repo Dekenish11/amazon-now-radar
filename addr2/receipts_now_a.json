@@ -1,37 +1,4 @@
 {
- "ts": 1797070279,
- "receipts": [
-  {
-   "ts": 1797070238,
-   "status": 200,
-   "chat": "387",
-   "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Burger Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBV1RX1",
-   "photo": true,
-   "message_id": 19883
-  },
-  {
-   "ts": 1797070238,
-   "status": 200,
-   "chat": "762",
-   "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Burger Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBV1RX1",
-   "photo": true,
-   "message_id": 19884
-  },
-  {
-   "ts": 1797070238,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Burger Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBV1RX1",
-   "photo": true,
-   "message_id": 19885
-  },
-  {
-   "ts": 1797070239,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 82% في أمازون ناو 🔁\n📦 Knorr Burger Mix\n💰 15.75 جنيه بدل 90\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBV1RX1",
-   "photo": true,
-   "message_id": 989
-  }
- ]
+ "ts": 1797072091,
+ "receipts": []
 }
