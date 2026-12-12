@@ -165,6 +165,8 @@ CARD_PRICE = re.compile(r'data-qa="plp-product-box-price".*?_amount_[^"]*">([\d,
 CARD_OLD = re.compile(r'_oldPrice_[^"]*"[^>]*>([\d,\.]+)<')
 CARD_BADGE = re.compile(r'_discount_[^"]*"[^>]*>(\d+)%\s*Off')
 CARD_HREF = re.compile(r'<a href="(/egypt-en/[^"]*?/p/)')
+# The store name lives in the page's embedded product records, not on the card.
+SELLER_ROW = re.compile(r'wishlist_data:\$R\[\d+\]=\{sku_cfg:"([^"]+)"')
 CARD_NAME = re.compile(r'data-qa="productImagePLP_([^"]*)"')
 CARD_IMG = re.compile(r'https://f\.nooncdn\.com/p/pzsku/[^"\s]+?\.jpg\?width=800')
 CARD_ALT = re.compile(r'alt="([^"]+?) - Image 1"')
@@ -177,9 +179,37 @@ def num(s):
         return None
 
 
+def seller_map(page_html):
+    """sku -> store name, read from the page's own embedded product records.
+
+    The product card markup carries no seller, and the delivery badge is not a
+    seller, so the store name comes from the product data the page embeds. A
+    product that is not in here has no seller we can read, and the caller
+    treats that as not-noon.
+    """
+    out = {}
+    for m in SELLER_ROW.finditer(page_html):
+        sku = m.group(1)
+        j = page_html.find('store_name:"', m.end())
+        if j < 0 or j - m.end() > 6000:
+            continue
+        start = j + len('store_name:"')
+        end = page_html.find('"', start)
+        if end < 0:
+            continue
+        out.setdefault(sku, page_html[start:end])
+    return out
+
+
+def noon_sold(it):
+    """True only when the listing names noon itself as the store."""
+    return (it.get("seller") or "").strip().lower() == "noon"
+
+
 def parse_cards(page_html):
     """Every product card on a category page: name, price, was-price, link."""
     items = []
+    sellers = seller_map(page_html)
     for chunk in page_html.split('data-qa="plp-product-box"')[1:]:
         href_m = CARD_HREF.search(chunk)
         if not href_m:
@@ -216,6 +246,7 @@ def parse_cards(page_html):
             "old": old,
             "discount": discount,
             "img": img_m.group(0) if img_m else None,
+            "seller": sellers.get(sku, ""),
         })
     return items
 
@@ -480,6 +511,7 @@ def main():
     stats = {
         "scanned": 0, "offers": 0, "alerts": 0, "skipped": 0, "backlog": 0,
         "top": 0, "fails": [], "pages": 0, "stopped": {}, "blocked": [],
+        "third_party": 0,
         "per_category": {}, "per_section": {},
         "bands": {"30-39": 0, "40-49": 0, "50-59": 0, "60-69": 0, "70+": 0},
         "send_seconds": 0, "first_send_s": 0, "error": "",
@@ -604,6 +636,10 @@ def main():
                     continue
                 if d > 95:          # a broken listing, not a deal
                     continue
+                if not noon_sold(it):
+                    # Third-party seller: he only wants noon's own stock.
+                    stats["third_party"] = stats.get("third_party", 0) + 1
+                    continue
                 deals[it["sku"]] = it
                 sec["offers"] += 1
                 cat["offers"] += 1
@@ -664,7 +700,8 @@ def main():
         "🏁 انتهت جولة نون:\n"
         f"• المنتجات المفحوصة: {stats['scanned']} ({stats['pages']} صفحة، {len(stats['per_category'])} قسم)\n"
         f"• عروض فوق الحد: {stats['offers']} | مُرسل: {stats['alerts']}"
-        + (f" | متخطي (اتبعت قبل كده): {stats['skipped']}" if stats.get("skipped") else "") + "\n"
+        + (f" | متخطي (اتبعت قبل كده): {stats['skipped']}" if stats.get("skipped") else "")
+        + (f" | اتشال تاجر تالت: {stats['third_party']}" if stats.get("third_party") else "") + "\n"
         f"• أعلى خصم: {stats['top']}%\n"
         f"• {send_line}\n"
         + (f"• الإرسال: {stats['alerts']} رسالة في {stats['send_seconds']} ثانية"
