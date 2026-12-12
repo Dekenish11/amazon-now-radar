@@ -1,5 +1,4 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "ASIN_B08WJJHJQH": {
     "price": 42,
     "ts": 1796792505
@@ -148,14 +147,14 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1972,
+    "items": 1981,
     "sent": 0,
     "max_disc": 72,
     "session_healthy": true,
-    "run_id": "48918509674",
-    "stats_written_at": 1797042670,
+    "run_id": "48917161590",
+    "stats_written_at": 1797041885,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B08WJM7NZQ": {
     "price": 28.5,
@@ -284,5 +283,21 @@
   "TITLE_كيس حلوى جيلي جولد بير من ها": {
     "price": 47.24,
     "ts": 1797034367
+  },
+  "ASIN_B0BH53YFC9": {
+    "price": 358.83,
+    "ts": 1797043487
+  },
+  "PROD_B0BH53YFC9": {
+    "price": 358.83,
+    "ts": 1797043487
+  },
+  "IMG_51iCfxxZ1PL": {
+    "price": 358.83,
+    "ts": 1797043487
+  },
+  "TITLE_fine baby diapers size 2 sma": {
+    "price": 358.83,
+    "ts": 1797043487
   }
 }
