@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2436,
+    "items": 2195,
     "sent": 0,
-    "max_disc": 64,
+    "max_disc": 58,
     "session_healthy": true,
-    "run_id": "48941866472",
-    "stats_written_at": 1797057815,
+    "run_id": "48942766467",
+    "stats_written_at": 1797058339,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNCDK5Y": {
     "price": 45,
@@ -654,19 +655,19 @@
   },
   "ASIN_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1797003152
+    "ts": 1797002534
   },
   "PROD_B08WJNQFVH": {
     "price": 28.68,
-    "ts": 1797003152
+    "ts": 1797002534
   },
   "IMG_41C2JM970kL": {
     "price": 28.68,
-    "ts": 1797003152
+    "ts": 1797002534
   },
   "TITLE_speed liquid drain cleaner 1": {
     "price": 28.68,
-    "ts": 1797003152
+    "ts": 1797002534
   },
   "ASIN_B07MJM1LVJ": {
     "price": 103.32,
@@ -732,84 +733,84 @@
     "price": 18.5,
     "ts": 1796997741
   },
-  "ASIN_B0HH934FF1": {
-    "price": 23.1,
-    "ts": 1797021117
-  },
-  "PROD_B0HH934FF1": {
-    "price": 23.1,
-    "ts": 1797021117
-  },
-  "IMG_31g3y28vZPL": {
-    "price": 23.1,
-    "ts": 1797021117
-  },
-  "TITLE_diva mini foaming hand wash ": {
-    "price": 23.1,
-    "ts": 1797021117
-  },
-  "ASIN_B0FWCTZ8FT": {
-    "price": 27.95,
-    "ts": 1797026815
-  },
-  "PROD_B0FWCTZ8FT": {
-    "price": 27.95,
-    "ts": 1797026815
-  },
-  "IMG_31xwdSo0xXL": {
-    "price": 27.95,
-    "ts": 1797026815
-  },
-  "TITLE_agrovate fresh broccoli": {
-    "price": 27.95,
-    "ts": 1797026815
-  },
   "ASIN_B08WJPYF9B": {
     "price": 39.9,
-    "ts": 1797030133
+    "ts": 1797011183
   },
   "PROD_B08WJPYF9B": {
     "price": 39.9,
-    "ts": 1797030133
+    "ts": 1797011183
   },
   "IMG_31taqcyy3BL": {
     "price": 39.9,
-    "ts": 1797030133
+    "ts": 1797011183
   },
   "TITLE_معطر جو سبرايز برائحة الرومب": {
     "price": 39.9,
-    "ts": 1797030133
+    "ts": 1797011183
+  },
+  "ASIN_B0HH934FF1": {
+    "price": 23.1,
+    "ts": 1797020551
+  },
+  "PROD_B0HH934FF1": {
+    "price": 23.1,
+    "ts": 1797020551
+  },
+  "IMG_31g3y28vZPL": {
+    "price": 23.1,
+    "ts": 1797020551
+  },
+  "TITLE_diva mini foaming hand wash ": {
+    "price": 23.1,
+    "ts": 1797020551
+  },
+  "ASIN_B0FWCTZ8FT": {
+    "price": 27.95,
+    "ts": 1797025599
+  },
+  "PROD_B0FWCTZ8FT": {
+    "price": 27.95,
+    "ts": 1797025599
+  },
+  "IMG_31xwdSo0xXL": {
+    "price": 27.95,
+    "ts": 1797025599
+  },
+  "TITLE_agrovate fresh broccoli": {
+    "price": 27.95,
+    "ts": 1797025599
   },
   "ASIN_B09NW4H146": {
     "price": 169.05,
-    "ts": 1797037326
+    "ts": 1797036116
   },
   "PROD_B09NW4H146": {
     "price": 169.05,
-    "ts": 1797037326
+    "ts": 1797036116
   },
   "IMG_41Aod6jWXSL": {
     "price": 169.05,
-    "ts": 1797037326
+    "ts": 1797036116
   },
   "TITLE_entemah french press coffee ": {
     "price": 169.05,
-    "ts": 1797037326
+    "ts": 1797036116
   },
   "ASIN_B0947518XC": {
     "price": 153.3,
-    "ts": 1797059303
+    "ts": 1797059292
   },
   "PROD_B0947518XC": {
     "price": 153.3,
-    "ts": 1797059303
+    "ts": 1797059292
   },
   "IMG_41EKqjNoH1L": {
     "price": 153.3,
-    "ts": 1797059303
+    "ts": 1797059292
   },
   "TITLE_extra hygiene wet wipes fres": {
     "price": 153.3,
-    "ts": 1797059303
+    "ts": 1797059292
   }
 }
