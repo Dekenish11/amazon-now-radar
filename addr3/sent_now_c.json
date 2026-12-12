@@ -179,12 +179,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2503,
-    "sent": 0,
+    "items": 2505,
+    "sent": 1,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48917161590",
-    "stats_written_at": 1797042053,
+    "run_id": "48920252008",
+    "stats_written_at": 1797043846,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -747,5 +747,21 @@
   "TITLE_diva mini foaming hand wash ": {
     "price": 23.1,
     "ts": 1797005335
+  },
+  "ASIN_B0BH53YFC9": {
+    "price": 358.83,
+    "ts": 1797043697
+  },
+  "PROD_B0BH53YFC9": {
+    "price": 358.83,
+    "ts": 1797043697
+  },
+  "IMG_51iCfxxZ1PL": {
+    "price": 358.83,
+    "ts": 1797043697
+  },
+  "TITLE_fine baby diapers size 2 sma": {
+    "price": 358.83,
+    "ts": 1797043697
   }
 }
