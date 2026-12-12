@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2412,
-    "sent": 0,
+    "items": 2419,
+    "sent": 1,
     "max_disc": 64,
     "session_healthy": true,
-    "run_id": "48906191320",
-    "stats_written_at": 1797036170,
+    "run_id": "48909790017",
+    "stats_written_at": 1797037994,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -779,5 +779,21 @@
   "TITLE_معطر جو سبرايز برائحة الرومب": {
     "price": 39.9,
     "ts": 1797030133
+  },
+  "ASIN_B09NW4H146": {
+    "price": 169.05,
+    "ts": 1797037326
+  },
+  "PROD_B09NW4H146": {
+    "price": 169.05,
+    "ts": 1797037326
+  },
+  "IMG_41Aod6jWXSL": {
+    "price": 169.05,
+    "ts": 1797037326
+  },
+  "TITLE_entemah french press coffee ": {
+    "price": 169.05,
+    "ts": 1797037326
   }
 }
