@@ -566,6 +566,11 @@ def main():
             batch.append(it)
         stats["offers"] = len(deals)
         send_offers(batch)
+        # Persist after every section: if this round dies mid-way, the repeat
+        # store and the cursors still match what actually went out.
+        state["__cursor__"] = cursors
+        state["__sent__"] = sent_prune(sent)
+        save_state(state)
 
     stats["send_seconds"] = int(time.time() - send_start[0])
     stats["flood"] = dict(FLOOD)
