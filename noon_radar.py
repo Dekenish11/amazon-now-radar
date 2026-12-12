@@ -755,6 +755,18 @@ def main():
                 tg_send(msg, owners)
         sys.exit(1)
 
+    # A round that got through only a slice of the catalogue is not a healthy
+    # round even though it exits clean. Say so in his own summary. The workflow
+    # stays green on purpose: only the zero-page case goes red.
+    cats_done = len(stats["per_category"])
+    cats_total = sum(len(cats) for _, _, cats in SECTIONS)
+    partial = []
+    if any(str(k).startswith("__") for k in stats["stopped"]):
+        partial.append("وقفت بسبب الحجب")
+    if cats_done < 20:
+        partial.append(f"اتقرا {cats_done} من {cats_total} قسم بس")
+    partial_warn = ("⚠️ جولة ناقصة: " + " — ".join(partial) + "\n") if partial else ""
+
     sec_lines = [f"{esc(name)} {v['offers']} (من {v['products']})"
                  for name, v in stats["per_section"].items()]
     if stats["fails"]:
@@ -766,7 +778,7 @@ def main():
     stopped = [f"{esc(k)}: {esc(v)}" for k, v in stats["stopped"].items()
                if not k.startswith("__")]
     summary = (
-        "🏁 انتهت جولة نون:\n"
+        partial_warn + "🏁 انتهت جولة نون:\n"
         f"• المنتجات المفحوصة: {stats['scanned']} ({stats['pages']} صفحة، {len(stats['per_category'])} قسم)\n"
         f"• عروض فوق الحد: {stats['offers']} | مُرسل: {stats['alerts']}"
         + (f" | متخطي (اتبعت قبل كده): {stats['skipped']}" if stats.get("skipped") else "")
