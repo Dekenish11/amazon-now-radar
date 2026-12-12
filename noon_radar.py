@@ -375,6 +375,11 @@ def save_state(state):
         json.dump(out, f, ensure_ascii=False, indent=1)
 
 
+def norm_name(name):
+    """A product name reduced to what makes two listings the same product."""
+    return re.sub(r"[^0-9a-z\u0600-\u06ff]+", " ", (name or "").lower()).strip()
+
+
 def alert_worthy(prev, discount, price):
     if not prev:
         return True
@@ -450,13 +455,46 @@ def main():
             cat["offers"] += 1
     stats["offers"] = len(deals)
 
-    # ---- pass 2: send the deepest discounts first, up to the round's budget
-    candidates = [it for it in deals.values()
-                  if alert_worthy(state.get(it["sku"]), it["discount"], it["price"])]
-    candidates.sort(key=lambda x: (-x["discount"], x["price"]))
-    stats["backlog"] = max(0, len(candidates) - MAX_ALERTS)
+    # ---- pass 2: send, with a share of the round's budget for every section
+    # His five buckets each get their turn: a flat deepest-first order fills up
+    # with one flooded section and the rest never appear. Within a section the
+    # deepest discounts go first, and one listing per product name goes out so
+    # five colourways of the same shoe cannot take five slots.
+    worthy = [it for it in deals.values()
+              if alert_worthy(state.get(it["sku"]), it["discount"], it["price"])]
+    by_section = {}
+    for it in worthy:
+        by_section.setdefault(it["section"], []).append(it)
+    for lst in by_section.values():
+        lst.sort(key=lambda x: (-x["discount"], x["price"]))
+    quota = max(1, MAX_ALERTS // max(1, len(by_section)))
+    picked, used_names, chosen = [], set(), set()
+
+    def take(it):
+        key = norm_name(it["name"])
+        if key in used_names:
+            return False
+        picked.append(it)
+        used_names.add(key)
+        chosen.add(it["sku"])
+        return True
+
+    for lst in by_section.values():
+        taken = 0
+        for it in lst:
+            if taken >= quota or len(picked) >= MAX_ALERTS:
+                break
+            if take(it):
+                taken += 1
+    for it in sorted(worthy, key=lambda x: (-x["discount"], x["price"])):
+        if len(picked) >= MAX_ALERTS:
+            break
+        if it["sku"] not in chosen:
+            take(it)
+    picked.sort(key=lambda x: -x["discount"])
+    stats["backlog"] = max(0, len(worthy) - len(picked))
     sent_skus = []
-    for it in candidates[:MAX_ALERTS]:
+    for it in picked:
         if time_up():
             stats["stopped"]["__alerts__"] = "الوقت خلص أثناء الإرسال"
             break
