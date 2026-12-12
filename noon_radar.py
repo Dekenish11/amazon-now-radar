@@ -86,12 +86,30 @@ SECTIONS = [
     ("الأجهزة", env_int("NOON_MIN_DEVICES", 30), [
         ("موبايلات", "/egypt-en/electronics-and-mobiles/mobiles-and-tablets/"),
         ("لابتوبات", "/egypt-en/electronics-and-mobiles/computers-and-accessories/computers-new/laptops/"),
+        ("لابتوبات جيمنج", "/egypt-en/eg-gaming-laptops/"),
+        ("شاشات كمبيوتر", "/egypt-en/electronics-and-mobiles/computers-and-accessories/computer-accessories/monitor-accessories/monitors-17248/"),
+        ("كاميرات", "/egypt-en/electronics-and-mobiles/camera-and-photo-16165/digital-cameras/"),
+        ("تابلت", "/egypt-en/electronics-and-mobiles/tablets-and-accessories/"),
         ("تلفزيونات", "/egypt-en/electronics-and-mobiles/television-and-video/televisions/"),
         ("سماعات", "/egypt-en/electronics-and-mobiles/portable-audio-and-video/headphones-24056/"),
         ("ساعات ذكية", "/egypt-en/electronics-and-mobiles/wearable-technology/smart-watches-and-accessories/"),
+    ]),
+    # Appliances are their own section so the device family can never crowd the
+    # summary into one line, and so both get scanned before anything else.
+    ("أجهزة البيت والمطبخ", env_int("NOON_MIN_HOME", 30), [
         ("تلاجات", "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/refrigerators-and-freezers/"),
         ("غسالات", "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/washers-and-dryers/washers-25368/"),
         ("تكييفات", "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-conditioners/"),
+        ("غسالات أطباق", "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/dishwashers/"),
+        ("مراوح", "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/household-fans/"),
+        ("منقيات هواء", "/egypt-en/home-and-kitchen/home-appliances-31235/large-appliances/heating-cooling-and-air-quality/air-purifiers/"),
+        ("ميكروويف", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/ovens-and-toasters/solo-microwave-oven/"),
+        ("أفران وتوستر", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/ovens-and-toasters/"),
+        ("قلايات هوائية", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/fryers/air-fryers/"),
+        ("غلايات", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/kettles/"),
+        ("مكاوي", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/irons-and-steamers/"),
+        ("مكانس كهربائية", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/vacuum-cleaners/"),
+        ("طبخ كهربائي", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/electric-cookers/"),
         ("أجهزة مطبخ صغيرة", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/coffee-makers/"),
         ("خلاطات", "/egypt-en/home-and-kitchen/home-appliances-31235/small-appliances/blenders-appliance/"),
     ]),
@@ -115,7 +133,7 @@ SECTIONS = [
         ("ملابس حريمي", "/egypt-en/fashion/eg-fashion-women-cat/"),
         ("ملابس أطفال", "/egypt-en/fashion/boys-31221/eg-kids-clothing/"),
     ]),
-    ("مستلزمات البيت والمطبخ", env_int("NOON_MIN_HOME", 30), [
+    ("مستلزمات البيت", env_int("NOON_MIN_HOME", 30), [
         ("أدوات مطبخ", "/egypt-en/home-and-kitchen/kitchen-and-dining/"),
         ("مفروشات", "/egypt-en/home-and-kitchen/bedding-16171/"),
         ("حمام", "/egypt-en/home-and-kitchen/bath-16182/"),
@@ -505,7 +523,16 @@ def norm_name(name):
 
 def main():
     work = plan()
-    random.shuffle(work)
+    # Devices and appliances first, then everything else shuffled. They are the
+    # sections he cares about most and the ones noon throttles first, so they
+    # must not be left to whatever the shuffle happens to reach before the
+    # scan budget runs out.
+    device_sections = ("الأجهزة", "أجهزة البيت والمطبخ")
+    first = [w for w in work if w[0] in device_sections]
+    rest = [w for w in work if w[0] not in device_sections]
+    random.shuffle(first)
+    random.shuffle(rest)
+    work = first + rest
     state = load_state()
     cursors = dict(state.get("__cursor__") or {})
     stats = {
