@@ -40,6 +40,7 @@ import json
 import os
 import random
 import re
+import sys
 import time
 import urllib.parse
 
@@ -53,15 +54,18 @@ TELEGRAM_TOKEN = (os.environ.get("NOON_TELEGRAM_TOKEN")
                   or os.environ.get("TELEGRAM_TOKEN") or "").strip()
 CHAT_ID = (os.environ.get("NOON_CHAT_ID") or os.environ.get("CHAT_ID") or "").strip()
 OWNER_CHAT_ID = (os.environ.get("NOON_OWNER_CHAT_ID") or "").strip()
-PAGES_PER_CATEGORY = int((os.environ.get("PAGES_PER_CATEGORY") or "6").strip())
+PAGES_PER_CATEGORY = int((os.environ.get("PAGES_PER_CATEGORY") or "3").strip())
 MESSAGE_PAUSE = float((os.environ.get("MESSAGE_PAUSE") or "3.5").strip())
+# Request volume is what got the runner blocked: keep pages few and pauses real.
+PAGE_PAUSE = float((os.environ.get("NOON_PAGE_PAUSE") or "3.0").strip())
+COOLDOWN_403 = int((os.environ.get("NOON_403_COOLDOWN") or "120").strip())
 # Clothes flood the round. His rule for that section alone: the discount must
 # be strictly above CLOTHES_MIN_DISCOUNT and the price under CLOTHES_MAX_PRICE.
 CLOTHES_MIN_DISCOUNT = int((os.environ.get("NOON_CLOTHES_MIN") or "60").strip())
 CLOTHES_MAX_PRICE = float((os.environ.get("NOON_CLOTHES_MAX_PRICE") or "500").strip())
 # If this many sections in a row come back blocked, noon is refusing the whole
 # address and the round stops instead of retrying every remaining section.
-BLOCK_STREAK_STOP = int((os.environ.get("NOON_BLOCK_STREAK_STOP") or "8").strip())
+BLOCK_STREAK_STOP = int((os.environ.get("NOON_BLOCK_STREAK_STOP") or "4").strip())
 MAX_RUN_SECONDS = int((os.environ.get("MAX_RUN_SECONDS") or "780").strip())
 DRY_RUN = (os.environ.get("DRY_RUN") or "").strip() == "1"
 
@@ -302,7 +306,9 @@ def fetch(session, url, attempts=2):
                 THROTTLED["hit"] = True
                 if THROTTLED["first_403"]:
                     THROTTLED["first_403"] = False
-                    time.sleep(15)
+                    print(f"[cooldown] 403 from noon; waiting {COOLDOWN_403}s "
+                          f"before one retry")
+                    time.sleep(COOLDOWN_403)
                     continue
                 break
             if r.status_code in (500, 502, 503, 504):
@@ -372,7 +378,7 @@ def scan_category(session, label, path, start_page):
             stop = "لفة كاملة"
             page = 1
             break
-        time.sleep(1.0)
+        time.sleep(PAGE_PAUSE)
     return items, pages, page, stop
 
 
@@ -732,11 +738,22 @@ def main():
     except Exception as e:
         print("round file write failed", e)
 
-    if stats["scanned"] == 0 and not stats.get("error"):
-        print("nothing scanned this round; no summary sent")
-        for b in stats["blocked"]:
+    if stats["scanned"] == 0:
+        # A green run that read nothing is worse than a red one: say it out loud
+        # in his chat, and exit non-zero so the workflow shows red.
+        blocked_n = len(stats["blocked"])
+        msg = ("⚠️ جولة نون ما قرتش ولا صفحة\n"
+               f"• نون رفضت الطلبات ({blocked_n} قسم محجوب)\n"
+               + (f"• آخر خطأ: {esc(stats['error'])}\n" if stats.get("error") else "")
+               + f"• الوقت: {stats['seconds']} ثانية")
+        print(msg)
+        for b in stats["blocked"][:5]:
             print("blocked:", b)
-        return
+        if not DRY_RUN:
+            owners = chat_ids(owners_only=True)
+            if owners:
+                tg_send(msg, owners)
+        sys.exit(1)
 
     sec_lines = [f"{esc(name)} {v['offers']} (من {v['products']})"
                  for name, v in stats["per_section"].items()]
