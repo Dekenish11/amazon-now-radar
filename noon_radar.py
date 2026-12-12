@@ -59,6 +59,9 @@ MESSAGE_PAUSE = float((os.environ.get("MESSAGE_PAUSE") or "3.5").strip())
 # be strictly above CLOTHES_MIN_DISCOUNT and the price under CLOTHES_MAX_PRICE.
 CLOTHES_MIN_DISCOUNT = int((os.environ.get("NOON_CLOTHES_MIN") or "60").strip())
 CLOTHES_MAX_PRICE = float((os.environ.get("NOON_CLOTHES_MAX_PRICE") or "500").strip())
+# If this many sections in a row come back blocked, noon is refusing the whole
+# address and the round stops instead of retrying every remaining section.
+BLOCK_STREAK_STOP = int((os.environ.get("NOON_BLOCK_STREAK_STOP") or "8").strip())
 MAX_RUN_SECONDS = int((os.environ.get("MAX_RUN_SECONDS") or "780").strip())
 DRY_RUN = (os.environ.get("DRY_RUN") or "").strip() == "1"
 
@@ -620,6 +623,7 @@ def main():
                       f"429s {FLOOD['count']}, flood wait {FLOOD['seconds']}s")
             time.sleep(MESSAGE_PAUSE)
 
+    blocks_in_a_row = 0
     try:
         for section, threshold, label, path in work:
             if time_up(SCAN_SHARE):
@@ -630,7 +634,15 @@ def main():
                 items, pages, next_page, stop = scan_category(session, label, path, start_page)
             except Blocked as e:
                 stats["blocked"].append(f"{label}: {str(e)[:120]}")
-                print(f"[blocked] {label}: {e}")
+                blocks_in_a_row += 1
+                print(f"[blocked] {label}: {e} (streak {blocks_in_a_row})")
+                if blocks_in_a_row >= BLOCK_STREAK_STOP:
+                    # noon is refusing this address outright: stop asking.
+                    stats["stopped"]["__blocked__"] = (
+                        f"وقفت بعد {blocks_in_a_row} أقسام محجوبة ورا بعض")
+                    print(f"[stop] {blocks_in_a_row} blocked sections in a row; "
+                          f"stopping the round")
+                    break
                 # Start this category from the top next round: a block here is not
                 # a reason to keep coming back to the same page forever.
                 cursors[path] = 1
@@ -642,6 +654,7 @@ def main():
             cursors[path] = next_page
             if stop:
                 stats["stopped"][label] = stop
+            blocks_in_a_row = 0
             stats["scanned"] += len(items)
             sec = stats["per_section"].setdefault(section, {"threshold": threshold,
                                                             "products": 0, "offers": 0})
